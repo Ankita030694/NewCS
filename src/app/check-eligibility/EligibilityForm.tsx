@@ -207,7 +207,7 @@ export default function EligibilityForm() {
 
   if (result) {
     return (
-      <div ref={cardRef} className="scroll-mt-4 rounded-2xl border border-[#DCE6F2] bg-white p-5 shadow-[0_8px_24px_rgba(12,39,86,0.06)] md:p-7">
+      <div ref={cardRef} className="min-w-0 scroll-mt-4 rounded-2xl border border-[#DCE6F2] bg-white p-5 shadow-[0_8px_24px_rgba(12,39,86,0.06)] md:p-7">
         {result.qualified ? (
           <div className="flex flex-col gap-4">
             <span className="w-fit rounded-full bg-[#E2F3EA] px-3 py-1 text-xs font-semibold text-[#1C7C4E]">You qualify</span>
@@ -254,7 +254,7 @@ export default function EligibilityForm() {
   const q = QUESTIONS[step];
 
   return (
-    <div ref={cardRef} className="scroll-mt-4 rounded-2xl border border-[#DCE6F2] bg-white p-5 shadow-[0_8px_24px_rgba(12,39,86,0.06)] md:p-7">
+    <div ref={cardRef} className="min-w-0 scroll-mt-4 rounded-2xl border border-[#DCE6F2] bg-white p-5 shadow-[0_8px_24px_rgba(12,39,86,0.06)] md:p-7">
       <div className="mb-5 flex flex-col gap-2">
         <div className="flex items-center justify-between text-xs font-medium text-[#4A5D78]">
           <span>Step {step + 1} of {QUESTIONS.length}</span>
@@ -269,7 +269,7 @@ export default function EligibilityForm() {
         </div>
       </div>
 
-      <fieldset className="flex flex-col gap-3">
+      <fieldset className="flex min-w-0 flex-col gap-3">
         <legend className="mb-1 flex flex-col gap-1">
           <span className="text-xl font-semibold leading-snug text-[#0C2756]">{q.title}</span>
           <span className="text-[13px] text-[#6B7C93]">{q.help}</span>
@@ -297,7 +297,7 @@ export default function EligibilityForm() {
         {step === 4 ? MISSED_EMI.map((o) => <OptionButton key={o.value} option={o} selected={missedEmi === o.value} onClick={() => choose(setMissedEmi, 5)(o.value)} />) : null}
 
         {step === 5 ? (
-          <form onSubmit={submit} noValidate className="flex flex-col gap-4">
+          <form onSubmit={submit} noValidate className="flex min-w-0 flex-col gap-4">
             <label htmlFor="elig-name" className="flex flex-col gap-1.5 text-[13px] font-medium text-[#33475F]">
               Full name
               <input id="elig-name" name="name" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)}
@@ -317,14 +317,14 @@ export default function EligibilityForm() {
             <label htmlFor="elig-state" className="flex flex-col gap-1.5 text-[13px] font-medium text-[#33475F]">
               State
               <select id="elig-state" name="state" value={state} onChange={(e) => setState(e.target.value)}
-                className="rounded-xl border border-[#DCE6F2] bg-white px-3 py-3 text-[15px] text-[#0C2756] focus:border-[#1D5BA8] focus:outline-none focus:ring-2 focus:ring-[#E3EEFB]">
+                className="w-full min-w-0 rounded-xl border border-[#DCE6F2] bg-white px-3 py-3 text-[15px] text-[#0C2756] focus:border-[#1D5BA8] focus:outline-none focus:ring-2 focus:ring-[#E3EEFB]">
                 <option value="">Choose your state</option>
                 {STATES.map((s) => <option key={s} value={s}>{s}</option>)}
               </select>
               {errors.state ? <span className="text-xs text-[#B23A31]">{errors.state}</span> : null}
             </label>
             <label htmlFor="elig-email" className="flex flex-col gap-1.5 text-[13px] font-medium text-[#33475F]">
-              Email <span className="font-normal text-[#6B7C93]">(optional)</span>
+              <span>Email <span className="font-normal text-[#6B7C93]">(optional)</span></span>
               <input id="elig-email" name="email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)}
                 className="rounded-xl border border-[#DCE6F2] px-4 py-3 text-[15px] text-[#0C2756] focus:border-[#1D5BA8] focus:outline-none focus:ring-2 focus:ring-[#E3EEFB]" />
               {errors.email ? <span className="text-xs text-[#B23A31]">{errors.email}</span> : null}
