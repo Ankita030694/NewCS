@@ -34,6 +34,7 @@ export default function WhatsAppWidget() {
   // Hide WhatsApp widget on specified routes
   const hiddenRoutes = [
     '/privacy-policy',
+    '/check-eligibility',
     '/can-bank-seize-epf-provident-fund-for-loan-recovery',
     '/can-bank-file-section-420-cheating-case-for-loan-default',
     '/overdraft-cash-credit-od-cc-default-settlement-rules'

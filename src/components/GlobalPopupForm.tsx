@@ -12,6 +12,7 @@ import {
 
 const UTILITY_EXCLUDED_PATHS = [
   '/contact',
+  '/check-eligibility',
   '/thank-you',
   '/privacy-policy',
   '/terms-and-conditions',
