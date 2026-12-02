@@ -33,12 +33,12 @@ function readCookie(name: string): string {
   return match ? decodeURIComponent(match.slice(name.length + 1)) : '';
 }
 
-/** "within 15 minutes" during 10 AM-8 PM IST, otherwise the next morning. */
+/** "within 15 minutes" during the sales team's 9:30 AM-6 PM IST hours, otherwise the next morning. */
 function callTimeText(): string {
   const ist = new Date(Date.now() + 5.5 * 3600 * 1000);
   const mins = ist.getUTCHours() * 60 + ist.getUTCMinutes();
-  if (mins >= 600 && mins < 1200) return 'within 15 minutes';
-  return mins >= 1200 ? 'tomorrow between 10 AM and 10:30 AM' : 'between 10 AM and 10:30 AM today';
+  if (mins >= 570 && mins < 1080) return 'within 15 minutes';
+  return mins >= 1080 ? 'tomorrow between 9:30 AM and 10 AM' : 'between 9:30 AM and 10 AM today';
 }
 
 const NOT_QUALIFIED_COPY: Record<NotQualifiedReason, { title: string; body: string }> = {

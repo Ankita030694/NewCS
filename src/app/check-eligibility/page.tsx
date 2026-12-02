@@ -56,7 +56,7 @@ export default function CheckEligibilityPage() {
           <div className="flex flex-col gap-3">
             <h2 className="text-lg font-semibold">What happens after you qualify</h2>
             <ol className="flex flex-col gap-2 text-[14px] text-[#33475F]">
-              <li><b className="text-[#0C2756]">1. A call within 15 minutes</b> from our legal team, 10 AM to 8 PM.</li>
+              <li><b className="text-[#0C2756]">1. A call within 15 minutes</b> from our legal team, 9:30 AM to 6 PM.</li>
               <li><b className="text-[#0C2756]">2. A free review</b> of your credit report and lender notices.</li>
               <li><b className="text-[#0C2756]">3. A settlement plan</b> with a fixed monthly fee, explained before you pay anything.</li>
             </ol>
