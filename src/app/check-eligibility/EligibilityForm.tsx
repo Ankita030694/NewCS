@@ -165,8 +165,8 @@ export default function EligibilityForm() {
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || 'Something went wrong. Please try again.');
 
-      const sendLead = data.qualified && !data.suspect;
-      window.fbq?.('track', sendLead ? 'Lead' : 'Contact', {}, { eventID: data.eventId || eventId });
+      // The server picks the event, so the browser and the Conversions API always send the same one.
+      window.fbq?.('track', data.metaEvent === 'Lead' ? 'Lead' : 'Contact', {}, { eventID: data.eventId || eventId });
       track('eligibility_submit', { qualified: Boolean(data.qualified) });
       try {
         localStorage.setItem('credsettle:user_phone', phone);

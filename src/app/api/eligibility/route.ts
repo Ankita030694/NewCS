@@ -16,10 +16,15 @@ import { sendCapiEvent } from '@/lib/metaCapi';
  * other CredSettle form, so the CRM's minute sync picks it up unchanged. Extra fields describe the
  * qualifying answers. The server decides `qualified`; the browser's answer is never trusted.
  * A low reCAPTCHA score does not drop the lead (in-app browsers often score low); it marks it `suspect`
- * and no Lead event is sent to Meta for it.
+ * and no Lead event is sent to Meta for it. The server also decides which Meta event the browser fires
+ * (`metaEvent`), so a person is counted as a Lead once in 30 days, and browser and server send the same
+ * event name with the same event ID, which Meta merges into one.
  */
 
 const recentSubmissions = new Map<string, number>();
+
+/** A person's qualified submission counts as a Meta "Lead" once in this window, so repeats are not counted twice. */
+const LEAD_ONCE_WINDOW_MS = 30 * 24 * 60 * 60 * 1000;
 
 const VALID_MOBILE = /^[6-9]\d{9}$/;
 const str = (v: unknown, max = 200) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
@@ -76,6 +81,14 @@ export async function POST(request: NextRequest) {
 
     const { qualified, reason } = checkEligibility(answers);
 
+    // Has this person already been counted as a Lead recently? Then this submission is saved but sent as "Contact".
+    const earlier = await adminDb.collection('Form').where('number', '==', phone).get();
+    const alreadyCounted = earlier.docs.some((d) => {
+      const x = d.data();
+      return x.leadForm === 'eligibility_check' && x.metaEvent === 'Lead' && now - Number(x.created || 0) < LEAD_ONCE_WINDOW_MS;
+    });
+    const metaEvent: 'Lead' | 'Contact' = qualified && !suspect && !alreadyCounted ? 'Lead' : 'Contact';
+
     const utmParams: Record<string, string> = {};
     if (body.utmParams && typeof body.utmParams === 'object') {
       for (const [k, v] of Object.entries(body.utmParams as Record<string, unknown>).slice(0, 20)) {
@@ -129,6 +142,7 @@ export async function POST(request: NextRequest) {
       fbc,
       fbp,
       eventId,
+      metaEvent,
       captchaScore,
       suspect,
     };
@@ -136,7 +150,7 @@ export async function POST(request: NextRequest) {
     const docRef = await adminDb.collection('Form').add(formData);
 
     const capi = await sendCapiEvent({
-      eventName: qualified && !suspect ? 'Lead' : 'Contact',
+      eventName: metaEvent,
       eventId,
       eventSourceUrl: submissionUrl || 'https://www.credsettle.com/check-eligibility',
       phone10: phone,
@@ -147,7 +161,7 @@ export async function POST(request: NextRequest) {
     });
     await docRef.update({ capiSent: capi.sent, capiError: capi.error ?? null }).catch(() => undefined);
 
-    return NextResponse.json({ success: true, qualified, reason, eventId, suspect });
+    return NextResponse.json({ success: true, qualified, reason, eventId, metaEvent });
   } catch (error) {
     if (phone) recentSubmissions.delete(phone);
     console.error('[eligibility] save failed', error);
