@@ -22,11 +22,11 @@ export default function CheckEligibilityPage() {
             Check if your card or loan dues qualify for settlement
           </h1>
           <p className="text-[14px] leading-relaxed text-[#33475F] md:text-[15px]">
-            For salaried and self-employed people with ₹3 lakh or more in credit card or personal loan dues.
-            If you qualify, our legal team calls you within 15 minutes.
+            For people earning ₹25,000 or more a month with ₹3 lakh or more in credit card or personal loan dues.
+            Three quick questions. If you qualify, our legal team calls you within 15 minutes.
           </p>
           <p className="text-[13px] leading-relaxed text-[#4A5D78] md:text-[14px]">
-            Sirf 5 sawaal. Qualify karne par hamari legal team 15 minute mein call karegi.
+            Sirf 3 sawaal. Qualify karne par hamari legal team 15 minute mein call karegi.
           </p>
         </section>
 

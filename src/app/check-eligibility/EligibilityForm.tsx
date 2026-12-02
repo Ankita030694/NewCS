@@ -6,10 +6,8 @@ import { useGoogleReCaptcha } from '@/components/ReCaptchaProvider';
 import { WHATSAPP_NUMBER } from '@/lib/whatsapp';
 import {
   DEBT_BRACKETS,
-  EMPLOYMENT,
   INCOME_BRACKETS,
   LOAN_TYPES,
-  MISSED_EMI,
   type NotQualifiedReason,
   type Option,
 } from '@/lib/eligibility';
@@ -20,24 +18,13 @@ declare global {
   }
 }
 
-const STATES = [
-  'Andaman and Nicobar Islands', 'Andhra Pradesh', 'Arunachal Pradesh', 'Assam', 'Bihar', 'Chandigarh',
-  'Chhattisgarh', 'Dadra and Nagar Haveli and Daman and Diu', 'Delhi', 'Goa', 'Gujarat', 'Haryana',
-  'Himachal Pradesh', 'Jammu and Kashmir', 'Jharkhand', 'Karnataka', 'Kerala', 'Ladakh', 'Lakshadweep',
-  'Madhya Pradesh', 'Maharashtra', 'Manipur', 'Meghalaya', 'Mizoram', 'Nagaland', 'Odisha', 'Puducherry',
-  'Punjab', 'Rajasthan', 'Sikkim', 'Tamil Nadu', 'Telangana', 'Tripura', 'Uttar Pradesh', 'Uttarakhand',
-  'West Bengal',
-];
-
-type Step = 0 | 1 | 2 | 3 | 4 | 5;
+type Step = 0 | 1 | 2 | 3;
 type Result = { qualified: boolean; reason: NotQualifiedReason | null };
 
 const QUESTIONS: { title: string; help: string }[] = [
   { title: 'What kind of loans do you have?', help: 'Choose all that apply.' },
   { title: 'How much do you owe in total?', help: 'Add up all your cards and loans, including interest and charges.' },
-  { title: 'What do you do for work?', help: 'Your plan is paid as a monthly fee, so we ask about income.' },
-  { title: 'What is your monthly income?', help: 'Take-home pay, after deductions.' },
-  { title: 'Have you missed any EMI or card payment?', help: 'Either answer is fine. It helps us plan the call.' },
+  { title: 'What is your monthly income?', help: 'Take-home pay from your job or business. The plan is paid as a monthly fee.' },
   { title: 'Where should our legal team call you?', help: 'We only use this to discuss your case.' },
 ];
 
@@ -63,7 +50,7 @@ const NOT_QUALIFIED_COPY: Record<NotQualifiedReason, { title: string; body: stri
     title: 'Our plans are built for dues of ₹3 lakh or more',
     body: 'Below that, a settlement plan usually costs more than it saves. Talking to your lender about a restructured EMI is often the better first step.',
   },
-  employment: {
+  not_working: {
     title: 'A settlement plan needs a steady monthly income',
     body: 'The plan is paid as a monthly fee while we negotiate with your lenders. When you are working again, take this check again.',
   },
@@ -104,13 +91,9 @@ export default function EligibilityForm() {
   const [step, setStep] = useState<Step>(0);
   const [loanTypes, setLoanTypes] = useState<string[]>([]);
   const [debtBracket, setDebtBracket] = useState('');
-  const [employment, setEmployment] = useState('');
   const [incomeBracket, setIncomeBracket] = useState('');
-  const [missedEmi, setMissedEmi] = useState('');
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
-  const [state, setState] = useState('');
-  const [email, setEmail] = useState('');
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [submitting, setSubmitting] = useState(false);
   const [result, setResult] = useState<Result | null>(null);
@@ -142,8 +125,6 @@ export default function EligibilityForm() {
     const next: Record<string, string> = {};
     if (!name.trim()) next.name = 'Please enter your name.';
     if (!/^[6-9]\d{9}$/.test(phone)) next.phone = 'Enter a 10-digit mobile number starting with 6, 7, 8 or 9.';
-    if (!state) next.state = 'Please choose your state.';
-    if (email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) next.email = 'Please check your email address.';
     setErrors(next);
     return Object.keys(next).length === 0;
   };
@@ -170,13 +151,9 @@ export default function EligibilityForm() {
         body: JSON.stringify({
           name: name.trim(),
           phone,
-          email: email.trim(),
-          state,
           loanTypes,
           debtBracket,
-          employment,
           incomeBracket,
-          missedEmi,
           captchaToken,
           eventId,
           fbc: readCookie('_fbc'),
@@ -193,7 +170,6 @@ export default function EligibilityForm() {
       track('eligibility_submit', { qualified: Boolean(data.qualified) });
       try {
         localStorage.setItem('credsettle:user_phone', phone);
-        if (email.trim()) localStorage.setItem('credsettle:user_email', email.trim().toLowerCase());
       } catch {
         /* storage can be blocked in in-app browsers */
       }
@@ -292,11 +268,9 @@ export default function EligibilityForm() {
         ) : null}
 
         {step === 1 ? DEBT_BRACKETS.map((o) => <OptionButton key={o.value} option={o} selected={debtBracket === o.value} onClick={() => choose(setDebtBracket, 2)(o.value)} />) : null}
-        {step === 2 ? EMPLOYMENT.map((o) => <OptionButton key={o.value} option={o} selected={employment === o.value} onClick={() => choose(setEmployment, 3)(o.value)} />) : null}
-        {step === 3 ? INCOME_BRACKETS.map((o) => <OptionButton key={o.value} option={o} selected={incomeBracket === o.value} onClick={() => choose(setIncomeBracket, 4)(o.value)} />) : null}
-        {step === 4 ? MISSED_EMI.map((o) => <OptionButton key={o.value} option={o} selected={missedEmi === o.value} onClick={() => choose(setMissedEmi, 5)(o.value)} />) : null}
+        {step === 2 ? INCOME_BRACKETS.map((o) => <OptionButton key={o.value} option={o} selected={incomeBracket === o.value} onClick={() => choose(setIncomeBracket, 3)(o.value)} />) : null}
 
-        {step === 5 ? (
+        {step === 3 ? (
           <form onSubmit={submit} noValidate className="flex min-w-0 flex-col gap-4">
             <label htmlFor="elig-name" className="flex flex-col gap-1.5 text-[13px] font-medium text-[#33475F]">
               Full name
@@ -313,21 +287,6 @@ export default function EligibilityForm() {
                   className="min-w-0 flex-1 px-3 py-3 text-[15px] text-[#0C2756] focus:outline-none" />
               </span>
               {errors.phone ? <span className="text-xs text-[#B23A31]">{errors.phone}</span> : null}
-            </label>
-            <label htmlFor="elig-state" className="flex flex-col gap-1.5 text-[13px] font-medium text-[#33475F]">
-              State
-              <select id="elig-state" name="state" value={state} onChange={(e) => setState(e.target.value)}
-                className="w-full min-w-0 rounded-xl border border-[#DCE6F2] bg-white px-3 py-3 text-[15px] text-[#0C2756] focus:border-[#1D5BA8] focus:outline-none focus:ring-2 focus:ring-[#E3EEFB]">
-                <option value="">Choose your state</option>
-                {STATES.map((s) => <option key={s} value={s}>{s}</option>)}
-              </select>
-              {errors.state ? <span className="text-xs text-[#B23A31]">{errors.state}</span> : null}
-            </label>
-            <label htmlFor="elig-email" className="flex flex-col gap-1.5 text-[13px] font-medium text-[#33475F]">
-              <span>Email <span className="font-normal text-[#6B7C93]">(optional)</span></span>
-              <input id="elig-email" name="email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)}
-                className="rounded-xl border border-[#DCE6F2] px-4 py-3 text-[15px] text-[#0C2756] focus:border-[#1D5BA8] focus:outline-none focus:ring-2 focus:ring-[#E3EEFB]" />
-              {errors.email ? <span className="text-xs text-[#B23A31]">{errors.email}</span> : null}
             </label>
             {errors.form ? <p role="alert" className="rounded-xl bg-[#FAE6E3] px-4 py-3 text-[14px] text-[#B23A31]">{errors.form}</p> : null}
             <button type="submit" disabled={submitting}

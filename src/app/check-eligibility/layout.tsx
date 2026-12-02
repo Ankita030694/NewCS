@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Loan Settlement Eligibility Check | CredSettle India',
   description:
-    'Answer five quick questions to see if your credit card or personal loan dues of ₹3 lakh or more qualify for a lawyer-led settlement plan with CredSettle.',
+    'Answer three quick questions to see if your credit card or personal loan dues of ₹3 lakh or more qualify for a lawyer-led settlement plan with CredSettle.',
   alternates: { canonical: 'https://www.credsettle.com/check-eligibility' },
   robots: { index: false, follow: false, googleBot: { index: false, follow: false } },
 };

@@ -2,11 +2,8 @@ import { NextRequest, NextResponse } from 'next/server';
 import { adminDb } from '@/lib/firebaseAdmin';
 import {
   DEBT_BRACKETS,
-  EMPLOYMENT,
-  EMPLOYMENT_CRM_LABEL,
   INCOME_BRACKETS,
   LOAN_TYPES,
-  MISSED_EMI,
   answersAreValid,
   checkEligibility,
   labelOf,
@@ -25,7 +22,6 @@ import { sendCapiEvent } from '@/lib/metaCapi';
 const recentSubmissions = new Map<string, number>();
 
 const VALID_MOBILE = /^[6-9]\d{9}$/;
-const VALID_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const str = (v: unknown, max = 200) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 
 function readCookie(header: string | null, name: string): string {
@@ -57,20 +53,14 @@ export async function POST(request: NextRequest) {
 
     const name = str(body.name, 80);
     phone = str(body.phone, 20).replace(/\D/g, '').replace(/^(91|0)(?=\d{10}$)/, '');
-    const email = str(body.email, 120).toLowerCase();
-    const state = str(body.state, 60);
     const answers: EligibilityAnswers = {
       loanTypes: Array.isArray(body.loanTypes) ? body.loanTypes.map((v: unknown) => str(v, 30)).slice(0, 5) : [],
       debtBracket: str(body.debtBracket, 30),
-      employment: str(body.employment, 30),
       incomeBracket: str(body.incomeBracket, 30),
-      missedEmi: str(body.missedEmi, 10),
     };
 
     if (!name) return NextResponse.json({ error: 'Please enter your name.' }, { status: 400 });
     if (!VALID_MOBILE.test(phone)) return NextResponse.json({ error: 'Please enter a valid 10-digit mobile number.' }, { status: 400 });
-    if (email && !VALID_EMAIL.test(email)) return NextResponse.json({ error: 'Please check your email address.' }, { status: 400 });
-    if (!state) return NextResponse.json({ error: 'Please choose your state.' }, { status: 400 });
     if (!answersAreValid(answers)) return NextResponse.json({ error: 'Please answer every question.' }, { status: 400 });
 
     const now = Date.now();
@@ -103,12 +93,10 @@ export async function POST(request: NextRequest) {
 
     const loanLabels = answers.loanTypes.map((v) => labelOf(LOAN_TYPES, v)).join(', ');
     const debtLabel = labelOf(DEBT_BRACKETS, answers.debtBracket);
-    const workLabel = labelOf(EMPLOYMENT, answers.employment);
     const incomeLabel = labelOf(INCOME_BRACKETS, answers.incomeBracket);
-    const missedLabel = answers.missedEmi === 'yes' ? 'Yes' : 'No';
     const summary =
       `[Eligibility Check - ${qualified ? 'Qualified' : 'Not qualified'}] Loans: ${loanLabels} | Total debt: ${debtLabel}` +
-      ` | Work: ${workLabel} | Income: ${incomeLabel} | Missed EMI: ${missedLabel}`;
+      ` | Monthly income: ${incomeLabel}`;
 
     const today = new Date(now).toLocaleDateString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Asia/Kolkata' }).replace(/\//g, '-');
 
@@ -116,9 +104,9 @@ export async function POST(request: NextRequest) {
       // Fields every CredSettle form writes (the CRM sync reads these)
       name,
       number: phone,
-      email,
-      city: state,
-      state,
+      email: '',
+      city: '',
+      state: '',
       created: now,
       date: today,
       queries: summary,
@@ -126,8 +114,8 @@ export async function POST(request: NextRequest) {
       canPay: debtLabel,
       creditCardDues: '',
       personalLoanDues: '',
-      employmentStatus: EMPLOYMENT_CRM_LABEL[answers.employment] ?? '',
-      monthlyIncome: incomeLabel,
+      employmentStatus: answers.incomeBracket === 'not_working' ? 'Not employed' : '',
+      monthlyIncome: answers.incomeBracket === 'not_working' ? '' : incomeLabel,
       harassment: '',
       submissionUrl,
       utmParams,
@@ -137,9 +125,7 @@ export async function POST(request: NextRequest) {
       notQualifiedReason: reason,
       loanTypes: answers.loanTypes,
       debtBracket: answers.debtBracket,
-      employment: answers.employment,
       incomeBracket: answers.incomeBracket,
-      missedEmi: answers.missedEmi,
       fbc,
       fbp,
       eventId,
@@ -154,8 +140,6 @@ export async function POST(request: NextRequest) {
       eventId,
       eventSourceUrl: submissionUrl || 'https://www.credsettle.com/check-eligibility',
       phone10: phone,
-      email,
-      state,
       fbc,
       fbp,
       clientIp: (request.headers.get('x-forwarded-for') || '').split(',')[0].trim() || undefined,
