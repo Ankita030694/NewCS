@@ -60,6 +60,33 @@ const NOT_QUALIFIED_COPY: Record<NotQualifiedReason, { title: string; body: stri
   },
 };
 
+/** The same PayU link the /thank-you page uses; its webhook marks the lead as paid by phone number. */
+const PRIORITY_CALL_PAY_URL = 'https://u.payu.in/VrqKjNFWqiOB';
+
+/** Optional ₹11 offer shown under both results. The free call stays as it is. */
+function PriorityCallOffer({ phone, qualified }: { phone: string; qualified: boolean }) {
+  return (
+    <div className="flex flex-col gap-3 rounded-xl border border-[#DCE6F2] bg-[#F4F8FC] p-4">
+      <div className="flex flex-col gap-1">
+        <span className="text-xs font-semibold uppercase tracking-[0.08em] text-[#4A5D78]">Optional</span>
+        <h3 className="text-[17px] font-semibold leading-snug text-[#0C2756]">Pay ₹11 and our legal team calls you first</h3>
+        <p className="text-[13px] leading-relaxed text-[#4A5D78]">
+          On the payment page, enter the same mobile number, <b className="text-[#0C2756]">+91 {phone}</b>, so we know it is you.
+        </p>
+      </div>
+      <a
+        href={PRIORITY_CALL_PAY_URL}
+        target="_blank"
+        rel="nofollow noopener noreferrer"
+        onClick={() => track('eligibility_priority_click', { qualified })}
+        className="inline-flex items-center justify-center rounded-xl bg-[#0C2756] px-5 py-3.5 text-[15px] font-semibold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D5BA8] focus-visible:ring-offset-2"
+      >
+        Pay ₹11
+      </a>
+    </div>
+  );
+}
+
 function OptionButton({ option, selected, onClick, multi }: { option: Option; selected: boolean; onClick: () => void; multi?: boolean }) {
   return (
     <button
@@ -205,6 +232,7 @@ export default function EligibilityForm() {
             >
               Message us on WhatsApp
             </a>
+            <PriorityCallOffer phone={phone} qualified />
           </div>
         ) : (
           <div className="flex flex-col gap-4">
@@ -212,6 +240,7 @@ export default function EligibilityForm() {
             <h2 className="text-2xl font-semibold leading-snug">{NOT_QUALIFIED_COPY[result.reason ?? 'debt'].title}</h2>
             <p className="text-[15px] leading-relaxed text-[#33475F]">{NOT_QUALIFIED_COPY[result.reason ?? 'debt'].body}</p>
             <p className="text-[14px] text-[#4A5D78]">We have saved your details. If another plan fits your case, our team may contact you.</p>
+            <PriorityCallOffer phone={phone} qualified={false} />
             <div className="flex flex-col gap-2">
               <span className="text-xs font-semibold uppercase tracking-[0.08em] text-[#4A5D78]">Free guides</span>
               <a href="/rbi-rules-for-recovery-agents" className="rounded-xl border border-[#DCE6F2] px-4 py-3 text-[14px] font-medium hover:border-[#9DB8DA]">RBI rules recovery agents must follow</a>
