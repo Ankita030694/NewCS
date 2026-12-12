@@ -206,6 +206,9 @@ export default function HdfcCreditCardSettlementPercentagePage() {
               <li><strong>Everything in writing.</strong> The letter should show your masked card number, the total outstanding, the settled amount, the payment dates and a reference number. See the full{' '}
                 <Link href="/credit-card-settlement-letter-format" className={linkClass}>credit card settlement letter checklist</Link>.</li>
               <li><strong>Pay the card account.</strong> Pay only to your HDFC card account or HDFC&apos;s official payment channels, never to an agent&apos;s personal account or UPI ID.</li>
+              <li><strong>Confirm with HDFC directly.</strong> Use the{' '}
+                <Link href="/hdfc-credit-card-settlement-email-id-and-number" className={linkClass}>official HDFC credit card email and grievance numbers</Link>{' '}
+                to check the reference number before paying.</li>
             </ul>
           </section>
 

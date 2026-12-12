@@ -451,6 +451,12 @@ export default function SbiCardSettlementContactClient() {
               >
                 Get NOC After Settlement &rarr;
               </Link>
+              <Link
+                href="/hdfc-credit-card-settlement-email-id-and-number"
+                className="block p-2.5 rounded-xl border border-slate-100 hover:border-blue-200 hover:bg-blue-50/50 font-semibold text-slate-800"
+              >
+                HDFC Card Settlement Email &amp; Number &rarr;
+              </Link>
             </div>
           </aside>
         </div>
