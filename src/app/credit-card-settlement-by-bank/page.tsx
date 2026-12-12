@@ -12,7 +12,7 @@ const PAGE_URL = 'https://www.credsettle.com/credit-card-settlement-by-bank';
 const TITLE = 'Credit Card Settlement by Bank: All Issuers | CredSettle';
 const H1 = 'Credit Card Settlement by Bank: Find Your Card Issuer';
 const DESCRIPTION =
-  'Pick your card issuer from HDFC, SBI Card, ICICI, Axis, PSU, foreign and small finance banks to see its settlement process, letter and NOC steps for ₹3L+.';
+  'Pick your card issuer from HDFC, SBI Card, ICICI, Axis, PSU, foreign and small finance banks to see its settlement steps for ₹3L+ total debt.';
 const PUBLISHED = '2026-11-26T10:00:00+05:30';
 
 export const metadata: Metadata = {
@@ -345,7 +345,7 @@ export default function CreditCardSettlementByBankPage() {
           </aside>
         </div>
       </main>
-      <Footer />
+      <Footer hideFunnel />
     </div>
   );
 }
