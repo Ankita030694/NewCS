@@ -384,6 +384,9 @@ export default function HdfcCreditCardSettlementClient() {
                 <Link href="/tools/credit-card-minimum-due-calculator" className="block text-blue-600 hover:underline font-medium">
                   Credit Card Minimum Due &amp; OTS Calculator
                 </Link>
+                <Link href="/hdfc-credit-card-settlement-percentage" className="block text-blue-600 hover:underline font-medium">
+                  HDFC Credit Card Settlement Percentage
+                </Link>
               </div>
             </div>
           </aside>

@@ -483,6 +483,12 @@ export default function HdfcCardBlockedClient() {
               >
                 SBI Card Blocked for Non-Payment &rarr;
               </Link>
+              <Link
+                href="/hdfc-credit-card-settlement-percentage"
+                className="block p-2.5 rounded-xl border border-slate-100 hover:border-blue-200 hover:bg-blue-50/50 font-semibold text-slate-800"
+              >
+                HDFC Card Settlement Percentage &rarr;
+              </Link>
             </div>
           </aside>
         </div>

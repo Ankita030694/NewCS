@@ -70,6 +70,7 @@ const ISSUER_GUIDES: Record<string, { label: string; href: string }[]> = {
   hdfc: [
     { label: 'HDFC card blocked for non-payment', href: '/hdfc-credit-card-blocked-due-to-non-payment' },
     { label: 'HDFC credit card settlement guide', href: '/credit-card-settlement-hdfc' },
+    { label: 'HDFC card settlement percentage', href: '/hdfc-credit-card-settlement-percentage' },
   ],
   sbi: [
     { label: 'SBI Card blocked for non-payment', href: '/sbi-credit-card-blocked-due-to-non-payment' },

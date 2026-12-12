@@ -18,6 +18,10 @@ export const metadata: Metadata = {
 
 const sitemapLinks = [
   {
+    title: "HDFC Credit Card Settlement %: Ranges, Rules and Checks",
+    href: "/hdfc-credit-card-settlement-percentage",
+  },
+  {
     title: "Credit Card Settlement Letter: Format, Sample and Checks",
     href: "/credit-card-settlement-letter-format",
   },

@@ -243,6 +243,7 @@ export default function CreditCardSettlementLetterFormatPage() {
               <li><Link href="/sbi-credit-card-settlement-email-id-and-number" className="block rounded-xl border border-slate-200 bg-white p-4 font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700">SBI Card settlement email ID and number</Link></li>
               <li><Link href="/credit-card-settlement-by-bank" className="block rounded-xl border border-slate-200 bg-white p-4 font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700">Settlement help for every card issuer</Link></li>
               <li><Link href="/credit-card-blocked-due-to-non-payment" className="block rounded-xl border border-slate-200 bg-white p-4 font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700">Credit card blocked due to non-payment</Link></li>
+              <li><Link href="/hdfc-credit-card-settlement-percentage" className="block rounded-xl border border-slate-200 bg-white p-4 font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700">HDFC credit card settlement percentage</Link></li>
             </ul>
           </section>
 
