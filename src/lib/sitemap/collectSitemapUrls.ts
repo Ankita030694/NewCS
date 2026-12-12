@@ -3977,6 +3977,7 @@ async function collectRawUrls(): Promise<SitemapUrl[]> {
 
   // Credit card issuer directory (lane #1 hub page, 2026-11-26)
   urls.push({ loc: `${baseUrl}/credit-card-settlement-by-bank`, priority: 0.9, changefreq: 'weekly' });
+  urls.push({ loc: `${baseUrl}/credit-card-settlement-letter-format`, priority: 0.8, changefreq: 'monthly' });
 
   // Entries that were previously hand-written as raw XML after the generated list.
   urls.push({ loc: 'https://www.credsettle.com/loan-settlement-for-senior-citizens-pension-holders-india', priority: 0.8, changefreq: 'weekly' });

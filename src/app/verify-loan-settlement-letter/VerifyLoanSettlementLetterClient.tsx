@@ -724,6 +724,9 @@ Place: [City, State]`}
                 <Link href="/legal-help-for-non-closure-of-settled-loan" className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:border-[#1886ff] hover:text-[#1886ff] transition-colors shadow-2xs">
                   Legal Help for Non-Closure of Settled Loan
                 </Link>
+                <Link href="/credit-card-settlement-letter-format" className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:border-[#1886ff] hover:text-[#1886ff] transition-colors shadow-2xs">
+                  Credit Card Settlement Letter Format
+                </Link>
               </div>
             </div>
 

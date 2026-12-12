@@ -479,6 +479,12 @@ export default function RblSettlementLetterClient() {
               >
                 Settlement &amp; NOC Format Guide &rarr;
               </Link>
+              <Link
+                href="/credit-card-settlement-letter-format"
+                className="block p-2.5 rounded-xl border border-slate-100 hover:border-blue-200 hover:bg-blue-50/50 font-semibold text-slate-800"
+              >
+                Any Issuer: Card Settlement Letter Format &rarr;
+              </Link>
             </div>
           </aside>
         </div>

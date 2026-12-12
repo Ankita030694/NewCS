@@ -18,6 +18,10 @@ export const metadata: Metadata = {
 
 const sitemapLinks = [
   {
+    title: "Credit Card Settlement Letter: Format, Sample and Checks",
+    href: "/credit-card-settlement-letter-format",
+  },
+  {
     title: "Interest Charged on Undisbursed Personal Credit Line",
     href: "/interest-charged-undisbursed-personal-credit-line-rbi",
   },

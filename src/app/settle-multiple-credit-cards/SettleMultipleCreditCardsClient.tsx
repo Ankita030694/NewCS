@@ -2187,6 +2187,9 @@ export default function SettleMultipleCreditCardsClient() {
                 <Link href="/credit-card-settlement-by-bank" className="block text-blue-700 hover:underline font-medium">
                   Credit Card Settlement by Bank: All Issuers &rarr;
                 </Link>
+                <Link href="/credit-card-settlement-letter-format" className="block text-blue-700 hover:underline font-medium">
+                  Credit Card Settlement Letter Format &rarr;
+                </Link>
               </div>
             </div>
 

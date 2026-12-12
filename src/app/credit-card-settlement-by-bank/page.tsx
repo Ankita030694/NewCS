@@ -282,6 +282,10 @@ export default function CreditCardSettlementByBankPage() {
                 <CreditCard className="w-4 h-4" aria-hidden="true" />
                 <span>Settling several cards at once</span>
               </Link>
+              <Link href="/credit-card-settlement-letter-format" className="inline-flex items-center gap-1.5 text-blue-700 hover:underline">
+                <FileCheck2 className="w-4 h-4" aria-hidden="true" />
+                <span>Credit card settlement letter format</span>
+              </Link>
             </p>
           </section>
 
