@@ -599,6 +599,10 @@
   "modified": "2026-11-26",
   "created": "2026-11-21"
  },
+ "/check-eligibility": {
+  "modified": "2026-12-08",
+  "created": "2026-12-02"
+ },
  "/check-free-cibil-score": {
   "modified": "2026-11-26",
   "created": "2026-07-23"
@@ -824,7 +828,7 @@
   "created": "2026-11-11"
  },
  "/credit-card-settlement-by-bank": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-12",
   "created": "2026-11-26"
  },
  "/credit-card-settlement-calculator": {
@@ -836,12 +840,16 @@
   "created": "2026-09-02"
  },
  "/credit-card-settlement-hdfc": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-12",
   "created": "2026-07-08"
  },
  "/credit-card-settlement-kaise-hota-hai": {
   "modified": "2026-11-26",
   "created": "2026-09-01"
+ },
+ "/credit-card-settlement-letter-format": {
+  "modified": "2026-12-12",
+  "created": "2026-12-12"
  },
  "/credit-card-settlement-process": {
   "modified": "2026-11-26",
@@ -1164,8 +1172,16 @@
   "created": "2026-03-28"
  },
  "/hdfc-credit-card-blocked-due-to-non-payment": {
-  "modified": "2026-11-11",
+  "modified": "2026-12-12",
   "created": "2026-11-11"
+ },
+ "/hdfc-credit-card-settlement-email-id-and-number": {
+  "modified": "2026-12-12",
+  "created": "2026-12-12"
+ },
+ "/hdfc-credit-card-settlement-percentage": {
+  "modified": "2026-12-12",
+  "created": "2026-12-12"
  },
  "/hdfc-personal-loan-settlement-policy": {
   "modified": "2026-11-26",
@@ -1404,12 +1420,16 @@
   "created": "2026-09-04"
  },
  "/icici-credit-card-blocked-due-to-non-payment": {
-  "modified": "2026-11-11",
+  "modified": "2026-12-12",
   "created": "2026-11-11"
  },
  "/icici-credit-card-settlement": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-12",
   "created": "2026-07-08"
+ },
+ "/icici-credit-card-settlement-percentage": {
+  "modified": "2026-12-12",
+  "created": "2026-12-12"
  },
  "/idfc-first-bank-loan-settlement": {
   "modified": "2026-11-26",
@@ -2324,7 +2344,7 @@
   "created": "2026-02-24"
  },
  "/rbl-credit-card-settlement-letter-format": {
-  "modified": "2026-11-11",
+  "modified": "2026-12-12",
   "created": "2026-11-11"
  },
  "/receive-documents-after-loan-pre-closure": {
@@ -2444,7 +2464,7 @@
   "created": "2026-11-11"
  },
  "/sbi-credit-card-settlement-email-id-and-number": {
-  "modified": "2026-11-11",
+  "modified": "2026-12-12",
   "created": "2026-11-11"
  },
  "/sbi-ots-scheme-2027": {
@@ -2732,7 +2752,7 @@
   "created": "2026-07-15"
  },
  "/settle-multiple-credit-cards": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-12",
   "created": "2026-09-02"
  },
  "/settle-multiple-personal-loans": {
@@ -2760,7 +2780,7 @@
   "created": "2026-11-21"
  },
  "/sitemap": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-12",
   "created": "2026-08-13"
  },
  "/smart-ways-to-manage-emi-payment": {
@@ -2988,7 +3008,7 @@
   "created": "2026-10-15"
  },
  "/verify-loan-settlement-letter": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-12",
   "created": "2026-08-21"
  },
  "/voluntary-surrender-vehicle-car-loan-shortfall": {
