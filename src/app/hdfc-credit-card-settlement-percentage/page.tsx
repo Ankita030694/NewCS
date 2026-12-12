@@ -222,6 +222,7 @@ export default function HdfcCreditCardSettlementPercentagePage() {
               <li><Link href="/credit-card-settlement-hdfc" className="block rounded-xl border border-slate-200 bg-white p-4 font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700">HDFC card settlement guide</Link></li>
               <li><Link href="/credit-card-settlement-by-bank" className="block rounded-xl border border-slate-200 bg-white p-4 font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700">Settlement help for every card issuer</Link></li>
               <li><Link href="/settle-multiple-credit-cards" className="block rounded-xl border border-slate-200 bg-white p-4 font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700">Settling several credit cards together</Link></li>
+              <li><Link href="/icici-credit-card-settlement-percentage" className="block rounded-xl border border-slate-200 bg-white p-4 font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700">Compare: ICICI card settlement percentage</Link></li>
             </ul>
           </section>
 

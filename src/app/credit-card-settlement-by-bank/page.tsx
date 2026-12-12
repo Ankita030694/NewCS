@@ -80,6 +80,7 @@ const ISSUER_GUIDES: Record<string, { label: string; href: string }[]> = {
   icici: [
     { label: 'ICICI card blocked for non-payment', href: '/icici-credit-card-blocked-due-to-non-payment' },
     { label: 'ICICI credit card settlement guide', href: '/icici-credit-card-settlement' },
+    { label: 'ICICI card settlement percentage', href: '/icici-credit-card-settlement-percentage' },
   ],
   kotak: [{ label: 'Kotak card settlement percentage', href: '/kotak-credit-card-settlement-percentage' }],
   rbl: [{ label: 'RBL settlement letter format', href: '/rbl-credit-card-settlement-letter-format' }],

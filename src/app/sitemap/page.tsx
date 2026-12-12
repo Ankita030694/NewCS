@@ -18,6 +18,10 @@ export const metadata: Metadata = {
 
 const sitemapLinks = [
   {
+    title: "ICICI Credit Card Settlement %: Bands, Charges and Offers",
+    href: "/icici-credit-card-settlement-percentage",
+  },
+  {
     title: "HDFC Credit Card Settlement Email ID, Number and Letter",
     href: "/hdfc-credit-card-settlement-email-id-and-number",
   },

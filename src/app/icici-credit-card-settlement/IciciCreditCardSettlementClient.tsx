@@ -402,6 +402,9 @@ export default function IciciCreditCardSettlementClient() {
                 <Link href="/credit-card-over-limit-and-late-fee-before-settlement" className="block text-blue-600 hover:underline font-medium">
                   Card Over-Limit &amp; Late Fees Before OTS
                 </Link>
+                <Link href="/icici-credit-card-settlement-percentage" className="block text-blue-600 hover:underline font-medium">
+                  ICICI Credit Card Settlement Percentage
+                </Link>
               </div>
 
             </div>

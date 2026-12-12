@@ -15,6 +15,7 @@ Settlement is a last resort: a settled account is reported as "Settled" to credi
 - [RBL credit card settlement letter format](https://www.credsettle.com/rbl-credit-card-settlement-letter-format)
 - [Credit card settlement letter format, sample request letter and checks](https://www.credsettle.com/credit-card-settlement-letter-format)
 - [HDFC credit card settlement percentage: indicative ranges and rules](https://www.credsettle.com/hdfc-credit-card-settlement-percentage)
+- [ICICI credit card settlement percentage: indicative bands, charges and offers](https://www.credsettle.com/icici-credit-card-settlement-percentage)
 
 ## PSU bank OTS schemes
 - [PSU bank OTS deadlines before 31 March 2027](https://www.credsettle.com/psu-bank-ots-deadline-march-31-2027)

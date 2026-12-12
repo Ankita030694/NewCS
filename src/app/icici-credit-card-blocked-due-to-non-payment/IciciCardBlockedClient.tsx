@@ -462,6 +462,12 @@ export default function IciciCardBlockedClient() {
               >
                 SBI Card Blocked Guide &rarr;
               </Link>
+              <Link
+                href="/icici-credit-card-settlement-percentage"
+                className="block p-2.5 rounded-xl border border-slate-100 hover:border-blue-200 hover:bg-blue-50/50 font-semibold text-slate-800"
+              >
+                ICICI Card Settlement Percentage &rarr;
+              </Link>
             </div>
           </aside>
         </div>
