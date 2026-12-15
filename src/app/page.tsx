@@ -9,6 +9,7 @@ import Blogs from "@/components/Blogs";
 import FAQ from "@/components/FAQ";
 import { homeFaqItems } from "@/data/faq";
 import Footer from "@/components/Footer";
+import NotALenderDisclaimer from "@/components/NotALenderDisclaimer";
 import Script from "next/script";
 import type { Metadata } from "next";
 
@@ -133,6 +134,7 @@ export default function Home() {
       />
 
       <HeroSection />
+      <NotALenderDisclaimer className="py-6 md:py-8" />
       <AboutUsSection />
       <WhyCredSettle />
       <InteractiveLeadFunnel />

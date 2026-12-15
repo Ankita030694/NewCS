@@ -1011,6 +1011,12 @@ async function collectRawUrls(): Promise<SitemapUrl[]> {
     changefreq: 'yearly'
   });
 
+  urls.push({
+    loc: `${baseUrl}/support`,
+    priority: 0.5, // App support page (App Store support URL)
+    changefreq: 'yearly'
+  });
+
   // Generic SEO Educational Pages
   urls.push({
     loc: `${baseUrl}/personal-loan-settlement`,
