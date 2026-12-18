@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { useGoogleReCaptcha } from '@/components/ReCaptchaProvider';
+import { clarityLead } from '@/lib/clarity';
 
 interface FunnelDraft {
   legalIssue: string;
@@ -557,6 +558,8 @@ export default function InteractiveLeadFunnel({
         throw new Error(result.error || 'Failed to submit details');
       }
 
+      clarityLead('funnel');
+
       try {
         localStorage.removeItem(storageKey);
       } catch {
@@ -609,7 +612,8 @@ export default function InteractiveLeadFunnel({
       onFocusCapture={notifyFunnelActive}
     >
       <div className="max-w-2xl mx-auto">
-        <div className="bg-white rounded-2xl border border-gray-200 p-5 sm:p-7 md:p-8 shadow-sm">
+        {/* Masked in Clarity recordings: answers reveal debt size, lender and contact details */}
+        <div data-clarity-mask="true" className="bg-white rounded-2xl border border-gray-200 p-5 sm:p-7 md:p-8 shadow-sm">
           {/* Header */}
           <div className="mb-6">
             <p className="text-xl sm:text-2xl font-bold text-gray-900 mb-1">

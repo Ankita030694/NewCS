@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { useGoogleReCaptcha } from '@/components/ReCaptchaProvider';
+import { clarityLead } from '@/lib/clarity';
 import {
   getNuanceForPath,
   DEBT_BRACKETS,
@@ -285,6 +286,8 @@ export default function GlobalPopupForm() {
         throw new Error(data.error || 'Failed to submit your details. Please try again.');
       }
 
+      clarityLead('popup');
+
       // Meta Pixel advanced matching parameters
       if (typeof window !== 'undefined') {
         localStorage.setItem('credsettle:user_email', email.trim().toLowerCase());
@@ -316,7 +319,8 @@ export default function GlobalPopupForm() {
       aria-modal="true"
       aria-labelledby="modal-funnel-heading"
     >
-      <div className="relative w-full max-w-xl bg-white rounded-2xl sm:rounded-3xl border border-gray-200 shadow-2xl p-5 sm:p-7 md:p-8 max-h-[92vh] overflow-y-auto animate-in zoom-in-95 duration-200">
+      {/* Masked in Clarity recordings: answers reveal debt size, lender and contact details */}
+      <div data-clarity-mask="true" className="relative w-full max-w-xl bg-white rounded-2xl sm:rounded-3xl border border-gray-200 shadow-2xl p-5 sm:p-7 md:p-8 max-h-[92vh] overflow-y-auto animate-in zoom-in-95 duration-200">
         {/* Close Button */}
         <button
           onClick={handleClose}

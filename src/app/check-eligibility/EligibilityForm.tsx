@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { track } from '@vercel/analytics';
 import { useGoogleReCaptcha } from '@/components/ReCaptchaProvider';
+import { clarityEvent, clarityLead } from '@/lib/clarity';
 import { WHATSAPP_NUMBER } from '@/lib/whatsapp';
 import {
   DEBT_BRACKETS,
@@ -78,7 +79,10 @@ function PriorityCallOffer({ phone, qualified }: { phone: string; qualified: boo
         href={PRIORITY_CALL_PAY_URL}
         target="_blank"
         rel="nofollow noopener noreferrer"
-        onClick={() => track('eligibility_priority_click', { qualified })}
+        onClick={() => {
+          track('eligibility_priority_click', { qualified });
+          clarityEvent('eligibility_priority_click');
+        }}
         className="inline-flex items-center justify-center rounded-xl bg-[#0C2756] px-5 py-3.5 text-[15px] font-semibold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D5BA8] focus-visible:ring-offset-2"
       >
         Pay ₹11
@@ -135,6 +139,7 @@ export default function EligibilityForm() {
     if (startedRef.current) return;
     startedRef.current = true;
     track('eligibility_start');
+    clarityEvent('eligibility_start');
   };
 
   const choose = (setter: (v: string) => void, next: Step) => (value: string) => {
@@ -195,6 +200,7 @@ export default function EligibilityForm() {
       // The server picks the event, so the browser and the Conversions API always send the same one.
       window.fbq?.('track', data.metaEvent === 'Lead' ? 'Lead' : 'Contact', {}, { eventID: data.eventId || eventId });
       track('eligibility_submit', { qualified: Boolean(data.qualified) });
+      clarityLead('eligibility', { eligibility_qualified: data.qualified ? 'yes' : 'no' });
       try {
         localStorage.setItem('credsettle:user_phone', phone);
       } catch {
@@ -210,7 +216,7 @@ export default function EligibilityForm() {
 
   if (result) {
     return (
-      <div ref={cardRef} className="min-w-0 scroll-mt-4 rounded-2xl border border-[#DCE6F2] bg-white p-5 shadow-[0_8px_24px_rgba(12,39,86,0.06)] md:p-7">
+      <div ref={cardRef} data-clarity-mask="true" className="min-w-0 scroll-mt-4 rounded-2xl border border-[#DCE6F2] bg-white p-5 shadow-[0_8px_24px_rgba(12,39,86,0.06)] md:p-7">
         {result.qualified ? (
           <div className="flex flex-col gap-4">
             <span className="w-fit rounded-full bg-[#E2F3EA] px-3 py-1 text-xs font-semibold text-[#1C7C4E]">You qualify</span>
@@ -259,7 +265,7 @@ export default function EligibilityForm() {
   const q = QUESTIONS[step];
 
   return (
-    <div ref={cardRef} className="min-w-0 scroll-mt-4 rounded-2xl border border-[#DCE6F2] bg-white p-5 shadow-[0_8px_24px_rgba(12,39,86,0.06)] md:p-7">
+    <div ref={cardRef} data-clarity-mask="true" className="min-w-0 scroll-mt-4 rounded-2xl border border-[#DCE6F2] bg-white p-5 shadow-[0_8px_24px_rgba(12,39,86,0.06)] md:p-7">
       <div className="mb-5 flex flex-col gap-2">
         <div className="flex items-center justify-between text-xs font-medium text-[#4A5D78]">
           <span>Step {step + 1} of {QUESTIONS.length}</span>

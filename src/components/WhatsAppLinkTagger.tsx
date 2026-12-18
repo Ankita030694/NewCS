@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { track } from "@vercel/analytics";
+import { clarityEvent, clarityUpgrade } from "@/lib/clarity";
 import { LEGACY_WHATSAPP_NUMBERS, WHATSAPP_NUMBER, pageTag } from "@/lib/whatsapp";
 
 const DEFAULT_TEXT = "I want to settle my loans";
@@ -50,13 +51,19 @@ export default function WhatsAppLinkTagger() {
       const next = retagWhatsAppUrl(link.href);
       if (!next) return;
       track("whatsapp_click", { page: window.location.pathname });
+      clarityEvent("whatsapp_click");
+      clarityUpgrade("whatsapp_click");
       link.href = next;
     };
 
     const originalOpen = window.open;
     window.open = function (url?: string | URL, target?: string, features?: string) {
       const next = url ? retagWhatsAppUrl(String(url)) : null;
-      if (next) track("whatsapp_click", { page: window.location.pathname });
+      if (next) {
+        track("whatsapp_click", { page: window.location.pathname });
+        clarityEvent("whatsapp_click");
+        clarityUpgrade("whatsapp_click");
+      }
       return originalOpen.call(window, next || url, target, features);
     } as typeof window.open;
 

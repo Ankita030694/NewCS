@@ -2,6 +2,7 @@
 import { useEffect, useState, useRef } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useGoogleReCaptcha } from '@/components/ReCaptchaProvider';
+import { clarityLead } from '@/lib/clarity';
 
 export default function ContactForm() {
   const router = useRouter();
@@ -202,6 +203,8 @@ export default function ContactForm() {
         console.log('Data Submitted!', result);
       }
 
+      clarityLead('contact');
+
       // Save user data for Meta Pixel Advanced Matching
       localStorage.setItem('credsettle:user_email', formData.email.trim().toLowerCase());
       localStorage.setItem('credsettle:user_phone', formData.number.trim());
@@ -271,7 +274,8 @@ export default function ContactForm() {
          <span className="text-red-500">*</span> We do not provide Loans. We only help in Loan Settlement.
         </span>
       </div>
-      <form onSubmit={onSubmit} className="space-y-3 md:space-y-4 w-full">
+      {/* Masked in Clarity recordings: the form holds contact details */}
+      <form onSubmit={onSubmit} data-clarity-mask="true" className="space-y-3 md:space-y-4 w-full">
         <div>
           <label htmlFor="name" className="block mb-1 text-xs md:text-sm" style={{ color: '#0C2756' }}>
             <span style={{ color: 'red' }}>*</span> Name

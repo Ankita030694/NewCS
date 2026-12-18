@@ -7,6 +7,7 @@ import WhatsAppWidget from "@/components/WhatsAppWidget";
 import WhatsAppLinkTagger from "@/components/WhatsAppLinkTagger";
 import GlobalPopupForm from "@/components/GlobalPopupForm";
 import ReCaptchaProvider from "@/components/ReCaptchaProvider";
+import MicrosoftClarity from "@/components/MicrosoftClarity";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -127,6 +128,7 @@ export default function RootLayout({
         <ReCaptchaProvider>
           {children}
           <Analytics />
+          <MicrosoftClarity />
           <GlobalPopupForm />
           <WhatsAppWidget />
           <WhatsAppLinkTagger />
