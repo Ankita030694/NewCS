@@ -64,7 +64,7 @@ const fetchRecentBlogs = unstable_cache(
     }
   },
   ['homepage-recent-blogs'],
-  { revalidate: 600 }
+  { revalidate: 3600 }
 );
 
 export default async function Blogs() {

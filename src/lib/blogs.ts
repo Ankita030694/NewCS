@@ -240,7 +240,7 @@ export const getPaginatedBlogs = (page: number, limit: number, searchQuery?: str
     async () => fetchBlogsPage(page, limit, searchQuery),
     ['blogs-paginated', page.toString(), limit.toString(), searchQuery || 'none'],
     {
-      revalidate: 300,
+      revalidate: 3600,
       tags: ['blogs'],
     }
   )();
@@ -256,7 +256,7 @@ export const getAllBlogs = unstable_cache(
   async () => fetchAllBlogs(),
   ['blogs-all'],
   {
-    revalidate: 300,
+    revalidate: 3600,
     tags: ['blogs'],
   }
 );

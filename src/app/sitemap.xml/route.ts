@@ -10,7 +10,7 @@
 import { NextResponse } from 'next/server';
 import { collectSitemapUrls, SITEMAP_SECTIONS } from '@/lib/sitemap/collectSitemapUrls';
 
-export const revalidate = 300;
+export const revalidate = 3600; // refreshed sooner by /api/revalidate-blogs when a post changes
 
 const baseUrl = 'https://www.credsettle.com';
 

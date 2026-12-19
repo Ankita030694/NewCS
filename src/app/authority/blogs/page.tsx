@@ -38,6 +38,17 @@ import { useRouter } from 'next/navigation';
 
 import { db, auth, storage } from '../../../lib/firebase';
 
+// Ask the site to refresh its cached blog pages after a post changes. Best effort: if the
+// call fails, the pages still refresh on their hourly timer.
+const refreshPublicBlogPages = (slug?: string) => {
+  fetch('/api/revalidate-blogs', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ slug: slug || '' }),
+    keepalive: true,
+  }).catch(() => {});
+};
+
 const BLOG_DRAFT_KEY = 'credsettle:blogDraft';
 
 const TiptapEditor = dynamic(() => import('./TiptapEditor'), {
@@ -591,6 +602,7 @@ const BlogsDashboard = () => {
         }
       }
 
+      refreshPublicBlogPages(blogData.slug);
       resetForm();
       clearDraft(); // Clear draft on successful submit
 
@@ -701,6 +713,7 @@ const BlogsDashboard = () => {
         }
 
         await deleteDoc(doc(db, 'blogs', id));
+        refreshPublicBlogPages(typeof blogData?.slug === "string" ? blogData.slug : undefined);
 
         setBlogs((prevBlogs) => prevBlogs.filter((blog) => blog.id !== id));
       } catch (error) {

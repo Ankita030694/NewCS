@@ -17,3 +17,8 @@
 - **Existing pages are frozen**: no rewrites, redirects, noindex or pruning. Allowed: new pages, links from existing pages to new pages, new sitemap entries.
 - Minimum case size ₹3L; funnels on new pages ask for total debt across cards, PL and app loans.
 - New pages: no AggregateRating/review-count schema, no unverifiable stats, sourced & dated facts. One page per commit, logged in `issues/seo_change_log.md`.
+
+## Page caching (Vercel cost)
+- Blog pages (`/resources`, `/resources/[slug]`), the home page's recent posts and the sitemaps are cached and rebuilt at most once an hour (`revalidate = 3600`). Every rebuild is billed, so do not shorten these timers or add `force-dynamic` to a public page.
+- After any write to the Firestore `blogs` collection, call `/api/revalidate-blogs` with the post's slug (the admin panel at `/authority/blogs` already does). It refreshes only that post, the listing, the home page and the blog sitemap.
+- Never refresh every post at once (`revalidateTag('blogs')`, `revalidatePath('/resources/[slug]', 'page')`): that rebuilds hundreds of pages per publish.

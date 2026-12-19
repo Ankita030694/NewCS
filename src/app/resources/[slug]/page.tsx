@@ -10,8 +10,10 @@ type PageProps = {
   params: Promise<{ slug: string }>;
 };
 
-// Firestore-backed (blogs are edited in the CRM): served from cache, refreshed at most every 5 minutes.
-export const revalidate = 300;
+// Firestore-backed: served from cache and refreshed at most once an hour. Posts saved in the
+// admin panel refresh straight away through /api/revalidate-blogs; the hourly refresh is the
+// safety net for edits made elsewhere (the CRM writes to Firestore without calling it).
+export const revalidate = 3600;
 
 // No articles are prebuilt; each one is rendered on its first request and then served from cache.
 export async function generateStaticParams() {
