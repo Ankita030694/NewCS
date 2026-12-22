@@ -9,7 +9,7 @@ import Image from 'next/image';
 import type { SyntheticEvent } from 'react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { canonicaliseSlug, ensureBlogSlug } from '@/lib/slug';
-import type { BlogDocument, PaginatedBlogs } from '@/lib/blogs';
+import type { BlogCard, PaginatedBlogs } from '@/lib/blogs';
 import { getOptimizedImageUrl } from '@/lib/blogs';
 import { resourcesFaqItems } from '@/data/faq';
 
@@ -29,11 +29,11 @@ interface BlogPost {
 }
 
 interface ResourcesClientProps {
-  initialBlogs: BlogDocument[];
+  initialBlogs: BlogCard[];
   initialPagination: PaginatedBlogs['pagination'];
 }
 
-function normaliseBlog(blog: BlogDocument): BlogPost {
+function normaliseBlog(blog: BlogCard): BlogPost {
   const slug = ensureBlogSlug(
     blog.slug,
     blog.title,

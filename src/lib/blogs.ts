@@ -32,6 +32,25 @@ export interface BlogDocument {
   popularSearches?: string[];
 }
 
+/**
+ * The fields a listing card shows. Listings (the /resources page and /api/blogs) send these
+ * instead of whole posts: a post's `description` is its full article body (about 30 KB each),
+ * and every byte sent is billed.
+ */
+export type BlogCard = Pick<BlogDocument, 'id' | 'title' | 'date' | 'slug' | 'image' | 'subtitle' | 'created'>;
+
+export function toBlogCard(blog: BlogDocument): BlogCard {
+  return {
+    id: blog.id,
+    title: blog.title,
+    date: blog.date,
+    slug: blog.slug,
+    image: blog.image,
+    subtitle: blog.subtitle,
+    created: blog.created,
+  };
+}
+
 export interface Review {
   id: string;
   author: string;

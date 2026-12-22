@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getPaginatedBlogs } from '@/lib/blogs';
+import { getPaginatedBlogs, toBlogCard } from '@/lib/blogs';
 
 export async function GET(request: NextRequest) {
   try {
@@ -21,7 +21,8 @@ export async function GET(request: NextRequest) {
     return NextResponse.json(
       {
         success: true,
-        blogs,
+        // Card fields only: the listing never shows the article body.
+        blogs: blogs.map(toBlogCard),
         pagination,
       },
       { status: 200, headers: responseHeaders }

@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import ResourcesClient from './ResourcesClient';
-import { getPaginatedBlogs } from '@/lib/blogs';
+import { getPaginatedBlogs, toBlogCard } from '@/lib/blogs';
 
 // Cached for an hour as a safety net. Posts saved in the admin panel refresh this page
 // straight away through /api/revalidate-blogs.
@@ -15,7 +15,7 @@ export default async function ResourcesPage() {
 
   return (
     <ResourcesClient
-      initialBlogs={blogs}
+      initialBlogs={blogs.map(toBlogCard)}
       initialPagination={pagination}
     />
   );
