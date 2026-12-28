@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
+import { useGoogleReCaptcha } from '@/components/ReCaptchaProvider';
 import { DEBT_BRACKETS, getNuanceForPath, normalizePhoneNumber } from '@/components/InteractiveLeadFunnel';
 import Field from './Field';
 import { emailProblem, phoneProblem, sendLead } from './lead';
@@ -13,7 +13,7 @@ type Answers = typeof EMPTY;
 /** The three-step assessment. `like` is the live page whose questions it asks. */
 export default function LeadForm({ like }: { like: '/' | '/services' }) {
   const wording = getNuanceForPath(like);
-  const storageKey = `credsettle:new_design_draft:${like}`;
+  const storageKey = `credsettle:draft:${like}`;
   const { executeRecaptcha } = useGoogleReCaptcha();
   const [a, setA] = useState<Answers>(EMPTY);
   const [errors, setErrors] = useState<Record<string, string>>({});
@@ -94,6 +94,7 @@ export default function LeadForm({ like }: { like: '/' | '/services' }) {
     setSending(true);
     try {
       await sendLead(
+        'funnel',
         {
           name: a.name,
           number: a.number,
@@ -123,7 +124,7 @@ export default function LeadForm({ like }: { like: '/' | '/services' }) {
   );
 
   return (
-    <div id="assess" className="form-card">
+    <div id="assess" data-clarity-mask="true" className="form-card">
       <div className="form-top">
         <h2>{wording.title}</h2>
         <span>Step {a.step} of 3</span>

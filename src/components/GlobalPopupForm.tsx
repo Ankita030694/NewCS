@@ -106,6 +106,8 @@ export default function GlobalPopupForm() {
 
       // Do not intercept top navbar or footer navigation links so /contact remains directly reachable
       if (anchor.closest('nav') || anchor.closest('footer')) return;
+      // Home, Services, Resources and About have their own form; their /contact links open the contact page
+      if (anchor.closest('.nd')) return;
 
       const hrefAttr = anchor.getAttribute('href');
       if (!hrefAttr) return;

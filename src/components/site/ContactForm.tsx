@@ -4,7 +4,7 @@ import { faLock, faPaperPlane } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import Link from 'next/link';
 import { useState } from 'react';
-import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
+import { useGoogleReCaptcha } from '@/components/ReCaptchaProvider';
 import { normalizePhoneNumber } from '@/components/InteractiveLeadFunnel';
 import { STATES } from './content';
 import Field from './Field';
@@ -42,7 +42,7 @@ export default function ContactForm() {
 
     setSending(true);
     try {
-      await sendLead(form, async () => (executeRecaptcha ? executeRecaptcha('contact_form_submit') : ''));
+      await sendLead('contact', form, async () => (executeRecaptcha ? executeRecaptcha('contact_form_submit') : ''));
       window.location.href = '/thank-you';
     } catch (err) {
       setErrors({ form: (err as Error).message });
@@ -51,7 +51,7 @@ export default function ContactForm() {
   };
 
   return (
-    <div id="assess" className="form-card contact-form">
+    <div id="assess" data-clarity-mask="true" className="form-card contact-form">
       <h2>Contact Our Experts Now</h2>
       <p>Submit the details below to get a call back from our team.</p>
       <p className="no-loans">
@@ -105,7 +105,7 @@ export default function ContactForm() {
           <Link href="/privacy-policy" className="legal">Privacy Policy</Link> for more details.
         </p>
         <p className="powered">
-          Powered by <img src="/images/new-design/payu.png" alt="PayU" width={58} height={32} />
+          Powered by <img src="/images/site/payu.png" alt="PayU" width={58} height={32} />
         </p>
       </form>
     </div>

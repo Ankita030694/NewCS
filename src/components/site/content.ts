@@ -699,5 +699,9 @@ export const FOOTER_SERVICES = [
   {
     label: 'PSU Bank OTS 2027 Guide',
     href: '/psu-bank-ots-deadline-march-31-2027'
+  },
+  {
+    label: 'Credit Card Settlement by Bank',
+    href: '/credit-card-settlement-by-bank'
   }
 ];

@@ -3,10 +3,9 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
-import type { BlogDocument } from '@/lib/blogs';
+import type { BlogCard } from '@/lib/blogs';
 import { ensureBlogSlug } from '@/lib/slug';
 import Pic, { type PicName } from './Pic';
-import { CONTACT_HREF } from './site';
 
 export interface Guide {
   id: string;
@@ -63,7 +62,7 @@ export default function Guides({ first, firstTotalPages }: { first: Guide[]; fir
         const result = await r.json();
         if (!r.ok || !result.success) throw new Error(result.error);
         setData({
-          guides: result.blogs.map((b: BlogDocument) => ({ id: b.id, title: b.title, date: b.date, slug: ensureBlogSlug(b.slug, b.title, b.id), image: b.image })),
+          guides: result.blogs.map((b: BlogCard) => ({ id: b.id, title: b.title, date: b.date, slug: ensureBlogSlug(b.slug, b.title, b.id), image: b.image })),
           totalPages: result.pagination.totalPages,
         });
         setStatus('ready');
@@ -132,7 +131,7 @@ export default function Guides({ first, firstTotalPages }: { first: Guide[]; fir
           )}
           {status === 'ready' && !shown.length && (
             <p className="lead">
-              No guide on this topic yet. You can <Link href={CONTACT_HREF}>ask us directly</Link>.
+              No guide on this topic yet. You can <Link href="/contact">ask us directly</Link>.
             </p>
           )}
           {short && (

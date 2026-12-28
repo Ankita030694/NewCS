@@ -1,4 +1,4 @@
-/* New design ("Design 14"). Everything is under .nd so no live page is affected.
+/* Home, Services, Resources, About and Contact. Everything is under .nd so the other pages are not affected.
    Phone layout: up to 820px. The same width is used in useIsPhone.ts. */
 .nd {
   --navy: #0c2756;

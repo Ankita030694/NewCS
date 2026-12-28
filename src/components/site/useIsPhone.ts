@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from 'react';
 
-const QUERY = '(max-width: 820px)'; // same breakpoint as new-design.css
+const QUERY = '(max-width: 820px)'; // same breakpoint as site.css
 
 function subscribe(onChange: () => void) {
   const list = window.matchMedia(QUERY);

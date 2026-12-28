@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import Pic, { type PicName } from './Pic';
-import { ASK_EVENT, BASE, askAbout, plainPath } from './site';
+import { ASK_EVENT, askAbout } from './site';
 
 /** `home` and `services` say which answer each problem picks in the form on that page. */
 const PROBLEMS: { label: string; pic: PicName; home: number; services: number }[] = [
@@ -14,7 +14,7 @@ const PROBLEMS: { label: string; pic: PicName; home: number; services: number }[
 
 /** The visitor taps their problem and lands on the form with it already answered. */
 export default function ProblemLinks() {
-  const page = plainPath(usePathname() || '/');
+  const page = usePathname();
   const hasForm = page === '/' || page === '/services';
   return PROBLEMS.map((p) => {
     const inside = (
@@ -29,7 +29,7 @@ export default function ProblemLinks() {
       </a>
     ) : (
       // no such form on this page, so leave the answer for the one on Services
-      <Link key={p.label} href={`${BASE}/services#assess`} onClick={() => sessionStorage.setItem(ASK_EVENT, String(p.services))}>
+      <Link key={p.label} href="/services#assess" onClick={() => sessionStorage.setItem(ASK_EVENT, String(p.services))}>
         {inside}
       </Link>
     );

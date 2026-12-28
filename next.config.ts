@@ -1769,20 +1769,6 @@ const nextConfig: NextConfig = {
       },
     ];
   },
-  // Local preview only: `npm run dev` shows the new design at localhost:3000 and its main pages. Production builds are not affected.
-  async rewrites() {
-    const isDev = process.env.NODE_ENV === "development";
-    return {
-      beforeFiles: isDev
-        ? ["", "/services", "/resources", "/about", "/contact"].map((page) => ({
-            source: page || "/",
-            destination: `/new-design${page}`,
-          }))
-        : [],
-      afterFiles: [],
-      fallback: [],
-    };
-  },
   async headers() {
     return [
       {

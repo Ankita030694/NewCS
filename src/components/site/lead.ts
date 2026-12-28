@@ -1,4 +1,6 @@
-// Sends a lead to the same /api/contact endpoint, with the same fields, as the forms on the live pages.
+// Sends a lead to the same /api/contact endpoint, with the same fields, as the forms on the other pages.
+
+import { clarityLead } from '@/lib/clarity';
 
 export const EMAIL_RE = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
@@ -39,7 +41,7 @@ interface Lead {
 const TRY_AGAIN = 'We could not send your details. Please try again, or chat with us on WhatsApp.';
 
 /** Resolves once the lead is saved; throws an Error whose message can be shown to the visitor. */
-export async function sendLead(lead: Lead, getCaptcha: () => Promise<string>): Promise<void> {
+export async function sendLead(source: 'funnel' | 'contact', lead: Lead, getCaptcha: () => Promise<string>): Promise<void> {
   let captchaToken = '';
   try {
     captchaToken = await getCaptcha();
@@ -93,6 +95,8 @@ export async function sendLead(lead: Lead, getCaptcha: () => Promise<string>): P
     // 429 is the server's own plain message ("already submitted today"); others are technical
     throw new Error(response.status === 429 && result.error ? result.error : TRY_AGAIN);
   }
+
+  clarityLead(source);
 
   try {
     localStorage.setItem('credsettle:user_email', email);

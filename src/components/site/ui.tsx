@@ -4,7 +4,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import Link from 'next/link';
 import type { Question } from './content';
 import Pic, { type PicName } from './Pic';
-import { CONTACT_HREF, MAP_HREF, WHATSAPP_HREF } from './site';
+import { MAP_HREF, WHATSAPP_HREF } from './site';
 
 export function ShieldIcon() {
   return (
@@ -106,7 +106,7 @@ export function Questions({ title, items, ask = true, children }: { title: strin
       <h2>{title}</h2>
       {ask && (
         <p className="lead">
-          Still have questions? <Link href={CONTACT_HREF}>Contact us anytime.</Link>
+          Still have questions? <Link href="/contact">Contact us anytime.</Link>
         </p>
       )}
       <div className="folds">
@@ -126,7 +126,7 @@ export function Ending({ title, text, children }: { title: string; text: ReactNo
         <h2>{title}</h2>
         <p className="lead">{text}</p>
         {children || (
-          <Link href={CONTACT_HREF} className="btn">
+          <Link href="/contact" className="btn">
             Get Your Free Consultation
           </Link>
         )}
@@ -159,7 +159,7 @@ export function Ratings() {
     { file: 'trustpilot', name: 'Trustpilot', width: 100 },
   ].map((r) => (
     <div key={r.file} className="rating">
-      <img src={`/images/new-design/${r.file}.png`} alt={r.name} width={r.width} height={30} />
+      <img src={`/images/site/${r.file}.png`} alt={r.name} width={r.width} height={30} />
       <Stars />
       <span>
         4.6/5 Excellent,
@@ -179,7 +179,7 @@ export function Trust() {
           <span>Our media coverages</span>
           <div>
             {MEDIA.map(([file, name, width, height]) => (
-              <img key={file} src={`/images/new-design/media-${file}.png`} alt={name} width={width} height={height} />
+              <img key={file} src={`/images/site/media-${file}.png`} alt={name} width={width} height={height} />
             ))}
           </div>
         </div>

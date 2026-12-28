@@ -8,7 +8,7 @@ import { useEffect, useRef, type CSSProperties } from 'react';
 import { ADDRESS, DISCLAIMER, FOOTER_COMPANY, FOOTER_SERVICES } from './content';
 import Pic, { type PicName } from './Pic';
 import ProblemLinks from './ProblemLinks';
-import { BASE, HOME_HREF, NAV, plainPath } from './site';
+import { NAV } from './site';
 import { WhatsAppButton } from './ui';
 
 const SOCIAL = [
@@ -17,19 +17,13 @@ const SOCIAL = [
   { label: 'Instagram', icon: faInstagram, href: 'https://www.instagram.com/credsettle/' },
 ];
 
-/** The page being shown, such as "/" or "/services". */
-const usePagePath = () => plainPath(usePathname() || '/');
-
-const PREVIEWED = ['/services', '/resources', '/about', '/contact'];
-const inPreview = (href: string) => (PREVIEWED.includes(href) ? `${BASE}${href}` : href);
-
 function Logo() {
-  return <img src="/images/new-design/credsettle-logo.png" alt="CredSettle" width={124} height={38} />;
+  return <img src="/images/site/credsettle-logo.png" alt="CredSettle" width={124} height={38} />;
 }
 
 function NavLinks({ pathname }: { pathname: string }) {
   return NAV.map((n) => (
-    <Link key={n.href} href={n.href} aria-current={pathname === plainPath(n.href) ? 'page' : undefined}>
+    <Link key={n.href} href={n.href} aria-current={pathname === n.href ? 'page' : undefined}>
       {n.label}
     </Link>
   ));
@@ -70,14 +64,14 @@ function PhoneMenu({ pathname }: { pathname: string }) {
       <MenuButton label="Open menu" onClick={() => menu.current?.showModal()} />
       <dialog ref={menu} className="menu-screen" aria-label="Menu" onClick={(e) => (e.target as Element).closest('a') && close()}>
         <div className="menu-top">
-          <Link href={HOME_HREF} aria-label="CredSettle home">
+          <Link href="/" aria-label="CredSettle home">
             <Logo />
           </Link>
           <MenuButton label="Close menu" onClick={close} />
         </div>
         <nav aria-label="Mobile">
           {NAV.map((n, i) => (
-            <Link key={n.href} href={n.href} aria-current={pathname === plainPath(n.href) ? 'page' : undefined} style={{ '--n': i } as CSSProperties}>
+            <Link key={n.href} href={n.href} aria-current={pathname === n.href ? 'page' : undefined} style={{ '--n': i } as CSSProperties}>
               <Pic name={MENU_PICS[i]} />
               {n.label}
               <svg className="menu-arrow" viewBox="0 0 24 24" aria-hidden="true">
@@ -87,7 +81,7 @@ function PhoneMenu({ pathname }: { pathname: string }) {
           ))}
         </nav>
         <div className="menu-end">
-          <Link href={`${HOME_HREF}#assess`} className="btn">
+          <Link href="/#assess" className="btn">
             Check your eligibility
           </Link>
           <WhatsAppButton />
@@ -112,11 +106,11 @@ function ProblemBar() {
 }
 
 export function Header() {
-  const pathname = usePagePath();
+  const pathname = usePathname();
   return (
     <header className="head">
       <div className="wrap">
-        <Link href={HOME_HREF} aria-label="CredSettle home" className="logo">
+        <Link href="/" aria-label="CredSettle home" className="logo">
           <Logo />
         </Link>
         <nav className="nav-wide" aria-label="Main">
@@ -131,11 +125,11 @@ export function Header() {
 }
 
 export function Footer() {
-  const pathname = usePagePath();
+  const pathname = usePathname();
   const links = (list: { label: string; href: string }[]) => (
     <div className="link-grid">
       {list.map((l) => (
-        <Link key={l.href} href={inPreview(l.href)}>
+        <Link key={l.href} href={l.href}>
           {l.label}
         </Link>
       ))}
