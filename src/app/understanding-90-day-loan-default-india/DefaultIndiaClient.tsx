@@ -384,7 +384,7 @@ export default function DefaultIndiaClient() {
                 </p>
               </div>
 
-              <h2 id="ama-legal-solutions" className="text-3xl font-bold text-gray-900 mb-8 mt-12 scroll-mt-28">The AMA Legal Solutions Advantage: Why Choose Us?</h2>
+              <h2 id="ama-legal-solutions" className="text-3xl font-bold text-gray-900 mb-8 mt-12 scroll-mt-28">Our Legal Partner AMA Legal Solutions: Why Choose Us?</h2>
               <div className="text-gray-700 leading-relaxed space-y-6">
                 <p>
                   When it comes to &quot;understanding 90 day loan default india&quot;, nobody has more practical experience than <strong>CredSettle</strong>. Our firm has built a reputation for being tough on lenders and compassionate with borrowers. We are not just lawyers; we are debt strategists.

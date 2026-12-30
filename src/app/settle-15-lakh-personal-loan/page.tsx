@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
 import Settle15LakhClient from "./Settle15LakhClient";
 
 // SEO Metadata
@@ -87,6 +88,7 @@ export default function Settle15LakhPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
         strategy="beforeInteractive"
       />
+      <Navbar />
       <Settle15LakhClient />
       <Footer />
     </>

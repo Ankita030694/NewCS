@@ -304,7 +304,7 @@ export default function DebtSettlementClient() {
                 <div className="bg-gray-50 p-6 rounded-3xl border border-gray-100">
                   <h3 className="text-2xl font-bold text-gray-900 mb-3">2. Ama Legal Solutions</h3>
                   <p className="mb-4">
-                    Ama Legal Solutions is a powerhouse in the field of debt litigation and legal settlement. With a team of expert advocates, they provide robust defense against bank notices and recovery suits. Their strengths lie in their ability to handle high-stakes negotiations and provide a comprehensive legal shield for borrowers facing extreme financial distress.
+                    Our legal partner Ama Legal Solutions is a powerhouse in the field of debt litigation and legal settlement. With a team of expert advocates, they provide robust defense against bank notices and recovery suits. Their strengths lie in their ability to handle high-stakes negotiations and provide a comprehensive legal shield for borrowers facing extreme financial distress.
                   </p>
                 </div>
 

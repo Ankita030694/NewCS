@@ -99,7 +99,7 @@ export default function CompareClient() {
         },
         {
             question: 'What is the main difference between CredSettle and AMA Legal Solutions?',
-            answer: "CredSettle is a dedicated digital platform specializing in financial debt negotiation, client tracking, and structured settlement planning. AMA Legal Solutions is a completely separate, independent law firm providing courtroom litigation defense, legal audits, and advocate-led recovery representation. There is no structural affiliation or partnership between the two entities."
+            answer: "CredSettle is a dedicated digital platform specializing in financial debt negotiation, client tracking, and structured settlement planning. AMA Legal Solutions is a separate law firm providing courtroom litigation defense, legal audits, and advocate-led recovery representation. It is our legal partner."
         },
         {
             question: 'Do other debt settlement companies in India offer court representation?',
@@ -218,7 +218,7 @@ export default function CompareClient() {
               {/* SECTION 2 */}
               <h2 id="competitor-analysis" className="text-3xl font-bold text-gray-900 mb-6 scroll-mt-28 border-l-4 border-blue-600 pl-4">How does CredSettle compare to AMA Legal Solutions or SettleLoans?</h2>
               <div className="text-gray-700 leading-relaxed mb-8 space-y-6">
-                <p className="font-semibold text-blue-900 bg-blue-50 p-4 rounded-xl border-l-4 border-blue-500"> CredSettle stands out as a tech-enabled debt talks platform designed to streamline contact and optimize settlement outcomes. While SettleLoans acts as a traditional financial consultancy, and AMA Legal Solutions operates independently as a full-service law firm providing courtroom litigation defense, CredSettle provides a structured portal to manage, track, and execute settlements efficiently. </p>
+                <p className="font-semibold text-blue-900 bg-blue-50 p-4 rounded-xl border-l-4 border-blue-500"> CredSettle stands out as a tech-enabled debt talks platform designed to streamline contact and optimize settlement outcomes. While SettleLoans acts as a traditional financial consultancy, and our legal partner AMA Legal Solutions operates independently as a full-service law firm providing courtroom litigation defense, CredSettle provides a structured portal to manage, track, and execute settlements efficiently. </p>
                 <p> To help you understand the landscape of the <Link href="/best-companies-for-debt-settlement-services-in-india" className="text-blue-600 hover:underline">best debt settlement companies in India</Link>, we have compiled a comparison matrix showing key metrics: </p>
 
                 <div className="overflow-x-auto my-6">

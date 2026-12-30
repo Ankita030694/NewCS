@@ -118,7 +118,7 @@ export default function TableOfContents({ headings }: TableOfContentsProps) {
                     style={{
                       color: activeId === heading.id ? '#FFFFFF' : 'rgba(12, 39, 86, 0.70)',
                       background: activeId === heading.id ? '#007AFF' : 'rgba(239, 247, 255, 0.80)',
-                      fontFamily: 'Poppins',
+                      fontFamily: 'var(--font-figtree)',
                       fontSize: heading.level === 2 ? '14px' : '13px',
                       fontWeight: activeId === heading.id ? 600 : 400,
                       border: activeId === heading.id ? 'none' : '1px solid rgba(12, 39, 86, 0.20)',
@@ -155,7 +155,7 @@ export default function TableOfContents({ headings }: TableOfContentsProps) {
 
         .toc-title {
           color: #0c2756;
-          font-family: 'Poppins', sans-serif;
+          font-family: var(--font-figtree), sans-serif;
           font-size: 16px;
           font-weight: 600;
           margin-bottom: 12px;

@@ -236,7 +236,7 @@ export default function ContactForm() {
           className="text-2xl font-semibold leading-snug"
           style={{
             color: '#0C2756',
-            fontFamily: 'Poppins'
+            fontFamily: 'var(--font-figtree)'
           }}
         >
           Contact Our Experts Now
@@ -245,7 +245,7 @@ export default function ContactForm() {
           className="text-sm leading-5"
           style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins'
+            fontFamily: 'var(--font-figtree)'
           }}
         >
           Submit the details below to get a call back from our team.
@@ -254,7 +254,7 @@ export default function ContactForm() {
           className="text-xs leading-4"
           style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 500
           }}
         >
@@ -266,7 +266,7 @@ export default function ContactForm() {
           className="text-sm leading-5 -ml-2"
           style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 500,
             fontSize: '20px'
           }}
@@ -423,7 +423,7 @@ export default function ContactForm() {
         )}
         <div className="flex items-center justify-center gap-2 mt-4 md:mt-5">
           
-          <span className="text-xs md:text-sm lg:text-base font-medium tracking-wide" style={{ color: '#0C2756', fontFamily: 'Poppins' }}>
+          <span className="text-xs md:text-sm lg:text-base font-medium tracking-wide" style={{ color: '#0C2756', fontFamily: 'var(--font-figtree)' }}>
             Powered by
           </span>
           <img src="/payu.png" alt="PayU" width={600} height={450} className="w-24 h-24 md:w-24 md:h-20 object-contain -ml-7" />

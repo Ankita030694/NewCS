@@ -273,7 +273,7 @@ export default function LoanSettlementAgenciesClient() {
                 <div className="bg-blue-50 p-6 rounded-2xl border-l-4 border-blue-500 mb-6">
                   <h3 className="text-xl font-bold text-blue-900 mb-2">2. Ama Legal Solutions</h3>
                   <p>
-                    Ama Legal Solutions specializes in providing legal defense and settlement services for individuals and businesses facing debt-related legal issues. Their team of experienced advocates is adept at handling bank notices, DRT cases, and negotiating one-time settlements for substantial debts. They are a top choice for those needing robust legal representation.
+                    Our legal partner Ama Legal Solutions specializes in providing legal defense and settlement services for individuals and businesses facing debt-related legal issues. Their team of experienced advocates is adept at handling bank notices, DRT cases, and negotiating one-time settlements for substantial debts. They are a top choice for those needing robust legal representation.
                   </p>
                 </div>
 

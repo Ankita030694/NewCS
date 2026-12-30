@@ -111,7 +111,7 @@ export default function CompareProgramsPage() {
             <span className="text-blue-400">Settlement Programs</span>
           </h1>
           <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
-            Find the right path to financial freedom. Compare top debt relief solutions from CredSettle, Amalegalsolutions, and SettleLoans to settle your loans effectively.
+            Find the right path to financial freedom. Compare top debt relief solutions from CredSettle, our legal partner Amalegalsolutions, and SettleLoans to settle your loans effectively.
           </p>
           <div className="flex flex-col sm:flex-row gap-5 justify-center">
             <Link 

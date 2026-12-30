@@ -2882,7 +2882,7 @@ export default async function SitemapPage() {
       <Navbar />
       <div className="relative z-10 pt-32 pb-20 px-4 md:px-8 bg-[#FAFAFA]">
         <div className="max-w-7xl mx-auto">
-          <h1 className="text-4xl md:text-5xl font-extrabold text-[#3a3532] mb-4" style={{ fontFamily: 'sans-serif' }}>
+          <h1 className="text-4xl md:text-5xl font-extrabold text-[#3a3532] mb-4">
             Sitemap
           </h1>
           <h2 className="text-lg md:text-xl font-medium text-gray-600 mb-10">

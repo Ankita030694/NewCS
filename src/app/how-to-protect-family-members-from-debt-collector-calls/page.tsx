@@ -112,7 +112,7 @@ export default function ProtectFamilyPage() {
             <span className="text-blue-400">Debt Collector Harassment</span>
           </h1>
           <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
-            Stop the intrusive calls and threats. Learn your rights under RBI guidelines and discover how CredSettle, AmaLegalSolutions, and SettleLoans can shield your loved ones from recovery agents.
+            Stop the intrusive calls and threats. Learn your rights under RBI guidelines and discover how CredSettle, our legal partner AmaLegalSolutions, and SettleLoans can shield your loved ones from recovery agents.
           </p>
           <div className="flex flex-col sm:flex-row gap-5 justify-center">
             <Link 

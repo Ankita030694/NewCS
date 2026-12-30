@@ -14,7 +14,7 @@ const ADDRESS = '4th Floor, 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram,
 export const metadata: Metadata = {
   title: 'CredSettle Support: App Help, Contact and Account Deletion',
   description:
-    'Get help with the CredSettle app: email or call our support team, delete your account and data, raise a grievance, and see who runs CredSettle.',
+    'Get help with the CredSettle app: email or call our support team, delete your account and data, raise a grievance, and learn about CredSettle.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: 'CredSettle Support',
@@ -34,7 +34,6 @@ const schema = {
   publisher: {
     '@type': 'Organization',
     name: 'CredSettle',
-    legalName: 'AMA Legal Solutions',
     url: 'https://www.credsettle.com',
     contactPoint: {
       '@type': 'ContactPoint',
@@ -116,7 +115,7 @@ export default function SupportPage() {
               </p>
             </Card>
 
-            <Card title="Who Runs CredSettle">
+            <Card title="About CredSettle">
               <p>{NOT_A_LENDER_TEXT}</p>
             </Card>
 

@@ -103,7 +103,7 @@ export default function AndhraPradeshPageClient() {
             <div className="flex-1 w-full lg:w-auto order-2 lg:order-1" style={{ maxWidth: '640px' }}>
               <h1 className="text-2xl md:text-3xl lg:text-[40px] leading-tight lg:leading-[65px]" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontStyle: 'normal',
             fontWeight: '400',
             marginBottom: '12px'
@@ -112,7 +112,7 @@ export default function AndhraPradeshPageClient() {
               </h1>
               <p className="text-xs md:text-sm lg:text-[14px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px',
             marginBottom: '20px'
         }}> Facing severe loan harassment in Vizag, Vijayawada or anywhere in Andhra Pradesh? CredSettle helps AP borrowers reduce debt by 30-70% and stop aggressive recovery tactics through legal, RBI-compliant settlement. Port workers, IT professionals, agricultural traders, all sectors covered. Over 8,000 AP families got debt-free and harassment-free with us. </p>
@@ -145,7 +145,7 @@ export default function AndhraPradeshPageClient() {
               <section id="ap-settlement-intro" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -154,7 +154,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Andhra Pradesh, stretching along Bay of Bengal coast with major port economy in Visakhapatnam, farm trading in Guntur, trade in Vijayawada and temple economy in Tirupati, sees massive loan activity yearly. Port workers, IT professionals, agricultural traders, small business owners and salaried employees borrow for homes, education, medical needs and business capital. </p>
@@ -166,7 +166,7 @@ export default function AndhraPradeshPageClient() {
               <section id="coastal-economy" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -175,7 +175,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Andhra Pradesh economy mixes coastal activities, agriculture, emerging IT sector and religious tourism. Visakhapatnam port handles major cargo and employs thousands in shipping, logistics and related industries. Vijayawada sits on Krishna River as commercial hub connecting coastal and inland regions. Guntur dominates farm commodity trading (chili, cotton, tobacco). Each creates different borrowing patterns and debt problems. </p>
@@ -190,7 +190,7 @@ export default function AndhraPradeshPageClient() {
               <section id="harassment-problem" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -199,7 +199,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Andhra Pradesh faces severe recovery harassment problem. Data shows 41% increase in harassment cases during 2024, reaching six-quarter high of 3.6% default rate. This makes AP one of the most aggressive recovery markets in South India. Why this matters for you: You need legal protection fast, not just settlement talks. </p>
@@ -213,7 +213,7 @@ export default function AndhraPradeshPageClient() {
               <section id="sector-challenges" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -222,7 +222,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>1. Visakhapatnam Port Economy Volatility:</strong> Vizag port and shipyard employ thousands directly and indirectly. Port workers, logistics staff, shipping company employees borrow for homes and education. When global shipping slows or port activity drops (happened during COVID and global recession), job security weakens, wages stagnate. We’ve settled 1,200+ Vizag port sector loans. Strategy: Show lenders the port cargo data, employment statistics and prove income stress is sector-wide. </p>
@@ -237,7 +237,7 @@ export default function AndhraPradeshPageClient() {
               <section id="credsettle-ap" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -246,7 +246,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> We’ve handled 8,000+ loan settlements across Andhra Pradesh in last four years. Our AP clients save an average of 57% on their debt. We work with all major banks including Union Bank (merged with Andhra Bank), SBI, Indian Bank and all NBFCs operating across the state. </p>
@@ -255,7 +255,7 @@ export default function AndhraPradeshPageClient() {
                   <div id="ap-methods" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -268,7 +268,7 @@ export default function AndhraPradeshPageClient() {
                   <div id="legal-framework" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -283,7 +283,7 @@ export default function AndhraPradeshPageClient() {
               <section id="ap-legal-routes" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -292,7 +292,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Andhra Pradesh has two legal systems for debt cases. We use both depending on situation. </p>
@@ -307,7 +307,7 @@ export default function AndhraPradeshPageClient() {
               <section id="vizag-vijayawada" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -316,7 +316,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Visakhapatnam (Vizag):</strong> Port city and industrial hub. Vizag port, steel plant, shipyard, oil refineries employ thousands. Emerging IT sector in Rushikonda and VUDA areas. We’ve handled 2,500+ Vizag cases. Mix of port workers, industrial employees, IT professionals and business owners. We understand port economy cycles, industrial sector patterns and IT job market. Use this knowledge in settlement talks. </p>
@@ -328,7 +328,7 @@ export default function AndhraPradeshPageClient() {
               <section id="guntur-tirupati" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -337,7 +337,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Guntur:</strong> Agricultural commodity trading capital. Largest chili market in Asia, major cotton and tobacco trading. Thousands of commission agents, traders and warehouse owners borrow for business. We’ve handled 900+ Guntur cases. We understand mandi operations, crop cycles, commodity price volatility and trader cash flows. This helps negotiate settlements showing lenders that agricultural trading has inherent seasonal risks. </p>
@@ -350,7 +350,7 @@ export default function AndhraPradeshPageClient() {
               <section id="ap-advantages" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -359,7 +359,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>1. Harassment Protection Priority:</strong> Given AP’s 41% harassment increase, we act fastest here. Legal notices within 24 hours for severe cases. Police complaint threats when needed. Harassment stops in 3-5 days. </p>
@@ -375,7 +375,7 @@ export default function AndhraPradeshPageClient() {
               <section id="protection-rights" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -384,7 +384,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Know your rights as AP borrower. Laws strongly protect you from harassment: </p>
@@ -401,7 +401,7 @@ export default function AndhraPradeshPageClient() {
               <section id="timeline-process" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -410,7 +410,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Days 1-2: Urgent Contact</strong> - Call, WhatsApp us immediately if harassment is severe. We prioritize AP cases given the harassment statistics. Free confidential assessment for 30-40 minutes. </p>
@@ -428,7 +428,7 @@ export default function AndhraPradeshPageClient() {
               <section id="vizag-success" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -437,7 +437,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>The Borrower:</strong> Ravi K., age 36, logistics supervisor at Visakhapatnam port-related company. Salary ₹8 lakhs yearly. Had borrowed ₹19 lakhs total (1 personal loan for flat, 1 two-wheeler loan, 2 credit cards). </p>
@@ -453,7 +453,7 @@ export default function AndhraPradeshPageClient() {
               <section id="ap-consultation" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -462,7 +462,7 @@ export default function AndhraPradeshPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Suffering from loan debt and recovery harassment in Visakhapatnam, Vijayawada, Guntur or anywhere in Andhra Pradesh? You don’t need to endure this alone. Settlement is legal. RBI backs it. Harassment protection is your right. </p>

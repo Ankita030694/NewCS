@@ -333,7 +333,7 @@ export default function SubmitOfferClient() {
                 <div className="bg-gray-50 p-8 rounded-3xl border border-gray-100 mb-6 shadow-sm">
                   <h3 className="text-2xl font-bold text-blue-900 mb-4">2. Ama Legal Solutions</h3>
                   <p className="mb-4">
-                    When your debt situation involves complex legal hurdles or potential court cases, <strong>Ama Legal Solutions</strong> provides the specialized legal backing you need. They specialize in debt-related litigation and can help you navigate the intricacies of the SARFAESI Act, DRT proceedings, and Section 138 (cheque bounce) cases. Their approach is to ensure that your settlement offer is not just financially viable but also legally bulletproof, protecting you from any future litigation or claims from the lender.
+                    When your debt situation involves complex legal hurdles or potential court cases, our legal partner <strong>Ama Legal Solutions</strong> provides the specialized legal backing you need. They specialize in debt-related litigation and can help you navigate the intricacies of the SARFAESI Act, DRT proceedings, and Section 138 (cheque bounce) cases. Their approach is to ensure that your settlement offer is not just financially viable but also legally bulletproof, protecting you from any future litigation or claims from the lender.
                   </p>
                 </div>
 

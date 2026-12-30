@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Script from 'next/script';
 import Footer from '@/components/Footer';
+import Navbar from '@/components/Navbar';
 import TaxImplicationsClient from './TaxImplicationsClient';
 
 export const metadata: Metadata = {
@@ -166,6 +167,7 @@ export default function TaxImplicationsPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
+      <Navbar />
       <TaxImplicationsClient />
       <Footer />
     </div>

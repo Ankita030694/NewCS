@@ -102,7 +102,7 @@ export default function HaryanaPageClient() {
             <div className="flex-1 w-full lg:w-auto order-2 lg:order-1" style={{ maxWidth: '640px' }}>
               <h1 className="text-2xl md:text-3xl lg:text-[40px] leading-tight lg:leading-[65px]" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontStyle: 'normal',
             fontWeight: '400',
             marginBottom: '12px'
@@ -112,7 +112,7 @@ export default function HaryanaPageClient() {
                     </h1>
               <p className="text-xs md:text-sm lg:text-[14px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px',
             marginBottom: '20px'
         }}> Stuck with loan debt in Gurgaon, Faridabad, Panipat or anywhere in Haryana? CredSettle helps corporate professionals, industrial workers and all Haryana borrowers reduce debt by 30-70% through legal, RBI-compliant settlement. Stop recovery harassment at workplace, negotiate with all banks and NBFCs. Over 9,500 Haryana families got debt-free with us. </p>
@@ -145,7 +145,7 @@ export default function HaryanaPageClient() {
               <section id="haryana-intro" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -154,7 +154,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Haryana, bordering Delhi and forming critical part of NCR (National Capital Region), has transformed into corporate and industrial powerhouse. Gurgaon houses hundreds of MNCs and corporate offices. Faridabad runs manufacturing and industrial estates. Panipat dominates textile production. Ambala has defense equipment and scientific instruments. Millions of Haryanvis borrow for homes, education, vehicles and business needs. </p>
@@ -166,7 +166,7 @@ export default function HaryanaPageClient() {
               <section id="corporate-ncr" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -175,7 +175,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Haryana’s economy splits into two worlds. Gurgaon and Faridabad form NCR’s corporate belt with high salaries and expensive lifestyles. Rest of Haryana has industrial towns (Panipat textiles, Ambala manufacturing) and agricultural economy. Both create different debt patterns. </p>
@@ -190,7 +190,7 @@ export default function HaryanaPageClient() {
               <section id="haryana-challenges" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -199,7 +199,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>1. Gurgaon Corporate Layoffs:</strong> MNCs in Cyber City, DLF Cyber Hub, Udyog Vihar have laid off thousands in 2022-2024 (tech downturn, global recession). People borrowed big during ₹30 lakh package days. New jobs pay ₹18-22 lakhs. EMIs don’t adjust down. We’ve settled 2,000+ Gurgaon corporate employee loans. Strategy: Show lenders the layoff is industry-wide using LinkedIn data, news reports and HR communications. </p>
@@ -216,7 +216,7 @@ export default function HaryanaPageClient() {
               <section id="credsettle-haryana" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -225,7 +225,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> We’ve handled 9,500+ loan settlements across Haryana in last four years. Our Haryana clients save an average of 59% on their debt. We work with all major banks and NBFCs operating in Gurgaon, Faridabad, Panipat and across the state. </p>
@@ -234,7 +234,7 @@ export default function HaryanaPageClient() {
                   <div id="haryana-approach" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -247,7 +247,7 @@ export default function HaryanaPageClient() {
                   <div id="rbi-protection" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -262,7 +262,7 @@ export default function HaryanaPageClient() {
               <section id="haryana-legal-systems" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -271,7 +271,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Haryana has two unique legal systems for debt resolution. We use both depending on your case type. </p>
@@ -286,7 +286,7 @@ export default function HaryanaPageClient() {
               <section id="gurgaon-faridabad" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -295,7 +295,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Gurgaon (Gurugram):</strong> Corporate capital of Haryana. DLF Cyber City, Cyber Hub, Udyog Vihar, Sohna Road house hundreds of MNCs (Google, Microsoft, American Express, Accenture, Genpact and more). We’ve handled 3,500+ Gurgaon cases. Mostly corporate professionals earning ₹12-45 lakhs but facing layoffs, job changes or variable pay cuts. We understand corporate employment contracts, stock vesting schedules, notice period disputes and severance packages. This knowledge helps us negotiate better with lenders who see Gurgaon corporate clients differently than other borrowers. </p>
@@ -307,7 +307,7 @@ export default function HaryanaPageClient() {
               <section id="industrial-haryana" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -316,7 +316,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Panipat:</strong> Textile capital with thousands of power loom units. Workers, traders and small unit owners borrow for business capital and personal needs. Textile sector faces ups and downs based on domestic demand and export markets. We’ve handled 900+ Panipat cases. We understand power loom economics, yarn price cycles and textile export patterns. Use this knowledge in settlement talks. </p>
@@ -329,7 +329,7 @@ export default function HaryanaPageClient() {
               <section id="haryana-advantages" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -338,7 +338,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>1. Corporate Employment Expertise:</strong> We understand Gurgaon MNC culture, variable pay structures, stock options, layoff patterns. Most settlement companies don’t get corporate compensation nuances. We do. </p>
@@ -354,7 +354,7 @@ export default function HaryanaPageClient() {
               <section id="rights-haryana" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -363,7 +363,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Know your rights as Haryana borrower. Multiple laws protect you: </p>
@@ -381,7 +381,7 @@ export default function HaryanaPageClient() {
               <section id="process-flow" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -390,7 +390,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Stage 1: Free Assessment (Days 1-3)</strong> - Call, WhatsApp or visit our Gurgaon office. 30-45 minute confidential consultation. We review loans, jobs situation, hardship. No pressure to hire. </p>
@@ -408,7 +408,7 @@ export default function HaryanaPageClient() {
               <section id="gurgaon-case" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -417,7 +417,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>The Professional:</strong> Neha R., age 34, senior marketing manager at MNC in DLF Cyber City, Gurgaon. Package ₹28 lakhs (₹18 lakhs fixed + ₹10 lakhs variable). Had borrowed ₹30 lakhs total (1 personal loan for flat down payment, 1 car loan, 3 credit cards). </p>
@@ -433,7 +433,7 @@ export default function HaryanaPageClient() {
               <section id="free-consult" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -442,7 +442,7 @@ export default function HaryanaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Dealing with loan debt in Gurgaon, Faridabad, Panipat or anywhere in Haryana? You don’t need to handle this crisis alone. Settlement is legal. RBI backs it. It exists for people with genuine financial problems who need proper exit. </p>

@@ -428,7 +428,7 @@ export default function ChennaiCounselingClient() {
 
                     <div className="p-10 bg-white border-2 border-gray-100 rounded-[3rem] shadow-sm hover:border-gray-900 transition-all group">
                       <h3 className="font-black text-3xl text-gray-900 mb-6">2. AMA Legal Solutions (amalegalsolutions.com)</h3>
-                      <p className="mb-6">As one of the few full-service law firms in India with a dedicated digital debt resolution vertical, AMA Legal Solutions is ideal for borrowers facing complex legal notices or court cases. They provide direct advocate intervention, which is crucial for high-value disputes in Chennai courts or bank committees.</p>
+                      <p className="mb-6">As one of the few full-service law firms in India with a dedicated digital debt resolution vertical, our legal partner AMA Legal Solutions is ideal for borrowers facing complex legal notices or court cases. They provide direct advocate intervention, which is crucial for high-value disputes in Chennai courts or bank committees.</p>
                       <ul className="text-sm space-y-2 text-gray-500">
                         <li>• Expert representation in DRT and Civil Courts</li>
                         <li>• Specialization in SARFAESI Act defense</li>

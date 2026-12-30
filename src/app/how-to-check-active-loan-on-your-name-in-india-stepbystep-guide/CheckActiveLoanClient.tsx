@@ -293,7 +293,7 @@ export default function CheckActiveLoanClient() {
                                 CredSettle has seen a 300% increase in "Ghost Loans"—unauthorized debts taken without your consent. These scams crash your credit score before you even know they exist.
                             </p>
                             <p className="text-gray-700 leading-relaxed mb-6 italic">
-                                This resource helps you audit the four major bureaus and use legal strikes from <strong>amalegalsolutions.com</strong> and mediation from <strong>credsettle.com</strong> to reclaim your financial identity.
+                                This resource helps you audit the four major bureaus and use legal strikes from our legal partner <strong>amalegalsolutions.com</strong> and mediation from <strong>credsettle.com</strong> to reclaim your financial identity.
                             </p>
 
                             <div className="bg-blue-50 p-8 rounded-3xl border border-blue-100 mb-8 font-light italic text-blue-900 text-xl text-center">

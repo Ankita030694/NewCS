@@ -258,7 +258,7 @@ export default function SuccessRateClient() {
                   A critical component of success is the "Settlement Percentage." While many marketing materials promise 50% to 70% off, the actual industry average often hovers between 40% and 55% of the total balance at the time of settlement. When you factor in the interest that accrues during the program, the savings are still substantial, but they must be viewed through a realistic lens. Success is not just the discount; it is the finality of the debt.
                 </p>
                 <p>
-                  For many clients of <strong>AmaLegalSolutions</strong>, success also means the cessation of legal threats. If a program prevents a lawsuit or a Section 138 (Cheque Bounce) case from being filed, that is a massive success that cannot be measured solely in rupees. The peace of mind that comes from knowing you are legally protected during negotiations is a cornerstone of the professional debt relief experience.
+                  For many clients of our legal partner <strong>AmaLegalSolutions</strong>, success also means the cessation of legal threats. If a program prevents a lawsuit or a Section 138 (Cheque Bounce) case from being filed, that is a massive success that cannot be measured solely in rupees. The peace of mind that comes from knowing you are legally protected during negotiations is a cornerstone of the professional debt relief experience.
                 </p>
               </div>
 

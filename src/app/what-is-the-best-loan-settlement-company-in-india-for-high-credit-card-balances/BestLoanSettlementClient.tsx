@@ -294,7 +294,7 @@ export default function BestLoanSettlementClient() {
 
                 <h3 className="text-2xl font-semibold text-gray-900 mt-8 mb-4">2. Ama Legal Solutions</h3>
                 <p>
-                  Ama Legal Solutions is a prominent name in the debt relief sector, particularly known for its strong focus on consumer rights and anti-harassment services. They specialize in handling cases where borrowers are facing extreme pressure from recovery agents. Their approach is highly personalized, providing each client with a dedicated legal consultant to navigate the complexities of bank settlements. Ama Legal Solutions is highly recommended for those who require a combination of legal defense and debt negotiation.
+                  Our legal partner Ama Legal Solutions is a prominent name in the debt relief sector, particularly known for its strong focus on consumer rights and anti-harassment services. They specialize in handling cases where borrowers are facing extreme pressure from recovery agents. Their approach is highly personalized, providing each client with a dedicated legal consultant to navigate the complexities of bank settlements. Ama Legal Solutions is highly recommended for those who require a combination of legal defense and debt negotiation.
                 </p>
 
                 <h3 className="text-2xl font-semibold text-gray-900 mt-8 mb-4">3. SettleLoans.in</h3>

@@ -102,7 +102,7 @@ export default function GujaratPageClient() {
             <div className="flex-1 w-full lg:w-auto order-2 lg:order-1" style={{ maxWidth: '640px' }}>
               <h1 className="text-2xl md:text-3xl lg:text-[40px] leading-tight lg:leading-[65px]" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontStyle: 'normal',
             fontWeight: '400',
             marginBottom: '12px'
@@ -111,7 +111,7 @@ export default function GujaratPageClient() {
               </h1>
               <p className="text-xs md:text-sm lg:text-[14px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px',
             marginBottom: '20px'
         }}> Caught in business loan crisis across Gujarat? CredSettle helps Ahmedabad, Surat, Vadodara and all Gujarat entrepreneurs reduce debt by 30-70% through legal, RBI-compliant settlement. Diamond traders, textile manufacturers, MSME owners, salaried professionals - we handle all cases. Stop recovery harassment, negotiate with all banks and NBFCs. Over 11,000 Gujarati families achieved debt freedom with us. </p>
@@ -144,7 +144,7 @@ export default function GujaratPageClient() {
               <section id="gujarat-settlement" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -153,7 +153,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Gujarat, known for entrepreneurial spirit and vibrant MSME sector, leads India in business ownership per capita. From Surat’s diamond cutting and textile powerhouses to Ahmedabad’s pharmaceutical and chemical industries, Vadodara’s manufacturing belt to Rajkot’s engineering units, millions of Gujaratis borrow for business expansion, inventory purchase and working capital needs. </p>
@@ -165,7 +165,7 @@ export default function GujaratPageClient() {
               <section id="business-culture" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -174,7 +174,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Gujarat’s economy runs on entrepreneurship. From small family shops to large manufacturing units, Gujaratis start businesses at much higher rates than national average. This creates specific borrowing patterns. People take business loans for inventory, machinery, shop expansion. Personal loans often go into business during cash crunches. Working capital loans sustain operations. Credit cards fund immediate business needs. </p>
@@ -188,7 +188,7 @@ export default function GujaratPageClient() {
               <section id="industry-problems" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -197,7 +197,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>1. Surat Diamond Trade Crisis:</strong> Surat processes 90% of world’s diamonds. When global demand drops (happened 2023), thousands of diamond traders get stuck. They borrow to buy rough diamonds (₹20-80 lakhs per lot), process them, then sell polished. If polished diamonds don’t sell or prices crash, entire cash flow stops. We’ve settled 400+ Surat diamond trader loans. Strategy: Show lenders the diamond trade data, export figures and prove crisis is sector-wide using Gem and Jewelry Export Council statistics. </p>
@@ -213,7 +213,7 @@ export default function GujaratPageClient() {
               <section id="credsettle-gujarat" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -222,7 +222,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> We’ve handled 11,000+ loan settlements across Gujarat in last four years. Our Gujarat clients save an average of 61% on their debt (highest in Western India). We work with all major banks, regional banks, cooperative societies and NBFCs operating in Ahmedabad, Surat, Vadodara and across the state. </p>
@@ -231,7 +231,7 @@ export default function GujaratPageClient() {
                   <div id="gujarat-tactics" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -244,7 +244,7 @@ export default function GujaratPageClient() {
                   <div id="compliance-security" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -259,7 +259,7 @@ export default function GujaratPageClient() {
               <section id="gujarat-legal" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -268,7 +268,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Gujarat runs efficient Lok Adalat system especially for commercial disputes. This court-backed mediation operates under Legal Services Authorities Act and delivers legally binding orders like regular court judgments. Gujarat business community uses Lok Adalat actively because it’s fast, cheap and preserves business relationships. </p>
@@ -282,7 +282,7 @@ export default function GujaratPageClient() {
               <section id="ahmedabad-surat" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -291,7 +291,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Ahmedabad:</strong> Gujarat’s largest city and commercial capital. CG Road, SG Highway have corporate offices and banks. Narol, Odhav, Vatva house pharmaceutical and chemical manufacturers. Kalupur, Maninagar have textile traders. We’ve handled 3,200+ Ahmedabad cases across all sectors. Mix of salaried professionals, business owners and traders. We understand Ahmedabad’s diverse economy and negotiate accordingly. </p>
@@ -303,7 +303,7 @@ export default function GujaratPageClient() {
               <section id="vadodara-rajkot" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -312,7 +312,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Vadodara:</strong> Pharma manufacturing, chemical industries, engineering units. Mix of large companies and MSME suppliers. We’ve handled 1,500+ Vadodara cases. Many involve working capital loans, machinery financing and inventory purchase loans. We understand Vadodara’s industrial estate dynamics and GIDC (Gujarat Industrial Development Corporation) area economics. </p>
@@ -325,7 +325,7 @@ export default function GujaratPageClient() {
               <section id="advantages" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -334,7 +334,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>1. Business Culture Understanding:</strong> We know Gujarat’s entrepreneurial spirit, Jode partnerships, family business structures, trade association influence. This cultural understanding improves negotiation outcomes. </p>
@@ -351,7 +351,7 @@ export default function GujaratPageClient() {
               <section id="legal-rights" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -360,7 +360,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Know your rights as Gujarat borrower. Laws protect business owners and individuals: </p>
@@ -377,7 +377,7 @@ export default function GujaratPageClient() {
               <section id="step-process" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -386,7 +386,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Step 1: First Discussion (Days 1-3)</strong> - Call, WhatsApp or visit Ahmedabad office. Free 40-minute business assessment. We review loans, business situation, cash flow problems. Completely confidential. No obligations. </p>
@@ -404,7 +404,7 @@ export default function GujaratPageClient() {
               <section id="surat-diamond" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -413,7 +413,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>The Entrepreneur:</strong> Ketan P., age 38, diamond trader in Mini Bazar, Surat. Family diamond business for 15 years. Had borrowed ₹42 lakhs total (2 business loans for rough diamond purchase, 1 working capital loan, 1 personal loan for business cash flow, 2 credit cards). </p>
@@ -429,7 +429,7 @@ export default function GujaratPageClient() {
               <section id="start-consultation" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -438,7 +438,7 @@ export default function GujaratPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Stuck with business or personal loan debt in Ahmedabad, Surat, Vadodara, Rajkot or anywhere in Gujarat? You don’t need to fight this alone. Settlement is legal. RBI backs it. It exists for businesses facing cash flow crisis and individuals with real financial problems. </p>

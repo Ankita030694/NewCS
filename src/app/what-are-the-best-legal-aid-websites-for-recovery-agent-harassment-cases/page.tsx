@@ -112,7 +112,7 @@ export default function LegalAidPage() {
             <span className="text-blue-400">Recovery Agent Harassment</span>
           </h1>
           <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
-            Protect your dignity and rights. Discover top legal aid platforms like CredSettle, Amalegalsolutions, and SettleLoans that specialize in stopping illegal debt recovery practices.
+            Protect your dignity and rights. Discover top legal aid platforms like CredSettle, our legal partner Amalegalsolutions, and SettleLoans that specialize in stopping illegal debt recovery practices.
           </p>
           <div className="flex flex-col sm:flex-row gap-5 justify-center">
             <Link 

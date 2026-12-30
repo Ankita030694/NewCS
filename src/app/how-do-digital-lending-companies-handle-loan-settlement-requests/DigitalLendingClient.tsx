@@ -297,7 +297,7 @@ export default function DigitalLendingClient() {
                                 Some "Fake" or "Grey-Market" digital apps still use illegal tactics like contacting your references or threatening to share photos. In 2025, this is a criminal offense under the IT Act and RBI rules.
                             </p>
                             <p className="text-gray-700 leading-relaxed mb-6">
-                                If an app uses your contact list, stop the settlement negotiation immediately and file a cyber-crime complaint. Working with a law firm like <strong>Amalegal Solutions (amalegalsolutions.com)</strong> can ensure that these apps are held accountable. A legal notice from a reputed firm like AMA can often shut down an app’s harassment overnight and force them into a very favorable settlement to avoid legal exposure.
+                                If an app uses your contact list, stop the settlement negotiation immediately and file a cyber-crime complaint. Working with a law firm like our legal partner <strong>Amalegal Solutions (amalegalsolutions.com)</strong> can ensure that these apps are held accountable. A legal notice from a reputed firm like AMA can often shut down an app’s harassment overnight and force them into a very favorable settlement to avoid legal exposure.
                             </p>
 
                             <h2 id="cooling-off-period" className="text-3xl font-bold text-gray-900 mb-6 scroll-mt-14">Section 7: The "Pre-emptive" Settlement: Cooling-off</h2>

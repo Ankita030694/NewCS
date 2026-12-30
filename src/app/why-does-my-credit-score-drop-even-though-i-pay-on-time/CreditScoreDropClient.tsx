@@ -405,7 +405,7 @@ export default function CreditScoreDropClient() {
                         <div className="space-y-6">
                             <div className="bg-white p-6 rounded-2xl shadow-lg border border-blue-100 text-center">
                                 <p className="font-bold text-xl text-gray-900 mb-2">Fix Your Score</p>
-                                <p className="text-sm text-gray-600 mb-6">Let Amalegal and CredSettle fix your credit report errors.</p>
+                                <p className="text-sm text-gray-600 mb-6">Let our legal partner Amalegal and CredSettle fix your credit report errors.</p>
                                 <Link
                                     href="/contact"
                                     className="block w-full bg-blue-600 text-white font-bold py-3 px-4 rounded-xl hover:bg-blue-700 transition-colors shadow-md text-center"

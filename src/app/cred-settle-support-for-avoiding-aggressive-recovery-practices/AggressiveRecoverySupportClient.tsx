@@ -314,7 +314,7 @@ export default function AggressiveRecoverySupportClient() {
                                 Financial obligation is not a license for abuse. In 2026, aggressive recovery has become a systemic issue. Debt-related harassment shatters families and destroys careers for honest borrowers who have simply fallen on hard times.
                             </p>
                             <p className="text-gray-700 leading-relaxed mb-6">
-                                Your dignity is a fundamental human right. This resource is your definitive shield. We explore how mediation from <strong>credsettle.com</strong> and legal defense from <strong>amalegalsolutions.com</strong> protect you from illegal tactics.
+                                Your dignity is a fundamental human right. This resource is your definitive shield. We explore how mediation from <strong>credsettle.com</strong> and legal defense from our legal partner <strong>amalegalsolutions.com</strong> protect you from illegal tactics.
                             </p>
 
                             <div className="bg-blue-50 p-8 rounded-3xl border border-blue-100 mb-8 font-light italic text-blue-900 text-xl text-center">

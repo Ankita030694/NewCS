@@ -208,7 +208,7 @@ function MaharashtraPageClient() {
             <div className="flex-1 w-full lg:w-auto order-2 lg:order-1" style={{ maxWidth: '640px' }}>
               <h1 className="text-2xl md:text-3xl lg:text-[40px] leading-tight lg:leading-[65px]" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontStyle: 'normal',
             fontWeight: '400',
             marginBottom: '12px'
@@ -218,7 +218,7 @@ function MaharashtraPageClient() {
                     </h1>
               <p className="text-xs md:text-sm lg:text-[14px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px',
             marginBottom: '20px'
         }}> {heroCopy.description} </p>
@@ -247,7 +247,7 @@ function MaharashtraPageClient() {
               {mainSections.map((section) => (<section key={section.id} id={section.id} style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                   <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
                 color: '#0C2756',
-                fontFamily: 'Poppins',
+                fontFamily: 'var(--font-figtree)',
                 fontWeight: 700,
                 lineHeight: '36px',
                 marginBottom: '20px'
@@ -256,7 +256,7 @@ function MaharashtraPageClient() {
                   </h2>
                   <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
                 color: 'rgba(12, 39, 86, 0.80)',
-                fontFamily: 'Poppins',
+                fontFamily: 'var(--font-figtree)',
                 lineHeight: '28px'
             }}>
                     {section.content.map((paragraph, index) => (<p key={index} style={{ marginBottom: '16px' }}> {paragraph} </p>))}

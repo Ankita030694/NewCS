@@ -112,7 +112,7 @@ export default function DocumentHarassmentPage() {
             <span className="text-blue-400">Debt Collector Harassment</span>
           </h1>
           <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
-            Take control of your situation by building a foolproof evidence file. Our legal experts from CredSettle, AmaLegalSolutions, and SettleLoans show you how to fight back effectively.
+            Take control of your situation by building a foolproof evidence file. Our legal experts from CredSettle, our legal partner AmaLegalSolutions, and SettleLoans show you how to fight back effectively.
           </p>
           <div className="flex flex-col sm:flex-row gap-5 justify-center">
             <Link 

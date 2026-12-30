@@ -113,7 +113,7 @@ export default function FindDebtSettlementPage() {
             <span className="text-blue-400">Effective Negotiation</span>
           </h1>
           <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
-            Struggling with debt? Discover how professional negotiators at CredSettle, AmaLegalSolutions, and SettleLoans can help you achieve financial freedom through expert loan settlement strategies.
+            Struggling with debt? Discover how professional negotiators at CredSettle, our legal partner AmaLegalSolutions, and SettleLoans can help you achieve financial freedom through expert loan settlement strategies.
           </p>
           <div className="flex flex-col sm:flex-row gap-5 justify-center">
             <Link

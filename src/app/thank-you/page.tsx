@@ -49,7 +49,7 @@ export default function ThankYouPage() {
                 className="mb-2 md:mb-3 text-2xl md:text-3xl lg:text-[35px] leading-tight -mt-15"
                 style={{
                   color: '#0C2756',
-                  fontFamily: 'Poppins',
+                  fontFamily: 'var(--font-figtree)',
                   fontStyle: 'normal',
                   fontWeight: '400'
                 }}
@@ -60,7 +60,7 @@ export default function ThankYouPage() {
                 className="text-sm md:text-base lg:text-[14px] leading-4 md:leading-5 lg:leading-[18px] px-4"
                 style={{
                   color: 'rgba(12, 39, 86, 0.70)',
-                  fontFamily: 'Poppins',
+                  fontFamily: 'var(--font-figtree)',
                   fontStyle: 'normal',
                   fontWeight: '400'
                 }}
@@ -85,7 +85,7 @@ export default function ThankYouPage() {
                       className="text-xl md:text-2xl lg:text-[28px] font-bold mb-3 md:mb-4 leading-tight flex items-center justify-center gap-2"
                       style={{
                         color: '#2D2D2D',
-                        fontFamily: 'Poppins'
+                        fontFamily: 'var(--font-figtree)'
                       }}
                     >
                       <span className="text-xl md:text-2xl lg:text-[25px]">⚡</span>
@@ -98,7 +98,7 @@ export default function ThankYouPage() {
                     className="text-center mb-3 md:mb-4 text-sm md:text-base leading-relaxed"
                     style={{
                       color: 'red',
-                      fontFamily: 'Poppins',
+                      fontFamily: 'var(--font-figtree)',
                       fontStyle: 'normal',
                       fontWeight: '800'
                     }}
@@ -128,7 +128,7 @@ export default function ThankYouPage() {
                           className="text-xs md:text-sm font-medium"
                           style={{
                             color: '#2D2D2D',
-                            fontFamily: 'Poppins'
+                            fontFamily: 'var(--font-figtree)'
                           }}
                         >
                           Priority support
@@ -145,7 +145,7 @@ export default function ThankYouPage() {
                           className="text-xs md:text-sm font-medium"
                           style={{
                             color: '#2D2D2D',
-                            fontFamily: 'Poppins'
+                            fontFamily: 'var(--font-figtree)'
                           }}
                         >
                           Early access to experts
@@ -162,7 +162,7 @@ export default function ThankYouPage() {
                           className="text-xs md:text-sm font-medium"
                           style={{
                             color: '#2D2D2D',
-                            fontFamily: 'Poppins'
+                            fontFamily: 'var(--font-figtree)'
                           }}
                         >
                           Peace of mind, faster
@@ -176,7 +176,7 @@ export default function ThankYouPage() {
                         className="p-2 md:p-3 rounded-lg text-center"
                         style={{
                           backgroundColor: '#F0E68C',
-                          fontFamily: 'Poppins'
+                          fontFamily: 'var(--font-figtree)'
                         }}
                       >
                         <div
@@ -197,7 +197,7 @@ export default function ThankYouPage() {
                       className="text-3xl md:text-4xl lg:text-[42px] font-bold leading-none"
                       style={{
                         color: '#2D2D2D',
-                        fontFamily: 'Poppins'
+                        fontFamily: 'var(--font-figtree)'
                       }}
                     >
                       Just ₹11
@@ -242,7 +242,7 @@ export default function ThankYouPage() {
                         className="text-[10px] md:text-xs font-medium"
                         style={{
                           color: '#6c757d',
-                          fontFamily: 'Poppins'
+                          fontFamily: 'var(--font-figtree)'
                         }}
                       >
                         100% Secure Payment
@@ -428,7 +428,7 @@ export default function ThankYouPage() {
                     className="text-center mb-3 md:mb-4 text-lg md:text-xl lg:text-2xl"
                     style={{
                       color: '#0C2756',
-                      fontFamily: 'Poppins',
+                      fontFamily: 'var(--font-figtree)',
                       fontStyle: 'normal',
                       fontWeight: '400'
                     }}
@@ -475,7 +475,7 @@ export default function ThankYouPage() {
                     className="text-center mb-3 md:mb-4 text-lg md:text-xl lg:text-2xl"
                     style={{
                       color: '#0C2756',
-                      fontFamily: 'Poppins',
+                      fontFamily: 'var(--font-figtree)',
                       fontStyle: 'normal',
                       fontWeight: '400'
                     }}

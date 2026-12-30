@@ -801,7 +801,7 @@ export default function CanISettleHomeLoanPage() {
 
                 {/* Related Pages Container */}
                 <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-6">
-                   <h3 className="text-[#0C2756] font-bold mb-4 font-poppins text-lg border-b pb-2">Related Resources</h3>
+                   <h3 className="text-[#0C2756] font-bold mb-4 font-sans text-lg border-b pb-2">Related Resources</h3>
                    <div className="flex flex-col gap-3">
                       <Link href="/loan-settlement" className="text-gray-600 hover:text-blue-600 text-sm transition-colors flex items-center">
                          <span className="w-1.5 h-1.5 rounded-full bg-blue-200 mr-2"></span>

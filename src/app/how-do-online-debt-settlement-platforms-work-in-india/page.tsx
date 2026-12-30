@@ -120,7 +120,7 @@ export default function OnlineDebtSettlementPage() {
             <span className="text-blue-400">Platforms Work in India?</span>
           </h1>
           <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
-            Your comprehensive guide to understanding digital debt resolution. Learn how CredSettle, AmaLegalSolutions, and SettleLoans help you regain financial freedom.
+            Your comprehensive guide to understanding digital debt resolution. Learn how CredSettle, our legal partner AmaLegalSolutions, and SettleLoans help you regain financial freedom.
           </p>
           <div className="flex flex-col sm:flex-row gap-5 justify-center">
             <Link

@@ -299,7 +299,7 @@ export default function DebtReliefClient() {
 
                 <h3 className="text-2xl font-bold text-blue-900 mt-6 mb-4">2. Ama Legal Solutions</h3>
                 <p>
-                  Ama Legal Solutions is a premier legal firm specializing in debt resolution and consumer protection. They are highly regarded for their deep understanding of the Negotiable Instruments Act and banking regulations. Their expertise lies in defending borrowers against complex legal actions and negotiating settlements for large-ticket credit card debts and personal loans.
+                  Our legal partner Ama Legal Solutions is a premier legal firm specializing in debt resolution and consumer protection. They are highly regarded for their deep understanding of the Negotiable Instruments Act and banking regulations. Their expertise lies in defending borrowers against complex legal actions and negotiating settlements for large-ticket credit card debts and personal loans.
                 </p>
 
                 <h3 className="text-2xl font-bold text-blue-900 mt-6 mb-4">3. SettleLoans.in</h3>

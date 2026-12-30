@@ -81,13 +81,13 @@ export default function AntiHarassmentClient() {
 
   const bodyTextStyle: CSSProperties = {
     color: 'rgba(12, 39, 86, 0.80)',
-    fontFamily: 'Poppins',
+    fontFamily: 'var(--font-figtree)',
     lineHeight: '26px'
   };
 
   const cardTextStyle: CSSProperties = {
     color: 'rgba(12, 39, 86, 0.75)',
-    fontFamily: 'Poppins',
+    fontFamily: 'var(--font-figtree)',
     lineHeight: '24px'
   };
 
@@ -613,7 +613,7 @@ export default function AntiHarassmentClient() {
                   <h1
                     style={{
                       color: '#0C2756',
-                      fontFamily: 'Poppins',
+                      fontFamily: 'var(--font-figtree)',
                       fontSize: 'clamp(28px, 7vw, 45px)',
                       fontStyle: 'normal',
                       fontWeight: '400',
@@ -627,7 +627,7 @@ export default function AntiHarassmentClient() {
                   <p
                     style={{
                       color: 'rgba(12, 39, 86, 0.70)',
-                      fontFamily: 'Poppins',
+                      fontFamily: 'var(--font-figtree)',
                       fontSize: 'clamp(16px, 4.5vw, 18px)',
                       lineHeight: 'clamp(24px, 6vw, 28px)'
                     }}
@@ -698,7 +698,7 @@ export default function AntiHarassmentClient() {
                   <div>
                     <h2
                       className="text-2xl md:text-3xl lg:text-[32px] font-semibold leading-tight"
-                      style={{ color: '#0C2756', fontFamily: 'Poppins', lineHeight: '42px' }}
+                      style={{ color: '#0C2756', fontFamily: 'var(--font-figtree)', lineHeight: '42px' }}
                     >
                       Stop Loan Recovery Agent Harassment: Legal Protection Guide
                     </h2>
@@ -719,7 +719,7 @@ export default function AntiHarassmentClient() {
                       <div>
                         <h3
                           className="text-lg md:text-xl font-semibold"
-                          style={{ color: '#0C2756', fontFamily: 'Poppins', lineHeight: '28px' }}
+                          style={{ color: '#0C2756', fontFamily: 'var(--font-figtree)', lineHeight: '28px' }}
                         >
                           Immediate Legal Shield from CredSettle
                         </h3>
@@ -745,7 +745,7 @@ export default function AntiHarassmentClient() {
                           <h2
                             id={section.id}
                             className="text-xl md:text-2xl font-semibold leading-tight"
-                            style={{ color: '#0C2756', fontFamily: 'Poppins', lineHeight: '32px' }}
+                            style={{ color: '#0C2756', fontFamily: 'var(--font-figtree)', lineHeight: '32px' }}
                           >
                             {section.title}
                           </h2>
@@ -765,7 +765,7 @@ export default function AntiHarassmentClient() {
                               <div className="w-full rounded-2xl border border-blue-100/70 bg-blue-50/40 p-5 md:p-6">
                                 <h3
                                   className="text-sm font-semibold uppercase tracking-wide text-blue-600 mb-4"
-                                  style={{ fontFamily: 'Poppins', letterSpacing: '0.08em' }}
+                                  style={{ fontFamily: 'var(--font-figtree)', letterSpacing: '0.08em' }}
                                 >
                                   {section.bulletTitle ?? 'Key Points'}
                                 </h3>
@@ -799,7 +799,7 @@ export default function AntiHarassmentClient() {
                                     <div>
                                       <h3
                                         className="text-base md:text-lg font-semibold"
-                                        style={{ color: '#0C2756', fontFamily: 'Poppins', lineHeight: '26px' }}
+                                        style={{ color: '#0C2756', fontFamily: 'var(--font-figtree)', lineHeight: '26px' }}
                                       >
                                         {card.title}
                                       </h3>
@@ -826,7 +826,7 @@ export default function AntiHarassmentClient() {
                                     </span>
                                     <h3
                                       className="text-base font-semibold"
-                                      style={{ color: '#0C2756', fontFamily: 'Poppins', lineHeight: '24px' }}
+                                      style={{ color: '#0C2756', fontFamily: 'var(--font-figtree)', lineHeight: '24px' }}
                                     >
                                       {list.title}
                                     </h3>
@@ -860,7 +860,7 @@ export default function AntiHarassmentClient() {
                                     <div>
                                       <h3
                                         className="text-base font-semibold"
-                                        style={{ color: '#0C2756', fontFamily: 'Poppins', lineHeight: '24px' }}
+                                        style={{ color: '#0C2756', fontFamily: 'var(--font-figtree)', lineHeight: '24px' }}
                                       >
                                         {callout.title}
                                       </h3>
@@ -887,7 +887,7 @@ export default function AntiHarassmentClient() {
                                   <div className="flex-1">
                                     <h3
                                       className="text-base md:text-lg font-semibold"
-                                      style={{ color: '#0C2756', fontFamily: 'Poppins', lineHeight: '26px' }}
+                                      style={{ color: '#0C2756', fontFamily: 'var(--font-figtree)', lineHeight: '26px' }}
                                     >
                                       {step.title}
                                     </h3>

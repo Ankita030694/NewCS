@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Poppins } from "next/font/google";
+import { Figtree } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import WhatsAppWidget from "@/components/WhatsAppWidget";
@@ -9,10 +9,10 @@ import GlobalPopupForm from "@/components/GlobalPopupForm";
 import ReCaptchaProvider from "@/components/ReCaptchaProvider";
 import MicrosoftClarity from "@/components/MicrosoftClarity";
 
-const poppins = Poppins({
-  variable: "--font-poppins",
+/** The one font of the whole website; globals.css and site/header.css read this variable. */
+const figtree = Figtree({
+  variable: "--font-figtree",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
@@ -93,7 +93,7 @@ export default function RootLayout({
       {/* Font Awesome is no longer loaded site-wide; see src/components/FontAwesomeStylesheet.tsx */}
       <head />
       <body
-        className={`${poppins.variable} antialiased`}
+        className={`${figtree.variable} antialiased`}
       >
         <Script id="meta-pixel" strategy="afterInteractive">
           {`

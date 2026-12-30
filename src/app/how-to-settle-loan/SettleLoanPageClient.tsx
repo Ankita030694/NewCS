@@ -115,7 +115,7 @@ export default function SettleLoanPageClient() {
               <h1 className="text-3xl lg:text-[42px] font-bold leading-tight text-[#0C2756]">
                 How to <span className="text-[#007AFF]">Settle Loan</span> Legally Online
               </h1>
-              <p className="text-lg text-gray-700 leading-relaxed font-poppins">
+              <p className="text-lg text-gray-700 leading-relaxed font-sans">
                 Looking for the best way to <strong>settle loan</strong> dues? Don’t rely on unverified apps. Get legal-backed debt settlement that protects you from harassment and saves you up to 50%.
               </p>
               <div className="flex flex-wrap gap-4 pt-4">
@@ -168,7 +168,7 @@ export default function SettleLoanPageClient() {
                 {/* Introduction */}
                 <section id="introduction" className="mb-12 scroll-mt-24">
                     <p className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">How to Settle Loan Online: The Definitive Guide</p>
-                    <div className="prose prose-lg text-gray-700 font-poppins text-base leading-7">
+                    <div className="prose prose-lg text-gray-700 font-sans text-base leading-7">
                         <p className="mb-4">
                             If you are drowning in debt, the term "Loan Settlement" or "OTS" (One-Time Settlement) is your lifeline. But the internet is full of "<strong>settle loan</strong> apps" that promise magical waivers. This guide cuts through the noise.
                         </p>
@@ -186,7 +186,7 @@ export default function SettleLoanPageClient() {
                 {/* Eligibility */}
                 <section id="eligibility" className="mb-12 scroll-mt-24">
                     <p className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">Who Can Settle Loans? (Eligibility)</p>
-                    <div className="space-y-6 text-gray-700 font-poppins text-base leading-7">
+                    <div className="space-y-6 text-gray-700 font-sans text-base leading-7">
                         <p>
                             Not everyone qualifies for settlement. Banks strictly analyze "Intention to Pay" vs "Ability to Pay".
                         </p>
@@ -208,7 +208,7 @@ export default function SettleLoanPageClient() {
                 {/* Settlement Timeline */}
                 <section id="settlement-timeline" className="mb-12 scroll-mt-24">
                     <p className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">The Settlement Timeline (0-90 Days)</p>
-                    <div className="prose prose-lg text-gray-700 font-poppins text-base leading-7">
+                    <div className="prose prose-lg text-gray-700 font-sans text-base leading-7">
                         <p className="mb-6">
                             Understanding the banking cycle is crucial. If you try to <strong>settle loan</strong> too early, you get a bad deal. If you wait too long without legal protection, you get sued.
                         </p>
@@ -253,7 +253,7 @@ export default function SettleLoanPageClient() {
                 {/* Agency vs Legal */}
                 <section id="agency-vs-legal" className="mb-12 scroll-mt-24">
                     <h2 className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">Agencies vs Legal Firms</h2>
-                    <div className="prose prose-lg text-gray-700 font-poppins text-base leading-7">
+                    <div className="prose prose-lg text-gray-700 font-sans text-base leading-7">
                         <p className="mb-4">
                             When you Google "<strong>settleloan app</strong>", you find many tech-first agencies. Here is why a legal firm like CredSettle is safer.
                         </p>
@@ -291,7 +291,7 @@ export default function SettleLoanPageClient() {
                 {/* Document Checklist */}
                  <section id="document-checklist" className="mb-12 scroll-mt-24">
                     <h2 className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">Process & Documents Checklist</h2>
-                    <div className="space-y-6 text-gray-700 font-poppins text-base leading-7">
+                    <div className="space-y-6 text-gray-700 font-sans text-base leading-7">
                         <p>
                             To successfully <strong>settle loan</strong>, we build a "dossier" for you. This file is presented to the bank’s committee.
                         </p>
@@ -334,7 +334,7 @@ export default function SettleLoanPageClient() {
                 {/* CIBIL Impact */}
                 <section id="cibil-impact" className="mb-12 scroll-mt-24">
                     <h2 className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">CIBIL Impact & Repair</h2>
-                    <div className="prose prose-lg text-gray-700 font-poppins text-base leading-7">
+                    <div className="prose prose-lg text-gray-700 font-sans text-base leading-7">
                         <p className="mb-4">
                             This is the most common question: "What happens to my CIBIL?"
                         </p>

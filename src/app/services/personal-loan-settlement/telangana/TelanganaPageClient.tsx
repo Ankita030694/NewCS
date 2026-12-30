@@ -102,7 +102,7 @@ export default function TelanganaPageClient() {
             <div className="flex-1 w-full lg:w-auto order-2 lg:order-1" style={{ maxWidth: '640px' }}>
               <h1 className="text-2xl md:text-3xl lg:text-[40px] leading-tight lg:leading-[65px]" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontStyle: 'normal',
             fontWeight: '400',
             marginBottom: '12px'
@@ -112,7 +112,7 @@ export default function TelanganaPageClient() {
                     </h1>
               <p className="text-xs md:text-sm lg:text-[14px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px',
             marginBottom: '20px'
         }}> Dealing with loan debt in Hyderabad, Warangal, Nizamabad or anywhere in Telangana? CredSettle helps IT professionals, pharma sector workers, tech employees and all Telangana borrowers reduce debt by 30-70% through legal, RBI-compliant settlement. HITEC City to Warangal coverage. Over 11,000 Telangana families got debt-free with us. </p>
@@ -145,7 +145,7 @@ export default function TelanganaPageClient() {
               <section id="telangana-settlement" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -154,7 +154,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Telangana, India’s youngest state (formed 2014), has emerged as major IT and pharma hub. Hyderabad houses Google, Microsoft, Amazon offices in HITEC City and Gachibowli corridor. Also global pharma capital with over 800 pharmaceutical companies. This rapid growth created high-income jobs, real estate boom and harsh lending by banks and NBFCs. Millions borrowed for homes, cars, lifestyle and business expansion. </p>
@@ -166,7 +166,7 @@ export default function TelanganaPageClient() {
               <section id="hyderabad-tech-pharma" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -175,7 +175,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Hyderabad has unique dual economy. Tech corridor (HITEC City, Gachibowli, Madhapur, Kondapur) hosts global tech giants and Indian IT services. Pharma sector spans from Genome Valley to Bachupally with research facilities, manufacturing plants and corporate offices. Both sectors offer high salaries but come with job volatility. </p>
@@ -190,7 +190,7 @@ export default function TelanganaPageClient() {
               <section id="telangana-challenges" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -199,7 +199,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>1. Tech Layoff Wave 2022-2024:</strong> Microsoft, Google, Meta, Amazon cut thousands of Hyderabad jobs. Indian IT companies (TCS, Infosys, Wipro, Tech Mahindra) put engineers on bench, cancelled variable pay, reduced new hiring. Software engineers earning ₹12-25 lakhs had borrowed ₹15-35 lakhs total (home loan down payment, personal loan for interiors, car loan, credit cards). When job lost or salary cut 30-40%, all loans defaulted. We’ve settled 2,100+ tech layoff cases using industry layoff statistics. </p>
@@ -213,7 +213,7 @@ export default function TelanganaPageClient() {
               <section id="credsettle-telangana" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -222,7 +222,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> We’ve handled 11,000+ loan settlements across Telangana in last four years. Our Telangana clients save an average of 59% on their debt. We work with all major banks, regional banks and NBFCs operating in Hyderabad and across the state. </p>
@@ -231,7 +231,7 @@ export default function TelanganaPageClient() {
                   <div id="telangana-methods" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -244,7 +244,7 @@ export default function TelanganaPageClient() {
                   <div id="rbi-compliance" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -259,7 +259,7 @@ export default function TelanganaPageClient() {
               <section id="high-court-backing" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -268,7 +268,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Telangana High Court has made strong observations protecting borrowers. In multiple judgments, court criticized banks for harassing ordinary borrowers while being lenient with large defaulters. Court noted that banks often pursue aggressive recovery methods against small loan defaulters but overlook corporate defaults worth crores. </p>
@@ -282,7 +282,7 @@ export default function TelanganaPageClient() {
               <section id="hitec-city" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -291,7 +291,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>HITEC City:</strong> Hyderabad Information Technology and Engineering Consultancy City houses Microsoft (largest R&D center outside US), Google, Facebook, Apple offices. Thousands of engineers earning ₹10-30 lakhs borrowed heavily for apartments, cars and lifestyle. 2022-2024 layoffs destroyed finances. We’ve handled 1,800+ HITEC City area cases. </p>
@@ -304,7 +304,7 @@ export default function TelanganaPageClient() {
               <section id="pharma-sector" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -313,7 +313,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Genome Valley pharma hub:</strong> Bachupally, Miyapur, Patancheru area has 800+ pharma companies. R&D scientists, quality control professionals, regulatory affairs specialists earning ₹8-20 lakhs borrowed for homes and lifestyle. When FDA issues warning letters or plants shut down, mass layoffs happen overnight. </p>
@@ -326,7 +326,7 @@ export default function TelanganaPageClient() {
               <section id="telangana-benefits" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -335,7 +335,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>1. Tech and Pharma Sector Expertise:</strong> We know layoff cycles, FDA warnings, startup failures, real estate crashes. Most settlement companies don’t get Hyderabad’s unique economy. We do. This knowledge gets better settlements. </p>
@@ -349,7 +349,7 @@ export default function TelanganaPageClient() {
               <section id="borrower-protection" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -358,7 +358,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Know your rights as Telangana borrower. Laws protect you: </p>
@@ -375,7 +375,7 @@ export default function TelanganaPageClient() {
               <section id="settlement-timeline" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -384,7 +384,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Days 1-3: Initial Contact</strong> - Call, WhatsApp us. Free 35-45 minute confidential assessment. We review loans, jobs situation, hardship details. No pressure. </p>
@@ -402,7 +402,7 @@ export default function TelanganaPageClient() {
               <section id="hyderabad-case" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -411,7 +411,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>The Borrower:</strong> Rahul M., age 32, technical lead at major tech company in Gachibowli. Had borrowed ₹32 lakhs total (₹18 lakhs personal loan for flat down payment in Kondapur, ₹9 lakhs car loan, ₹5 lakhs credit cards). </p>
@@ -427,7 +427,7 @@ export default function TelanganaPageClient() {
               <section id="start-now" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -436,7 +436,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Dealing with loan debt in Hyderabad, Warangal or anywhere in Telangana? You don’t need to face this alone. Settlement is legal. RBI backs it. Telangana High Court protects borrowers from unfair practices. It exists for tech professionals facing layoffs, pharma sector workers hit by FDA warnings, startup founders whose businesses failed, and anyone with genuine financial problems. </p>

@@ -294,7 +294,7 @@ export default function EconomicDownturnSettlementClient() {
                             Economic downturns have a unique way of exposing the fragility of middle-class credit. What seemed like a manageable EMI in a growth phase quickly becomes a terminal weight when job security vanishes or costs of living skyrocket. This guide is not just another financial blog post; it is a strategic blueprint for the distressed borrower of 2026. We will dive deep into the mechanics of loan settlement not as a sign of failure, but as a sophisticated tool for financial resilience.
                         </p>
                         <p>
-                            The philosophy we champion at CredSettle and AMA Legal Solutions is built on two pillars: Dignity and Intelligence. You are more than your credit score. You are a participant in a complex economic ecosystem that occasionally experiences shocks. When these shocks occur, knowing your legal rights and having an expert-led negotiation strategy is the difference between long-term ruin and a successful financial reset. Let us explore the path back to freedom.
+                            The philosophy we champion at CredSettle and our legal partner AMA Legal Solutions is built on two pillars: Dignity and Intelligence. You are more than your credit score. You are a participant in a complex economic ecosystem that occasionally experiences shocks. When these shocks occur, knowing your legal rights and having an expert-led negotiation strategy is the difference between long-term ruin and a successful financial reset. Let us explore the path back to freedom.
                         </p>
 
                         <h2 id="economic-impact" className="text-3xl font-bold text-gray-900 mb-8 scroll-mt-24">

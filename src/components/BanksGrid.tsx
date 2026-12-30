@@ -109,7 +109,7 @@ export default function BanksGrid({ serviceType, servicePath }: { serviceType: s
         <h2
           style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontSize: '28px',
             fontWeight: 700,
             lineHeight: '32px'
@@ -120,7 +120,7 @@ export default function BanksGrid({ serviceType, servicePath }: { serviceType: s
         <p
           style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontSize: '13px',
             lineHeight: '18px'
           }}
@@ -144,7 +144,7 @@ export default function BanksGrid({ serviceType, servicePath }: { serviceType: s
             borderRadius: '24px',
             border: '1px solid rgba(12, 39, 86, 0.15)',
             outline: 'none',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontSize: '14px',
             color: '#0C2756',
             background: '#FFFFFF',
@@ -193,7 +193,7 @@ export default function BanksGrid({ serviceType, servicePath }: { serviceType: s
                     <p
                       style={{
                         color: isPopular ? '#FFFFFF' : '#0C2756',
-                        fontFamily: 'Poppins',
+                        fontFamily: 'var(--font-figtree)',
                         fontSize: '12px',
                         fontWeight: 500,
                         lineHeight: '16px',
@@ -250,7 +250,7 @@ export default function BanksGrid({ serviceType, servicePath }: { serviceType: s
                     <p
                       style={{
                         color: isPopular ? '#FFFFFF' : '#0C2756',
-                        fontFamily: 'Poppins',
+                        fontFamily: 'var(--font-figtree)',
                         fontSize: '12px',
                         fontWeight: 500,
                         lineHeight: '16px',
@@ -271,7 +271,7 @@ export default function BanksGrid({ serviceType, servicePath }: { serviceType: s
 
       {/* Empty state when no institutions match */}
       {filteredInstitutions.length === 0 && (
-        <div className="w-full text-center" style={{ color: 'rgba(12, 39, 86, 0.70)', fontFamily: 'Poppins', fontSize: '13px', marginTop: '12px' }}>
+        <div className="w-full text-center" style={{ color: 'rgba(12, 39, 86, 0.70)', fontFamily: 'var(--font-figtree)', fontSize: '13px', marginTop: '12px' }}>
           No institutions found. Try another search.
         </div>
       )}

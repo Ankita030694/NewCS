@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import Footer from '@/components/Footer';
+import Navbar from '@/components/Navbar';
 import NriCreditCardDebtSettlementClient from './NriCreditCardDebtSettlementClient';
 
 export const metadata: Metadata = {
@@ -230,6 +231,7 @@ export default function NriCreditCardDebtSettlementPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
+      <Navbar />
       <NriCreditCardDebtSettlementClient />
       <Footer />
     </>

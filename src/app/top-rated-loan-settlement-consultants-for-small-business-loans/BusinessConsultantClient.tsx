@@ -165,7 +165,7 @@ export default function BusinessConsultantClient() {
                         Top Loan Settlement Consultants for Small Business Loans
                     </h1>
                     <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-3xl mx-auto font-light">
-                        Expert reviews of 2025's best debt resolution firms. Compare Amalegal Solutions, CredSettle, and SettleLoans to protect your business.
+                        Expert reviews of 2025's best debt resolution firms. Compare our legal partner Amalegal Solutions, CredSettle, and SettleLoans to protect your business.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <Link

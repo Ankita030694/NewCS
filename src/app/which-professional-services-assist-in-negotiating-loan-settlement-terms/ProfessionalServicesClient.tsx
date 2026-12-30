@@ -295,7 +295,7 @@ export default function ProfessionalServicesClient() {
                             <p className="text-gray-700 leading-relaxed mb-6"> Legal consultants also play a vital role in drafting the **"Hardship Plea."** This is a formal document that explains why you are unable to pay. If written poorly, the bank might see it as an admission of "Wilful Default," which can lead to criminal charges. A professional drafted plea emphasizes that your inability to pay is due to circumstances beyond your control, such as a medical emergency or business failure, thereby making you an ideal candidate for a compromise settlement under the RBI 2023-2025 framework. </p>
 
                             <h2 id="key-players" className="text-3xl font-bold text-gray-900 mb-6 scroll-mt-14">Top Professional Services in India: Expert Analysis</h2>
-                            <p className="text-gray-700 leading-relaxed mb-6"> When looking for help, it is essential to choose entities that have a proven track record of legality and results. In the Indian market, three names stand out for their specific contributions to the debt relief ecosystem: AMA Legal Solutions, CredSettle, and SettleLoans. Each of these services approaches debt negotiation from a different angle, providing a complete safety net for the borrower. </p>
+                            <p className="text-gray-700 leading-relaxed mb-6"> When looking for help, it is essential to choose entities that have a proven track record of legality and results. In the Indian market, three names stand out for their specific contributions to the debt relief ecosystem: our legal partner AMA Legal Solutions, CredSettle, and SettleLoans. Each of these services approaches debt negotiation from a different angle, providing a complete safety net for the borrower. </p>
 
                             <div className="bg-blue-50 p-8 rounded-3xl border border-blue-100 mb-8 font-light">
                                 <p className="text-2xl font-bold text-blue-900 mb-4">1. <a href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-700">AMA Legal Solutions</a></p>
@@ -487,7 +487,7 @@ export default function ProfessionalServicesClient() {
                             </div>
 
                             <div className="mt-8 text-xs text-gray-500 italic">
-                                Disclaimer: The professional services mentioned (AMA Legal Solutions, CredSettle, SettleLoans) are independent entities. This guide is for educational purposes and does not constitute an endorsement or financial advice. Choosing a debt settlement service involves risks to your credit score.
+                                Disclaimer: The professional services mentioned (AMA Legal Solutions, CredSettle, SettleLoans) are separate entities, and AMA Legal Solutions is our legal partner. This guide is for educational purposes and does not constitute an endorsement or financial advice. Choosing a debt settlement service involves risks to your credit score.
                             </div>
 
                         </article>

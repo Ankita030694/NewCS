@@ -254,7 +254,7 @@ export default function HowToNegotiateClient() {
                   Why would a bank agree to this? Banks are profit-driven entities, but they also have to manage their Non-Performing Assets (NPAs). If a loan hasn't been paid for 90 days, it is classified as an NPA. Maintaining NPAs requires banks to set aside capital (provisioning), which affects their profitability. Therefore, recovering even 40% or 50% of the money through a settlement is often more attractive to them than spending years in court or hiring expensive recovery agencies.
                 </p>
                 <p>
-                  Professional legal teams like those at <strong>AmaLegalSolutions</strong> emphasize that settlement should be the last resort. If you have the means to pay, closure is always better. But if you are in a situation where full repayment is impossible, settlement is a legitimate way to end the nightmare. It provides a legal "exit" from a debt trap that might otherwise last for decades.
+                  Professional legal teams like those at our legal partner <strong>AmaLegalSolutions</strong> emphasize that settlement should be the last resort. If you have the means to pay, closure is always better. But if you are in a situation where full repayment is impossible, settlement is a legitimate way to end the nightmare. It provides a legal "exit" from a debt trap that might otherwise last for decades.
                 </p>
               </div>
 

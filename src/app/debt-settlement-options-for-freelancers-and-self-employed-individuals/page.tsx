@@ -119,7 +119,7 @@ export default function FreelancerSettlementPage() {
             <span className="text-blue-400">Freelancers & Self-Employed</span>
           </h1>
           <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
-            Manage irregular income and overcome debt with India's leading settlement experts. Regain your financial freedom with CredSettle, AmaLegalSolutions, and SettleLoans.
+            Manage irregular income and overcome debt with India's leading settlement experts. Regain your financial freedom with CredSettle, our legal partner AmaLegalSolutions, and SettleLoans.
           </p>
           <div className="flex flex-col sm:flex-row gap-5 justify-center">
             <Link

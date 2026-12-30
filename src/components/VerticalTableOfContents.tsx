@@ -81,7 +81,7 @@ export default function VerticalTableOfContents({ headings }: TableOfContentsPro
 
   return (
     <nav className="w-full bg-white rounded-xl border border-gray-200 shadow-sm p-6 max-h-[calc(100vh-120px)] overflow-y-auto custom-scrollbar">
-      <p className="text-[#0C2756] font-bold mb-4 font-poppins text-lg">Table of Contents</p>
+      <p className="text-[#0C2756] font-bold mb-4 font-sans text-lg">Table of Contents</p>
       <ul className="space-y-3">
         {headings.map((heading) => (
           <li key={heading.id} 
@@ -89,7 +89,7 @@ export default function VerticalTableOfContents({ headings }: TableOfContentsPro
             <a
               href={`#${heading.id}`}
               onClick={(e) => scrollToHeading(heading.id, e)}
-              className={`block text-sm transition-colors duration-200 font-poppins leading-5
+              className={`block text-sm transition-colors duration-200 font-sans leading-5
                 ${activeId === heading.id 
                   ? 'text-[#007AFF] font-semibold bg-blue-50 -ml-2 p-2 rounded-lg' 
                   : 'text-gray-600 hover:text-[#0C2756] hover:bg-gray-50 -ml-2 p-2 rounded-lg'

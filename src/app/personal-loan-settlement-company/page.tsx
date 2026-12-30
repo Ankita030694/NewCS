@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Footer from '@/components/Footer';
+import Navbar from '@/components/Navbar';
 import PersonalLoanSettlementCompanyClient from './PersonalLoanSettlementCompanyClient';
 
 export const metadata: Metadata = {
@@ -74,6 +75,7 @@ export default function PersonalLoanSettlementCompanyPage() {
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
             />
+            <Navbar />
             <PersonalLoanSettlementCompanyClient />
             <Footer />
         </>

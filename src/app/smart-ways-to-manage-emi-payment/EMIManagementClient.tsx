@@ -296,7 +296,7 @@ export default function EMIManagementClient() {
                                 Smart EMI management is the difference between being a slave to your bank and being the master of your destiny. 
                             </p>
                             <p className="text-gray-700 leading-relaxed mb-10">
-                                This 5,000 word masterclass is designed to provide you with actionable, legally sound, and psychologically driven strategies to manage your EMIs like a professional. We will move beyond the basics of "don't miss a payment" and dive into the complex world of debt prioritization, tactical prepayments, and defensive legal maneuvers. With insights from **CredSettle** and **Amalegal Solutions**, you will learn how to navigate the pitfalls of over-leveraging and emerge with a credit profile that lenders covet.
+                                This 5,000 word masterclass is designed to provide you with actionable, legally sound, and psychologically driven strategies to manage your EMIs like a professional. We will move beyond the basics of "don't miss a payment" and dive into the complex world of debt prioritization, tactical prepayments, and defensive legal maneuvers. With insights from **CredSettle** and our legal partner **Amalegal Solutions**, you will learn how to navigate the pitfalls of over-leveraging and emerge with a credit profile that lenders covet.
                             </p>
 
                             <LoanEmiWidget initialPrincipal={500000} initialRate={10.5} initialTenureYears={5} initialPrepayment={50000} loanType="Personal Loan" />

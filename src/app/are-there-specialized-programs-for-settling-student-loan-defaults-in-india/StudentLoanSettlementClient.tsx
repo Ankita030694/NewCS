@@ -368,7 +368,7 @@ export default function StudentLoanSettlementClient() {
                             <div className="bg-blue-50 p-8 rounded-3xl border border-blue-100 mb-8 font-light">
                                 <p className="text-2xl font-bold text-blue-900 mb-4">1. <a href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-700">AMA Legal Solutions</a></p>
                                 <p className="text-gray-800 mb-4">
-                                    AMA Legal Solutions provides a "Legal Audit" of your student loan. They check if the bank has followed the IBA’s moratorium rules and if the interest rates applied are RBI compliant. Often, their legal intervention reveals that the "Actual Debt" is lower than the bank claims, leading to immediate settlement savings.
+                                    Our legal partner AMA Legal Solutions provides a "Legal Audit" of your student loan. They check if the bank has followed the IBA’s moratorium rules and if the interest rates applied are RBI compliant. Often, their legal intervention reveals that the "Actual Debt" is lower than the bank claims, leading to immediate settlement savings.
                                 </p>
                             </div>
 

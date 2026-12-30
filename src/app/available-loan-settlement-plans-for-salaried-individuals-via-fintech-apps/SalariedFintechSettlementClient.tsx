@@ -322,7 +322,7 @@ export default function SalariedFintechSettlementClient() {
                                     <li><strong>FREED (DSP Model):</strong> Ideal for those who have some monthly surplus but cannot pay the full EMIs. You save in a dedicated account, and they negotiate when you have enough for a lump sum.</li>
                                     <li><strong>CredSettle (Unified Strategy):</strong> Best for professionals with multiple loans across different banks. They provide a single point of contact for all your debt resolution needs.</li>
                                     <li><strong>SingleDebt (Management Plans):</strong> Focuses on restructuring your debt into affordable monthly payments, often avoiding the "Settled" tag if possible through complex negotiations.</li>
-                                    <li><strong>AMA Legal Solutions (App Based Shield):</strong> Combines an intuitive app with high end legal representation to stop harassment and enforce RBI compliance.</li>
+                                    <li>Our legal partner <strong>AMA Legal Solutions (App Based Shield):</strong> Combines an intuitive app with high end legal representation to stop harassment and enforce RBI compliance.</li>
                                 </ul>
                             </div>
 

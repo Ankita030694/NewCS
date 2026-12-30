@@ -388,7 +388,7 @@ export default function ResourcesClient({
               className="mb-4 md:mb-6"
               style={{
                 color: '#0C2756',
-                fontFamily: 'Poppins',
+                fontFamily: 'var(--font-figtree)',
                 fontSize: 'clamp(28px, 5vw, 45px)',
                 fontStyle: 'normal',
                 fontWeight: '400',
@@ -403,7 +403,7 @@ export default function ResourcesClient({
               className="mb-4 md:mb-6 text-base md:text-lg lg:text-xl"
               style={{
                 color: 'rgba(12, 39, 86, 0.70)',
-                fontFamily: 'Poppins',
+                fontFamily: 'var(--font-figtree)',
                 fontStyle: 'normal',
                 fontWeight: '400',
                 lineHeight: '1.4',
@@ -419,7 +419,7 @@ export default function ResourcesClient({
             <div className="mb-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
               <h2
                 className="text-xl md:text-2xl font-bold"
-                style={{ color: '#0C2756', fontFamily: 'Poppins' }}
+                style={{ color: '#0C2756', fontFamily: 'var(--font-figtree)' }}
               >
                 Financial & Legal Resolution Guides
               </h2>
@@ -429,7 +429,7 @@ export default function ResourcesClient({
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="w-full md:w-80 px-4 py-2 md:py-3 rounded-lg border border-[rgba(12,39,86,0.2)] focus:outline-none focus:ring-2 focus:ring-[#007AFF] text-[#0C2756] shadow-sm transition-all"
-                style={{ fontFamily: 'Poppins' }}
+                style={{ fontFamily: 'var(--font-figtree)' }}
               />
             </div>
 
@@ -450,13 +450,13 @@ export default function ResourcesClient({
               </div>
             ) : error ? (
               <div className="text-center py-12">
-                <p className="text-red-600" style={{ fontFamily: 'Poppins' }}>
+                <p className="text-red-600" style={{ fontFamily: 'var(--font-figtree)' }}>
                   {error}
                 </p>
               </div>
             ) : blogPosts.length === 0 ? (
               <div className="text-center py-12">
-                <p className="text-[#0C2756]" style={{ fontFamily: 'Poppins' }}>
+                <p className="text-[#0C2756]" style={{ fontFamily: 'var(--font-figtree)' }}>
                   No blogs available
                 </p>
               </div>
@@ -509,13 +509,13 @@ export default function ResourcesClient({
                       <div className="flex flex-col gap-2">
                         <p
                           className="text-[#0C2756] font-semibold text-base md:text-lg leading-tight text-left"
-                          style={{ fontFamily: 'Poppins' }}
+                          style={{ fontFamily: 'var(--font-figtree)' }}
                         >
                           {post.title}
                         </p>
                         <p
                           className="text-[rgba(12,39,86,0.7)] text-xs md:text-sm text-left"
-                          style={{ fontFamily: 'Poppins' }}
+                          style={{ fontFamily: 'var(--font-figtree)' }}
                         >
                           {post.date}
                         </p>
@@ -538,7 +538,7 @@ export default function ResourcesClient({
               style={{
                 background: pagination.hasPreviousPage ? '#007AFF' : 'rgba(12, 39, 86, 0.20)',
                 color: pagination.hasPreviousPage ? '#FFFFFF' : 'rgba(12, 39, 86, 0.50)',
-                fontFamily: 'Poppins',
+                fontFamily: 'var(--font-figtree)',
                 fontSize: '14px',
                 fontWeight: '500',
                 cursor: pagination.hasPreviousPage ? 'pointer' : 'not-allowed',
@@ -600,7 +600,7 @@ export default function ResourcesClient({
                       <span
                         key={`ellipsis-${index}`}
                         className="px-2 text-[rgba(12,39,86,0.7)]"
-                        style={{ fontFamily: 'Poppins', fontSize: '14px' }}
+                        style={{ fontFamily: 'var(--font-figtree)', fontSize: '14px' }}
                       >
                         ...
                       </span>
@@ -617,7 +617,7 @@ export default function ResourcesClient({
                       style={{
                         background: pageNum === currentPage ? '#007AFF' : 'rgba(239, 247, 255, 0.80)',
                         color: pageNum === currentPage ? '#FFFFFF' : '#0C2756',
-                        fontFamily: 'Poppins',
+                        fontFamily: 'var(--font-figtree)',
                         fontSize: '14px',
                         fontWeight: '500',
                       }}
@@ -637,7 +637,7 @@ export default function ResourcesClient({
               style={{
                 background: pagination.hasNextPage ? '#007AFF' : 'rgba(12, 39, 86, 0.20)',
                 color: pagination.hasNextPage ? '#FFFFFF' : 'rgba(12, 39, 86, 0.50)',
-                fontFamily: 'Poppins',
+                fontFamily: 'var(--font-figtree)',
                 fontSize: '14px',
                 fontWeight: '500',
                 cursor: pagination.hasNextPage ? 'pointer' : 'not-allowed',

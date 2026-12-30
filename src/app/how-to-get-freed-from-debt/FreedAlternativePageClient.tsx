@@ -114,7 +114,7 @@ export default function FreedAlternativePageClient() {
               <h1 className="text-3xl lg:text-[42px] font-bold leading-tight text-[#0C2756]">
                 How to Get <span className="text-[#007AFF]">Freed from Debt</span> Legally and Safely
               </h1>
-              <p className="text-lg text-gray-700 leading-relaxed font-poppins">
+              <p className="text-lg text-gray-700 leading-relaxed font-sans">
                 Searching for ways to be <strong>freed from debt</strong> burden? Stop relying on temporary fixes or generic apps. Discover comprehensive, lawyer-backed solutions to settle your loans, stop harassment, and regain your financial independence permanently.
               </p>
               <div className="flex flex-wrap gap-4 pt-4">
@@ -159,7 +159,7 @@ export default function FreedAlternativePageClient() {
                 {/* Introduction */}
                 <section id="introduction" className="mb-12 scroll-mt-24">
                     <p className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">How to Get Freed from Debt: The Honest Truth</p>
-                    <div className="prose prose-lg text-gray-700 font-poppins text-base leading-7">
+                    <div className="prose prose-lg text-gray-700 font-sans text-base leading-7">
                         <p className="mb-4">
                             Being trapped in a cycle of EMI defaults and relentless recovery agent calls is terrifying. It affects your sleep, your job, and your family relations. Many borrowers constantly search for "<strong>how to get freed from debt</strong>" or "<strong>freed reviews</strong>" of services that promise instant relief. The truth is, there is no magic app that dissolves debt overnight. Debt is a legal obligation, and it must be dissolved legally.
                         </p>
@@ -175,7 +175,7 @@ export default function FreedAlternativePageClient() {
                 {/* Anatomy of Debt Trap */}
                 <section id="debt-trap-anatomy" className="mb-12 scroll-mt-24">
                     <p className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">Anatomy of the Debt Trap</p>
-                    <div className="prose prose-lg text-gray-700 font-poppins text-base leading-7">
+                    <div className="prose prose-lg text-gray-700 font-sans text-base leading-7">
                         <p className="mb-4">
                             Before you can get <strong>freed</strong>, you must understand how you got trapped. The Indian credit system is designed to keep you paying interest forever.
                         </p>
@@ -197,7 +197,7 @@ export default function FreedAlternativePageClient() {
                 {/* Why Legal */}
                 <section id="why-legal" className="mb-12 scroll-mt-24">
                      <p className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">Why Legal Intervention is Key</p>
-                     <div className="space-y-6 text-gray-700 font-poppins text-base leading-7">
+                     <div className="space-y-6 text-gray-700 font-sans text-base leading-7">
                         <p>
                             Many apps promise to help you get <strong>freed</strong> from your dues. But when a bank sends a <strong>legal notice for loan default</strong>, an app cannot represent you. This is where the difference between a "tech" solution and a "legal" solution becomes life-saving.
                         </p>
@@ -222,7 +222,7 @@ export default function FreedAlternativePageClient() {
                 {/* RBI Guidelines */}
                 <section id="rbi-guidelines" className="mb-12 scroll-mt-24">
                     <h2 className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">Your Legal Rights (RBI)</h2>
-                    <div className="prose prose-lg text-gray-700 font-poppins text-base leading-7">
+                    <div className="prose prose-lg text-gray-700 font-sans text-base leading-7">
                         <p className="mb-4">
                             You are not a criminal if you cannot pay a loan. The Reserve Bank of India (RBI) has laid down specific rights for borrowers which banks often ignore, but we enforce.
                         </p>
@@ -246,7 +246,7 @@ export default function FreedAlternativePageClient() {
                 {/* Step by Step Process */}
                 <section id="step-by-step" className="mb-12 scroll-mt-24">
                     <h2 className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">The "Get Freed" Process: Step-by-Step</h2>
-                    <div className="space-y-6 text-gray-700 font-poppins text-base leading-7">
+                    <div className="space-y-6 text-gray-700 font-sans text-base leading-7">
                         <p>
                             This is the roadmap we follow at CredSettle to get you from "Drowning" to "Freed".
                         </p>
@@ -294,7 +294,7 @@ export default function FreedAlternativePageClient() {
                 {/* Comparison Criteria */}
                 <section id="comparison-criteria" className="mb-12 scroll-mt-24">
                     <h2 className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">DIY vs Agency vs Lawyer</h2>
-                    <div className="prose prose-lg text-gray-700 font-poppins text-base leading-7">
+                    <div className="prose prose-lg text-gray-700 font-sans text-base leading-7">
                         <p className="mb-4">
                             You have options. Here is why legal representation is the superior choice for getting <strong>freed</strong>.
                         </p>
@@ -345,7 +345,7 @@ export default function FreedAlternativePageClient() {
                 {/* Bank Specific Processes */}
                 <section id="bank-specific-processes" className="mb-12 scroll-mt-24">
                     <h2 className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">Bank Specific Guides</h2>
-                    <div className="space-y-8 text-gray-700 font-poppins text-base leading-7">
+                    <div className="space-y-8 text-gray-700 font-sans text-base leading-7">
                         <p>To be <strong>freed</strong> from specific lenders, you need tailored strategies. Generic emails don’t work.</p>
                         
                         <div className="border border-gray-200 rounded-xl p-6 hover:shadow-md transition-shadow">
@@ -385,7 +385,7 @@ export default function FreedAlternativePageClient() {
                   {/* Impact Analysis */}
                   <section id="impact-analysis" className="mb-12 scroll-mt-24">
                     <h2 className="text-2xl lg:text-3xl font-bold text-[#0C2756] mb-6">Impact on Future: Life After Settlement</h2>
-                    <div className="prose prose-lg text-gray-700 font-poppins text-base leading-7">
+                    <div className="prose prose-lg text-gray-700 font-sans text-base leading-7">
                         <p className="mb-4">
                             A common fear prevents people from getting <strong>freed</strong>: "Will I ever get a loan again?"
                         </p>

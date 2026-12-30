@@ -213,7 +213,7 @@ export default function HeroSection() {
                     isMenuOpen ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-8'
                   }`}
                   style={{
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontSize: '40px',
                     fontStyle: 'normal',
                     fontWeight: 400,

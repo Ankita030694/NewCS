@@ -16,7 +16,7 @@ export default function AboutUsSection() {
             style={{
               color: 'rgba(12, 39, 86, 0.70)',
               textAlign: 'center',
-              fontFamily: 'Poppins, sans-serif',
+              fontFamily: 'var(--font-figtree)',
               fontStyle: 'normal',
               fontWeight: 500,
               lineHeight: '30px',

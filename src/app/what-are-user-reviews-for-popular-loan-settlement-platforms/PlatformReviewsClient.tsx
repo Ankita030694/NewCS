@@ -181,7 +181,7 @@ export default function PlatformReviewsClient() {
                         <span className="text-blue-300">Loan Settlement Platforms?</span>
                     </h1>
                     <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-3xl mx-auto font-light">
-                        The 2025 Deep Dive into AMA Legal Solutions, CredSettle, and SettleLoans based on verified user experiences.
+                        The 2025 Deep Dive into our legal partner AMA Legal Solutions, CredSettle, and SettleLoans based on verified user experiences.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <Link

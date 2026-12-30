@@ -439,7 +439,7 @@ export default function DebtAlternativesClient() {
                                 Regardless of which alternative you choose, you are protected by the **RBI Fair Practices Code** and the **Supreme Court Guidelines on Debt Recovery.** Banks and their agents cannot use force, harassment, or public humiliation. If you have chosen an alternative like a DMP or Restructuring, you can legally inform the recovery agents that you are in a "Formal Repayment Process."
                             </p>
                             <p className="text-gray-700 leading-relaxed mb-6">
-                                This status gives you significant protection. In 2025, the Banking Ombudsman is extremely strict with banks that harass borrowers who are actively trying to pay через a restructuring or consolidation plan. A professional agency like **CredSettle** or **AMA Legal Solutions** can help you document this status, providing you with a "Legal Shield" that allows you to work and live without the fear of a sudden knock on your door.
+                                This status gives you significant protection. In 2025, the Banking Ombudsman is extremely strict with banks that harass borrowers who are actively trying to pay через a restructuring or consolidation plan. A professional agency like **CredSettle** or our legal partner **AMA Legal Solutions** can help you document this status, providing you with a "Legal Shield" that allows you to work and live without the fear of a sudden knock on your door.
                             </p>
 
                             <h2 id="bank-schemes" className="text-3xl font-bold text-gray-900 mb-6 scroll-mt-14">Bank-Specific Schemes: Public vs Private Sector Restructuring</h2>

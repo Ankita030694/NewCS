@@ -78,7 +78,7 @@ export default function ServicesPageClient() {
           <div className="text-center mb-6 md:mb-12 px-4 md:px-0">
             <h1 className="font-medium text-[26px] md:text-5xl mb-4" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: '500',
             lineHeight: '1.2'
         }}>
@@ -229,7 +229,7 @@ export default function ServicesPageClient() {
         }}>
                       <p className="font-medium w-full" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontSize: '18px',
             fontWeight: 500,
             lineHeight: '22px',
@@ -239,7 +239,7 @@ export default function ServicesPageClient() {
                       </p>
                       <p className="w-full" style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontSize: '16px',
             fontWeight: 400,
             lineHeight: '20px',
@@ -264,7 +264,7 @@ export default function ServicesPageClient() {
                         <div className="flex items-center gap-2 ml-3">
                           <span style={{
             color: '#FFF',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontSize: '15px',
             fontWeight: 400,
             lineHeight: '20px',
@@ -298,7 +298,7 @@ export default function ServicesPageClient() {
         }}>
                       <p className="w-full" style={{
             color: 'rgba(0, 0, 0, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontSize: '14px',
             fontWeight: 400,
             lineHeight: '20px'
@@ -318,7 +318,7 @@ export default function ServicesPageClient() {
         }}>
                       <p className="w-full" style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontSize: '14px',
             fontWeight: 400,
             lineHeight: '20px'
@@ -338,7 +338,7 @@ export default function ServicesPageClient() {
         }}>
                       <p className="w-full" style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontSize: '14px',
             fontWeight: 400,
             lineHeight: '20px'

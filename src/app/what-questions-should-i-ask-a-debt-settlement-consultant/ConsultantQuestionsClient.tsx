@@ -173,7 +173,7 @@ export default function ConsultantQuestionsClient() {
                   This is why you must approach your first meeting with a debt settlement consultant as an interview. You are the employer, and they are the candidate applying for the job of saving your financial future. Whether you are dealing with credit card debt or personal loans, asking the right questions is your first line of defense against scams and ineffective strategies.
                 </p>
                 <p>
-                  Companies like <strong>CredSettle</strong> have set a high bar for transparency in India, followed by other reputable names like <strong>AmaLegalSolutions</strong> and <strong>SettleLoans</strong>. However, the onus remains on you to verify the credentials of any professional you hire. This guide provides an in-depth look at the questions, timelines, and legal nuances involved in choosing the right advocate for your debt freedom journey.
+                  Companies like <strong>CredSettle</strong> have set a high bar for transparency in India, followed by other reputable names like our legal partner <strong>AmaLegalSolutions</strong> and <strong>SettleLoans</strong>. However, the onus remains on you to verify the credentials of any professional you hire. This guide provides an in-depth look at the questions, timelines, and legal nuances involved in choosing the right advocate for your debt freedom journey.
                 </p>
               </div>
 

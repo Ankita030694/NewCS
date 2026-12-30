@@ -145,11 +145,18 @@ function Stars() {
   );
 }
 
-const MEDIA: [file: string, name: string, width: number, height: number][] = [
-  ['mint', 'Mint', 98, 35],
-  ['yourstory', 'YourStory', 126, 49],
-  ['medium', 'Medium', 152, 24],
-  ['mid-day', 'mid-day.com', 144, 39],
+/** Media logos: each is a button that opens the page about us. */
+const MEDIA: { file: string; name: string; width: number; height: number; href: string; label: string }[] = [
+  {
+    file: 'bar-and-bench', name: 'Bar & Bench', width: 170, height: 28, label: 'Read article',
+    href: 'https://www.barandbench.com/news/ama-legal-solutions-launches-indias-first-law-firm-backed-pro-bono-driven-mobile-app',
+  },
+  {
+    file: 'superlawyer', name: 'SuperLawyer', width: 162, height: 40, label: 'Read interview',
+    href: 'https://superlawyer.in/building-an-ethical-tech-driven-legal-practice-a-journey-of-purpose-and-responsibility-anuj-anand-malik',
+  },
+  { file: 'yourstory', name: 'YourStory', width: 126, height: 49, label: 'View profile', href: 'https://yourstory.com/companies/ama-legal-solutions' },
+  { file: 'medium', name: 'Medium', width: 152, height: 24, label: 'Read our blog', href: 'https://medium.com/@credsettle' },
 ];
 
 /** Google and Trustpilot scores. */
@@ -178,8 +185,16 @@ export function Trust() {
         <div className="media">
           <span>Our media coverages</span>
           <div>
-            {MEDIA.map(([file, name, width, height]) => (
-              <img key={file} src={`/images/site/media-${file}.png`} alt={name} width={width} height={height} />
+            {MEDIA.map(({ file, name, width, height, href, label }) => (
+              <a key={file} href={href} target="_blank" rel="noopener noreferrer" aria-label={`${label}: ${name} (opens in a new tab)`}>
+                <img src={`/images/site/media-${file}.png`} alt={name} width={width} height={height} />
+                <span>
+                  {label}
+                  <svg viewBox="0 0 12 12" aria-hidden="true">
+                    <path d="M3 9l6-6M4 3h5v5" />
+                  </svg>
+                </span>
+              </a>
             ))}
           </div>
         </div>

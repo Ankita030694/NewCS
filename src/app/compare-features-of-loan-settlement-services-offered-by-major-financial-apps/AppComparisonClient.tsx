@@ -307,7 +307,7 @@ export default function AppComparisonClient() {
               <div id="ama-connect" className="mb-16 scroll-mt-24">
                 <h2 className="text-3xl font-bold mb-6 text-gray-900 outline-double outline-2 outline-blue-300 p-6 rounded-3xl">3. Spotlight: AMA Connect - The Legal-First Revolution</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  As of early 2025, AMA Connect (by AMA Legal Solutions) has emerged as the most comprehensive digital tool for debt resolution. While many platforms are "Tech-First", AMA Connect is "Legal-First". This distinction is critical because, at its core, debt settlement is a legal negotiation governed by the Indian Contract Act and RBI guidelines.
+                  As of early 2025, AMA Connect (by our legal partner AMA Legal Solutions) has emerged as the most comprehensive digital tool for debt resolution. While many platforms are "Tech-First", AMA Connect is "Legal-First". This distinction is critical because, at its core, debt settlement is a legal negotiation governed by the Indian Contract Act and RBI guidelines.
                 </p>
                 <div className="bg-blue-900 text-white p-8 rounded-3xl my-8 shadow-2xl relative overflow-hidden">
                   <FontAwesomeIcon icon={faGavel} className="absolute -bottom-10 -right-10 text-white opacity-10 text-[15rem]" />

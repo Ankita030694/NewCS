@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Script from 'next/script';
+import Navbar from '@/components/Navbar';
 import WhatDocumentsClient from './WhatDocumentsClient';
 
 export const metadata: Metadata = {
@@ -152,6 +153,7 @@ export default function WhatDocumentsPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
+      <Navbar />
       <WhatDocumentsClient />
     </div>
   );

@@ -90,7 +90,7 @@ export default function TelanganaPageClient() {
             <div className="flex-1 w-full lg:w-auto order-2 lg:order-1" style={{ maxWidth: '640px' }}>
               <h1 className="text-2xl md:text-3xl lg:text-[40px] leading-tight lg:leading-[65px]" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontStyle: 'normal',
             fontWeight: '400',
             marginBottom: '12px'
@@ -99,7 +99,7 @@ export default function TelanganaPageClient() {
               </h1>
               <p className="text-xs md:text-sm lg:text-[14px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px',
             marginBottom: '20px'
         }}> Hyderabad’s tech lifestyle, Banjara Hills leisure, Jubilee Hills dining, Secunderabad dual households and Warangal business commitments make credit cards easy to swipe and hard to repay. When salary cuts, startup setbacks or family obligations outpace income, legal settlement is the fastest route out. CredSettle has guided 5,100+ Telangana families to close cards with RBI-compliant letters and average savings of 56%. We understand how a single medical emergency at Yashoda or a delayed stock option vesting can throw budgets off track. Our specialists provide a calm, step-by-step route to credit card settlement in Telangana so you can protect your reputation, focus on work and rebuild savings without sleepless nights. </p>
@@ -128,7 +128,7 @@ export default function TelanganaPageClient() {
               <section id="telangana-cc-settlement" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -137,7 +137,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Telangana’s booming IT corridor, co-working startup culture, Tollywood events and aggressive retail finance have made multiple credit cards a household norm. HDFC, ICICI, Axis, SBI Card, Kotak and IndusInd run heavy promotions in Hyderabad and Secunderabad. Families juggle five to seven cards without realising the compound interest waiting behind minimum dues. Settlement compresses that mountain into one manageable amount and closes each account with legal documentation.</p>
@@ -151,7 +151,7 @@ export default function TelanganaPageClient() {
               <section id="hyderabad-card-culture" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -160,7 +160,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> From Gachibowli tech parks to Banjara Hills fine dining, Hyderabad’s lifestyle expenses often rely on credit cards. Professionals swipe for fuel, rentals, children’s schooling, subscription services, short-notice flights and weekend getaways to Goa or Araku. Secunderabad households support elderly parents and siblings, so monthly spend frequently crosses salary inflows.</p>
@@ -182,7 +182,7 @@ export default function TelanganaPageClient() {
               <section id="it-startup-emi-trap" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -191,7 +191,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> The HITEC City workforce leans on cards for gadget upgrades, rented furniture, co-living deposits, overseas training and on-site travel. Stock-linked salaries and variable pay cycles create months with 15-30% income dips. When founders defer salaries, employees convert every purchase to EMI, further loading cards.</p>
@@ -213,7 +213,7 @@ export default function TelanganaPageClient() {
               <section id="telangana-patterns" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -222,7 +222,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}><strong>1. Dual Home Budgets:</strong> Professionals maintaining flats in Hyderabad and hometowns in Karimnagar or Nizamabad put monthly rent, fuel and groceries on cards.</p>
@@ -240,7 +240,7 @@ export default function TelanganaPageClient() {
               <section id="credsettle-process" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -249,7 +249,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> We coordinate with advocates stationed near the Telangana High Court and district forums. Every file includes statements, income proofs, rent agreements, medical and education bills. Once legal notices go out, banks redirect conversation to us. Negotiations happen with card settlement desks in Hyderabad, Bengaluru and Mumbai ensuring state-specific hardship is highlighted.</p>
@@ -260,7 +260,7 @@ export default function TelanganaPageClient() {
                   <div id="settlement-strategy" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -274,7 +274,7 @@ export default function TelanganaPageClient() {
                   <div id="legal-protection" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -290,7 +290,7 @@ export default function TelanganaPageClient() {
               <section id="multiple-cards" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -299,7 +299,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Telangana clients usually hold four to six cards across HDFC, SBI, Standard Chartered, Axis, RBL and Citi. Closing them one by one wastes months. We showcase the full hardship narrative to each bank within the same fortnight, secure comparable settlement percentages and coordinate payment schedules that match your cash flows. One set of talks, complete closure.</p>
@@ -311,7 +311,7 @@ export default function TelanganaPageClient() {
               <section id="telangana-cities" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -320,7 +320,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}><strong>Hyderabad & Cyberabad:</strong> Tech leads, product managers and consultants juggling high rentals and education abroad plans. Average debt we settle: ₹5.9 lakh across five cards.</p>
@@ -336,7 +336,7 @@ export default function TelanganaPageClient() {
               <section id="benefits" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -345,7 +345,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}>1. Save 40-75% of total dues and close cards permanently.</p>
@@ -361,7 +361,7 @@ export default function TelanganaPageClient() {
               <section id="your-rights" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -370,7 +370,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> RBI and Telangana police circulars forbid agents from threatening arrest, visiting workplaces unannounced or calling from spoofed numbers. If they misuse WhatsApp groups or threaten property attachment, we document evidence, file complaints with the Ombudsman and coordinate with cyber crime cells to stop harassment immediately.</p>
@@ -381,7 +381,7 @@ export default function TelanganaPageClient() {
               <section id="settlement-steps" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -390,7 +390,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}><strong>Day 1-3:</strong> Free consultation, hardship assessment and document checklist.</p>
@@ -408,7 +408,7 @@ export default function TelanganaPageClient() {
               <section id="real-case" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -417,7 +417,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> A 36-year-old product manager from Madhapur held five cards totalling ₹8.4 lakh. Layoffs cut his salary by 35% and on-site travel reimbursements stopped. He used cards for his child’s international school fees, parents' health insurance and rent in a gated community.</p>
@@ -429,7 +429,7 @@ export default function TelanganaPageClient() {
               <section id="start-today" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -438,7 +438,7 @@ export default function TelanganaPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Whether you are in Hyderabad, Warangal, Nizamabad or any district in Telangana, a 20-minute consultation starts the process. We calculate achievable savings, explain timelines, share the documents to arrange and outline payment plans that respect your cash flows. Consultation is free. No upfront fees. Pay only after banks approve your settlements.</p>

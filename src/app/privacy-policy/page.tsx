@@ -6,8 +6,8 @@ import FontAwesomeStylesheet from '@/components/FontAwesomeStylesheet';
 const SECTIONS = [
     {
         icon: 'fa-building',
-        title: 'Who Runs CredSettle',
-        description: 'CredSettle is a debt settlement support service operated by AMA Legal Solutions, Gurugram, Haryana. AMA Legal Solutions is responsible for the personal data collected through the CredSettle website and mobile app.',
+        title: 'About CredSettle',
+        description: 'CredSettle is a debt settlement support service with legal partner AMA Legal Solutions, Gurugram, Haryana. Legal partner AMA Legal Solutions is responsible for the personal data collected through the CredSettle website and mobile app.',
         bullets: [
             'CredSettle is not a bank, NBFC or lender. We do not give loans, credit cards or any other form of credit, and the CredSettle app does not offer loans.',
             'We help people who already owe money to banks, NBFCs and loan apps negotiate a settlement of those existing dues with their lenders.',
@@ -295,7 +295,7 @@ export default function PrivacyPolicyPage() {
                   </h1>
                   <p className="max-w-3xl text-base leading-7 text-[rgba(12,39,86,0.72)] md:text-lg md:leading-8">
                     At <strong>CredSettle</strong> ("CredSettle", "we", or "us"), a debt settlement support service
-                    operated by <strong>AMA Legal Solutions</strong>, protecting your personal and
+                    with legal partner <strong>AMA Legal Solutions</strong>, protecting your personal and
                     financial information is integral to how we operate. This Privacy Policy explains what data we
                     collect, why we collect it, and the safeguards we apply while delivering debt settlement
                     support services in India through our website and mobile experiences.

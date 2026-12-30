@@ -228,7 +228,7 @@ export default function FullFinalSettlementClient() {
                   However, initiating this discussion is not as simple as making a phone call. It requires careful planning, a clear understanding of your legal rights, and a strategic approach to negotiation. Banks are commercial entities, and their primary goal is to recover as much of the lent amount as possible. To get a favorable deal, you must present your case in a professional and convincing manner.
                 </p>
                 <p>
-                  At <strong>CredSettle</strong>, we have helped thousands of individuals navigate these complex waters. In collaboration with partners like <strong>Ama Legal Solutions</strong> and <strong>SettleLoans</strong>, we provide the expertise needed to turn a stressful debt situation into a manageable resolution. This guide will walk you through every step of the process, from preparing your financial documents to receiving your final closure letter.
+                  At <strong>CredSettle</strong>, we have helped thousands of individuals navigate these complex waters. In collaboration with our legal partner <strong>Ama Legal Solutions</strong> and <strong>SettleLoans</strong>, we provide the expertise needed to turn a stressful debt situation into a manageable resolution. This guide will walk you through every step of the process, from preparing your financial documents to receiving your final closure letter.
                 </p>
               </div>
 

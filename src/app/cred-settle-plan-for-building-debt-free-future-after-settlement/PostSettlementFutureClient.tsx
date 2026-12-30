@@ -289,7 +289,7 @@ export default function PostSettlementFutureClient() {
                             Completing a loan settlement is a high-impact reboot. In 2026, transitioning from a "Settled" status to a "Debt-Free Wealth Creator" requires a clinical, expert-led blueprint. Settlement isn't failure; it's a strategic exit from a predatory cycle.
                         </p>
                         <p className="mb-6">
-                            The moment you receive your settlement letter, a new clock starts. This determines how fast you can buy a home or secure your future. This masterclass is your companion for the 36-month restoration phase, diving into legal nuances with AMA Legal Solutions and CredSettle frameworks.
+                            The moment you receive your settlement letter, a new clock starts. This determines how fast you can buy a home or secure your future. This masterclass is your companion for the 36-month restoration phase, diving into legal nuances with our legal partner AMA Legal Solutions and CredSettle frameworks.
                         </p>
 
                         <div className="my-16 flex flex-col md:flex-row gap-8 items-center bg-slate-900 text-white p-12 rounded-[40px] shadow-2xl relative overflow-hidden group">

@@ -610,7 +610,7 @@ export const STATES = [
   'Other'
 ];
 
-export const DISCLAIMER = 'CredSettle is a debt settlement support service operated by AMA Legal Solutions, Gurugram, Haryana. CredSettle is not a bank, NBFC or lender: we do not give loans or credit cards. We help people negotiate the dues they already owe to their existing lenders. A settlement is not guaranteed, and each lender decides its own terms.';
+export const DISCLAIMER = 'CredSettle is a debt settlement support service with legal partner AMA Legal Solutions, Gurugram, Haryana. CredSettle is not a bank, NBFC or lender: we do not give loans or credit cards. We help people negotiate the dues they already owe to their existing lenders. A settlement is not guaranteed, and each lender decides its own terms.';
 
 export const FOOTER_COMPANY = [
   {

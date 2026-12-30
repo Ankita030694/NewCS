@@ -29,7 +29,7 @@ export default function ProblemLinks() {
       </a>
     ) : (
       // no such form on this page, so leave the answer for the one on Services
-      <Link key={p.label} href="/services#assess" onClick={() => sessionStorage.setItem(ASK_EVENT, String(p.services))}>
+      <Link prefetch={false} key={p.label} href="/services#assess" onClick={() => sessionStorage.setItem(ASK_EVENT, String(p.services))}>
         {inside}
       </Link>
     );

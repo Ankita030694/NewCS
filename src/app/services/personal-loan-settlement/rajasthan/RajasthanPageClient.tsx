@@ -103,7 +103,7 @@ export default function RajasthanPageClient() {
             <div className="flex-1 w-full lg:w-auto order-2 lg:order-1" style={{ maxWidth: '640px' }}>
               <h1 className="text-2xl md:text-3xl lg:text-[40px] leading-tight lg:leading-[65px]" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontStyle: 'normal',
             fontWeight: '400',
             marginBottom: '12px'
@@ -113,7 +113,7 @@ export default function RajasthanPageClient() {
                     </h1>
               <p className="text-xs md:text-sm lg:text-[14px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.70)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px',
             marginBottom: '20px'
         }}> Dealing with loan debt in Jaipur, Jodhpur, Udaipur or anywhere in Rajasthan? CredSettle helps tourism businesses, handicraft exporters, mining sector workers and all Rajasthan borrowers reduce debt by 30-70% through legal, RBI-compliant settlement. Rajasthan OTS Scheme 2024 support available. Over 7,500 Rajasthan families got debt-free with us. </p>
@@ -146,7 +146,7 @@ export default function RajasthanPageClient() {
               <section id="rajasthan-settlement" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -155,7 +155,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Rajasthan, known for majestic forts, vibrant tourism, handicraft heritage and emerging industries, has diverse economy creating varied loan patterns. From Jaipur’s jewelry and IT sectors to Jodhpur’s handicraft exports, Udaipur’s hotel businesses to Kota’s education industry, millions borrow for business expansion, home purchase, education and family needs. </p>
@@ -167,7 +167,7 @@ export default function RajasthanPageClient() {
               <section id="heritage-economy" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -176,7 +176,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Rajasthan’s economy heavily depends on tourism and heritage sectors. Jaipur’s Hawa Mahal and Amber Fort, Udaipur’s lake palaces, Jodhpur’s Mehrangarh Fort attract millions of tourists yearly. This creates employment in hotels, travel agencies, handicraft shops, transport services, restaurants and tour operations. Many borrowed to expand tourism businesses during peak years. Then COVID destroyed tourism completely. Recovery remains slow and seasonal. </p>
@@ -190,7 +190,7 @@ export default function RajasthanPageClient() {
               <section id="ots-scheme" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -199,7 +199,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Rajasthan government launched special One-Time Settlement Scheme in 2024 to help borrowers clear overdue loans. This is unique to Rajasthan (only few states offer such schemes). Here’s what you need to know: </p>
@@ -213,7 +213,7 @@ export default function RajasthanPageClient() {
               <section id="rajasthan-challenges" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -222,7 +222,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>1. Tourism Sector COVID Collapse:</strong> Jaipur, Udaipur, Jaisalmer, Pushkar depend heavily on tourism. Hotel occupancy was 60-80% pre-COVID. Dropped to 5-15% during pandemic. Even now runs at 40-50% (domestic tourists increased but international tourists haven’t returned fully). Hotel owners, travel agents, tour operators, restaurants borrowed during boom years. Now struggling. We’ve settled 900+ tourism sector loans using tourism department statistics and hotel occupancy data. </p>
@@ -237,7 +237,7 @@ export default function RajasthanPageClient() {
               <section id="credsettle-rajasthan" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -246,7 +246,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> We’ve handled 7,500+ loan settlements across Rajasthan in last four years. Our Rajasthan clients save an average of 56% on their debt. We work with all major banks, regional rural banks, cooperative societies and NBFCs operating in Jaipur, Jodhpur, Udaipur and across the state. </p>
@@ -255,7 +255,7 @@ export default function RajasthanPageClient() {
                   <div id="rajasthan-methods" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -268,7 +268,7 @@ export default function RajasthanPageClient() {
                   <div id="rbi-plus-state" style={{ marginTop: '32px', scrollMarginTop: '100px' }}>
                     <h3 className="text-lg md:text-xl lg:text-[24px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 600,
             lineHeight: '32px',
             marginBottom: '16px'
@@ -283,7 +283,7 @@ export default function RajasthanPageClient() {
               <section id="rajasthan-lok-adalat" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -292,7 +292,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Rajasthan operates Lok Adalat system across all 33 districts. Court-backed mediation under Legal Services Authorities Act delivers legally binding orders like regular court judgments. Rajasthan Lok Adalats are particularly active for banking and loan dispute cases. </p>
@@ -306,7 +306,7 @@ export default function RajasthanPageClient() {
               <section id="jaipur-services" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -315,7 +315,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Jaipur:</strong> Rajasthan capital and largest city. Mix of government offices, tourism businesses, jewelry and gemstone industry, emerging IT sector, handicraft exports. We’ve handled 2,800+ Jaipur cases. Diverse borrower profile: government employees, hotel owners, jewelry traders, handicraft exporters, IT professionals in Malviya Nagar and Mansarovar areas. We understand Jaipur’s mixed economy and negotiate using sector-appropriate data. </p>
@@ -327,7 +327,7 @@ export default function RajasthanPageClient() {
               <section id="heritage-cities" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -336,7 +336,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Jodhpur (Blue City):</strong> Mehrangarh Fort, handicraft exports, textile trading. We’ve handled 1,200+ Jodhpur cases. Mix of tourism businesses, handicraft exporters and traders. We understand Jodhpur’s handicraft cluster and export market patterns. Use this knowledge in talks. </p>
@@ -350,7 +350,7 @@ export default function RajasthanPageClient() {
               <section id="rajasthan-benefits" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -359,7 +359,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>1. Tourism Sector Expertise:</strong> We understand seasonal patterns, festival tourism, international versus domestic tourist splits, hotel occupancy economics. Most settlement companies don’t get tourism business cycles. We do. </p>
@@ -374,7 +374,7 @@ export default function RajasthanPageClient() {
               <section id="borrower-rights" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -383,7 +383,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Know your rights as Rajasthan borrower. Laws protect you: </p>
@@ -400,7 +400,7 @@ export default function RajasthanPageClient() {
               <section id="settlement-phases" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -409,7 +409,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>Phase 1: Initial Contact (Days 1-3)</strong> - Call, WhatsApp us. Free 35-45 minute confidential assessment. We review loans, business type, hardship situation. Check OTS Scheme eligibility promptly if applicable. No pressure. </p>
@@ -427,7 +427,7 @@ export default function RajasthanPageClient() {
               <section id="jaipur-case" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -436,7 +436,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> <strong>The Business Owner:</strong> Vikram C., age 48, runs heritage hotel near Amer Fort in Jaipur. 25-room property operating for 12 years. Had borrowed ₹38 lakhs total (2 business loans for hotel renovation, 1 property loan against hotel, 1 personal loan for working capital). </p>
@@ -452,7 +452,7 @@ export default function RajasthanPageClient() {
               <section id="free-consult" style={{ marginBottom: '48px', scrollMarginTop: '100px' }}>
                 <h2 className="text-xl md:text-2xl lg:text-[32px] leading-tight" style={{
             color: '#0C2756',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             fontWeight: 700,
             lineHeight: '36px',
             marginBottom: '20px'
@@ -461,7 +461,7 @@ export default function RajasthanPageClient() {
                 </h2>
                 <div className="text-sm md:text-base lg:text-[16px] leading-relaxed" style={{
             color: 'rgba(12, 39, 86, 0.80)',
-            fontFamily: 'Poppins',
+            fontFamily: 'var(--font-figtree)',
             lineHeight: '28px'
         }}>
                   <p style={{ marginBottom: '16px' }}> Dealing with loan debt in Jaipur, Jodhpur, Udaipur or anywhere in Rajasthan? You don’t need to carry this burden alone. Settlement is legal. RBI backs it. Rajasthan government supports it with OTS Scheme. It exists for businesses facing tourism crisis and individuals with genuine financial problems. </p>

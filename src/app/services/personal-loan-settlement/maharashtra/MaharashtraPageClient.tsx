@@ -132,7 +132,7 @@ export default function MaharashtraPageClient() {
                 className="text-2xl md:text-3xl lg:text-[40px] leading-tight lg:leading-[65px]"
                 style={{
                   color: '#0C2756',
-                  fontFamily: 'Poppins',
+                  fontFamily: 'var(--font-figtree)',
                   fontStyle: 'normal',
                   fontWeight: '400',
                   marginBottom: '12px'
@@ -144,7 +144,7 @@ export default function MaharashtraPageClient() {
                 className="text-xs md:text-sm lg:text-[14px] leading-relaxed"
                 style={{
                   color: 'rgba(12, 39, 86, 0.70)',
-                  fontFamily: 'Poppins',
+                  fontFamily: 'var(--font-figtree)',
                   lineHeight: '28px',
                   marginBottom: '20px'
                 }}
@@ -196,7 +196,7 @@ export default function MaharashtraPageClient() {
                   className="text-xl md:text-2xl lg:text-[32px] leading-tight"
                   style={{
                     color: '#0C2756',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontWeight: 700,
                     lineHeight: '36px',
                     marginBottom: '20px'
@@ -208,7 +208,7 @@ export default function MaharashtraPageClient() {
                   className="text-sm md:text-base lg:text-[16px] leading-relaxed"
                   style={{
                     color: 'rgba(12, 39, 86, 0.80)',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     lineHeight: '28px'
                   }}
                 >
@@ -230,7 +230,7 @@ export default function MaharashtraPageClient() {
                   className="text-xl md:text-2xl lg:text-[32px] leading-tight"
                   style={{
                     color: '#0C2756',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontWeight: 700,
                     lineHeight: '36px',
                     marginBottom: '20px'
@@ -242,7 +242,7 @@ export default function MaharashtraPageClient() {
                   className="text-sm md:text-base lg:text-[16px] leading-relaxed"
                   style={{
                     color: 'rgba(12, 39, 86, 0.80)',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     lineHeight: '28px'
                   }}
                 >
@@ -267,7 +267,7 @@ export default function MaharashtraPageClient() {
                   className="text-xl md:text-2xl lg:text-[32px] leading-tight"
                   style={{
                     color: '#0C2756',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontWeight: 700,
                     lineHeight: '36px',
                     marginBottom: '20px'
@@ -279,7 +279,7 @@ export default function MaharashtraPageClient() {
                   className="text-sm md:text-base lg:text-[16px] leading-relaxed"
                   style={{
                     color: 'rgba(12, 39, 86, 0.80)',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     lineHeight: '28px'
                   }}
                 >
@@ -310,7 +310,7 @@ export default function MaharashtraPageClient() {
                   className="text-xl md:text-2xl lg:text-[32px] leading-tight"
                   style={{
                     color: '#0C2756',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontWeight: 700,
                     lineHeight: '36px',
                     marginBottom: '20px'
@@ -322,7 +322,7 @@ export default function MaharashtraPageClient() {
                   className="text-sm md:text-base lg:text-[16px] leading-relaxed"
                   style={{
                     color: 'rgba(12, 39, 86, 0.80)',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     lineHeight: '28px'
                   }}
                 >
@@ -339,7 +339,7 @@ export default function MaharashtraPageClient() {
                       className="text-lg md:text-xl lg:text-[24px] leading-tight"
                       style={{
                         color: '#0C2756',
-                        fontFamily: 'Poppins',
+                        fontFamily: 'var(--font-figtree)',
                         fontWeight: 600,
                         lineHeight: '32px',
                         marginBottom: '16px'
@@ -358,7 +358,7 @@ export default function MaharashtraPageClient() {
                       className="text-lg md:text-xl lg:text-[24px] leading-tight"
                       style={{
                         color: '#0C2756',
-                        fontFamily: 'Poppins',
+                        fontFamily: 'var(--font-figtree)',
                         fontWeight: 600,
                         lineHeight: '32px',
                         marginBottom: '16px'
@@ -379,7 +379,7 @@ export default function MaharashtraPageClient() {
                   className="text-xl md:text-2xl lg:text-[32px] leading-tight"
                   style={{
                     color: '#0C2756',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontWeight: 700,
                     lineHeight: '36px',
                     marginBottom: '20px'
@@ -391,7 +391,7 @@ export default function MaharashtraPageClient() {
                   className="text-sm md:text-base lg:text-[16px] leading-relaxed"
                   style={{
                     color: 'rgba(12, 39, 86, 0.80)',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     lineHeight: '28px'
                   }}
                 >
@@ -418,7 +418,7 @@ export default function MaharashtraPageClient() {
                   className="text-xl md:text-2xl lg:text-[32px] leading-tight"
                   style={{
                     color: '#0C2756',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontWeight: 700,
                     lineHeight: '36px',
                     marginBottom: '20px'
@@ -430,7 +430,7 @@ export default function MaharashtraPageClient() {
                   className="text-sm md:text-base lg:text-[16px] leading-relaxed"
                   style={{
                     color: 'rgba(12, 39, 86, 0.80)',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     lineHeight: '28px'
                   }}
                 >
@@ -455,7 +455,7 @@ export default function MaharashtraPageClient() {
                   className="text-xl md:text-2xl lg:text-[32px] leading-tight"
                   style={{
                     color: '#0C2756',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontWeight: 700,
                     lineHeight: '36px',
                     marginBottom: '20px'
@@ -467,7 +467,7 @@ export default function MaharashtraPageClient() {
                   className="text-sm md:text-base lg:text-[16px] leading-relaxed"
                   style={{
                     color: 'rgba(12, 39, 86, 0.80)',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     lineHeight: '28px'
                   }}
                 >
@@ -501,7 +501,7 @@ export default function MaharashtraPageClient() {
                   className="text-xl md:text-2xl lg:text-[32px] leading-tight"
                   style={{
                     color: '#0C2756',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontWeight: 700,
                     lineHeight: '36px',
                     marginBottom: '20px'
@@ -513,7 +513,7 @@ export default function MaharashtraPageClient() {
                   className="text-sm md:text-base lg:text-[16px] leading-relaxed"
                   style={{
                     color: 'rgba(12, 39, 86, 0.80)',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     lineHeight: '28px'
                   }}
                 >
@@ -550,7 +550,7 @@ export default function MaharashtraPageClient() {
                   className="text-xl md:text-2xl lg:text-[32px] leading-tight"
                   style={{
                     color: '#0C2756',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontWeight: 700,
                     lineHeight: '36px',
                     marginBottom: '20px'
@@ -562,7 +562,7 @@ export default function MaharashtraPageClient() {
                   className="text-sm md:text-base lg:text-[16px] leading-relaxed"
                   style={{
                     color: 'rgba(12, 39, 86, 0.80)',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     lineHeight: '28px'
                   }}
                 >
@@ -602,7 +602,7 @@ export default function MaharashtraPageClient() {
                   className="text-xl md:text-2xl lg:text-[32px] leading-tight"
                   style={{
                     color: '#0C2756',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontWeight: 700,
                     lineHeight: '36px',
                     marginBottom: '20px'
@@ -614,7 +614,7 @@ export default function MaharashtraPageClient() {
                   className="text-sm md:text-base lg:text-[16px] leading-relaxed"
                   style={{
                     color: 'rgba(12, 39, 86, 0.80)',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     lineHeight: '28px'
                   }}
                 >
@@ -648,7 +648,7 @@ export default function MaharashtraPageClient() {
                   className="text-xl md:text-2xl lg:text-[32px] leading-tight"
                   style={{
                     color: '#0C2756',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     fontWeight: 700,
                     lineHeight: '36px',
                     marginBottom: '20px'
@@ -660,7 +660,7 @@ export default function MaharashtraPageClient() {
                   className="text-sm md:text-base lg:text-[16px] leading-relaxed"
                   style={{
                     color: 'rgba(12, 39, 86, 0.80)',
-                    fontFamily: 'Poppins',
+                    fontFamily: 'var(--font-figtree)',
                     lineHeight: '28px'
                   }}
                 >

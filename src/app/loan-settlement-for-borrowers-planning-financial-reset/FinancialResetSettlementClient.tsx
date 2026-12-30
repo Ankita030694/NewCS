@@ -293,7 +293,7 @@ export default function FinancialResetSettlementClient() {
                             In 2026, thousands of Indian borrowers are trapped in minimum payment loops. When debt is more than 10x savings, you need a structural reset. 
                         </p>
                         <p className="text-gray-700 leading-relaxed mb-6">
-                            CredSettle views settlement as the central mechanism for this reset. Professional mediation from <strong>credsettle.com</strong> and legal auditing from <strong>amalegalsolutions.com</strong> create the ecosystem for your fresh start.
+                            CredSettle views settlement as the central mechanism for this reset. Professional mediation from <strong>credsettle.com</strong> and legal auditing from our legal partner <strong>amalegalsolutions.com</strong> create the ecosystem for your fresh start.
                         </p>
 
                         <div className="bg-blue-50 p-8 rounded-3xl border border-blue-100 mb-8 font-light italic text-blue-900 text-xl text-center">

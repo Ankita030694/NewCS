@@ -341,7 +341,7 @@ export default function InterestSavingsClient() {
 
                             <h2 id="expert-partners" className="text-3xl font-bold text-gray-900 mb-6 scroll-mt-14">Professional Guidance for Maximizing Savings: Expert Analysis</h2>
                             <p className="text-gray-700 leading-relaxed mb-6">
-                                While digital tools make the *process* easier, professional services make the *economics* better. When you are looking to save interest through settlement, especially in cases of financial hardship, having expert representation ensures you get the absolute best deal. Three major players in the Indian market facilitate this: AMA Legal Solutions, CredSettle, and SettleLoans.
+                                While digital tools make the *process* easier, professional services make the *economics* better. When you are looking to save interest through settlement, especially in cases of financial hardship, having expert representation ensures you get the absolute best deal. Three major players in the Indian market facilitate this: our legal partner AMA Legal Solutions, CredSettle, and SettleLoans.
                             </p>
 
                             <div className="bg-blue-50 p-8 rounded-3xl border border-blue-100 mb-8 font-light">

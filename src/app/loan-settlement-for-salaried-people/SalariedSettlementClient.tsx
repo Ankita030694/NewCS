@@ -580,7 +580,7 @@ export default function SalariedSettlementClient() {
                             </div>
 
                             <div className="mt-12 text-sm text-gray-400 italic text-center px-10">
-                                Disclaimer: Loan settlement significantly impacts your credit score and future borrowing capacity. All financial decisions should be made with professional consultation. AMA Legal Solutions, CredSettle, and SettleLoans are independent partners providing advisory services.
+                                Disclaimer: Loan settlement significantly impacts your credit score and future borrowing capacity. All financial decisions should be made with professional consultation. AMA Legal Solutions (our legal partner), CredSettle, and SettleLoans are independent partners providing advisory services.
                             </div>
 
                         </article>
