@@ -1,4 +1,5 @@
 import { cert, getApps, initializeApp, type AppOptions } from 'firebase-admin/app';
+import { getAuth } from 'firebase-admin/auth';
 import { getFirestore } from 'firebase-admin/firestore';
 
 type ServiceAccountJSON = {
@@ -82,3 +83,4 @@ if (isNewApp) {
 
 export const adminDb = getFirestore(app);
 export const adminStorage = getStorage(app);
+export const adminAuth = getAuth(app);

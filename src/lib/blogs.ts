@@ -10,7 +10,6 @@ import {
   type QueryDocumentSnapshot,
 } from 'firebase/firestore';
 import type { Timestamp } from 'firebase/firestore';
-import { addDoc, serverTimestamp } from 'firebase/firestore';
 import { unstable_cache } from 'next/cache';
 import { canonicaliseSlug, ensureBlogSlug, generateSlugFromTitle } from '@/lib/slug';
 import type { BlogFaq } from '@/data/blogDefaults';
@@ -30,6 +29,11 @@ export interface BlogDocument {
   title: string;
   keyTakeaways?: string[];
   popularSearches?: string[];
+  updatedAt?: number;
+  references?: { title: string; url: string }[];
+  imageAlt?: string;
+  infographicAlt?: string;
+  aiAssisted?: boolean;
 }
 
 /**
@@ -49,14 +53,6 @@ export function toBlogCard(blog: BlogDocument): BlogCard {
     subtitle: blog.subtitle,
     created: blog.created,
   };
-}
-
-export interface Review {
-  id: string;
-  author: string;
-  rating: number;
-  comment: string;
-  date: string;
 }
 
 export interface RelatedBlogSummary {
@@ -98,15 +94,12 @@ function parseCreatedField(created: unknown): number | null {
   return null;
 }
 
-function mapDocToBlogDocument(
-  doc: QueryDocumentSnapshot<DocumentData>
-): BlogDocument {
-  const data = doc.data() ?? {};
-  const rawTitle = typeof data.title === 'string' ? data.title : '';
-  let slug = ensureBlogSlug(
+/** The slug a post is served at, which is shorter than the stored one for a few old posts. */
+export function getPublicSlug(data: DocumentData, id: string): string {
+  const slug = ensureBlogSlug(
     typeof data.slug === 'string' ? data.slug : '',
-    rawTitle,
-    doc.id
+    typeof data.title === 'string' ? data.title : '',
+    id
   );
 
   const reverseMapping: Record<string, string> = {
@@ -122,11 +115,15 @@ function mapDocToBlogDocument(
     'clear-loans-solutions-expert-settlement-advice-from-a-trusted-loan-repayment-company': 'clear-loans-solutions-trusted-loan-repayment-guide',
   };
 
-  const canonicalSlug = canonicaliseSlug(slug);
-  if (reverseMapping[canonicalSlug]) {
-    slug = reverseMapping[canonicalSlug];
-  }
+  return reverseMapping[canonicaliseSlug(slug)] || slug;
+}
 
+function mapDocToBlogDocument(
+  doc: QueryDocumentSnapshot<DocumentData>
+): BlogDocument {
+  const data = doc.data() ?? {};
+  const rawTitle = typeof data.title === 'string' ? data.title : '';
+  const slug = getPublicSlug(data, doc.id);
   const rawImage = typeof data.image === 'string' && data.image.trim() !== '' ? data.image : '/sample.png';
   const rawInfographic = typeof data.infographic === 'string' && data.infographic.trim() !== '' ? data.infographic : undefined;
 
@@ -145,6 +142,11 @@ function mapDocToBlogDocument(
     title: rawTitle,
     keyTakeaways: Array.isArray(data.keyTakeaways) ? (data.keyTakeaways as string[]) : [],
     popularSearches: Array.isArray(data.popularSearches) ? (data.popularSearches as string[]) : [],
+    updatedAt: typeof data.updatedAt === 'number' ? data.updatedAt : undefined,
+    references: Array.isArray(data.references) ? data.references : [],
+    imageAlt: typeof data.imageAlt === 'string' ? data.imageAlt : '',
+    infographicAlt: typeof data.infographicAlt === 'string' ? data.infographicAlt : '',
+    aiAssisted: data.aiAssisted === true,
   };
 }
 
@@ -381,33 +383,3 @@ export async function getRelatedBlogs(
         : '/sample.png',
   }));
 }
-
-export async function getBlogReviews(blogId: string): Promise<Review[]> {
-  const reviewsRef = collection(db, 'blogs', blogId, 'reviews');
-  const q = query(reviewsRef, orderBy('date', 'desc'));
-  const snapshot = await getDocs(q);
-
-  return snapshot.docs.map(doc => {
-    const data = doc.data();
-    // Reviews are visitor-submitted: coerce types and clamp the rating so stored
-    // values can never inject markup or out-of-range ratings into the page/JSON-LD.
-    const rating = Number(data.rating);
-    return {
-      id: doc.id,
-      author: typeof data.author === 'string' && data.author.trim() ? data.author : 'Anonymous',
-      rating: Number.isFinite(rating) && rating > 0 ? Math.min(5, Math.max(1, rating)) : 5,
-      comment: typeof data.comment === 'string' ? data.comment : '',
-      date: data.date ? (data.date.toDate ? data.date.toDate().toISOString() : new Date(data.date).toISOString()) : new Date().toISOString()
-    };
-  });
-}
-
-export async function addBlogReview(blogId: string, review: { author: string; rating: number; comment: string }) {
-  const reviewsRef = collection(db, 'blogs', blogId, 'reviews');
-  await addDoc(reviewsRef, {
-    ...review,
-    date: serverTimestamp()
-  });
-}
-
-

@@ -1,8 +1,14 @@
 import type { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
-import BlogPostPageClient from './BlogPostPageClient';
+import BlogPost from '@/components/blog/BlogPost';
+import CompanyProfile from '@/components/CompanyProfile';
+import FontAwesomeStylesheet from '@/components/FontAwesomeStylesheet';
+import Footer from '@/components/Footer';
+import InteractiveLeadFunnel from '@/components/InteractiveLeadFunnel';
+import Navbar from '@/components/Navbar';
+import { getSolutionUrlForSearch, prepareArticle } from '@/lib/blog-article';
 import { canonicaliseSlug, generateSlugFromTitle } from '@/lib/slug';
-import { getBlogBySlug, getRelatedBlogs, getBlogReviews } from '@/lib/blogs';
+import { getBlogBySlug, getRelatedBlogs } from '@/lib/blogs';
 import { serializeJsonLd } from '@/lib/json-ld';
 import { defaultBlogFaqs, type BlogFaq } from '@/data/blogDefaults';
 
@@ -19,6 +25,14 @@ export const revalidate = 3600;
 export async function generateStaticParams() {
   return [];
 }
+
+const AUTHOR = {
+  name: 'Ashish Jhangra',
+  role: 'AMA Legal Solutions',
+  image: '/ashishjhangra.png',
+  bio: 'Ashish Jhangra is a legal debt expert at AMA Legal Solutions. He helps people and businesses resolve loan disputes, stop recovery harassment, and secure fair debt settlements.',
+  profileUrl: '/author/ashish-jhangra',
+};
 
 const stripHtml = (value: string): string =>
   value.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
@@ -573,25 +587,20 @@ export default async function BlogPostPage({ params }: PageProps) {
   }
 
   const relatedBlogs = await getRelatedBlogs(canonicalSlug, 3);
-  const reviews = await getBlogReviews(blog.id);
 
   const optimizedH1 = OPTIMIZED_H1S[canonicalSlug] || OPTIMIZED_H1S[slug];
   const effectiveH1 = formatH1Text(optimizedH1 || blog.title);
 
-  const clientBlog = {
-    id: blog.id,
-    title: effectiveH1,
-    rawTitle: blog.title,
-    subtitle: blog.subtitle ? blog.subtitle.replace(/[—–]/g, '-') : blog.subtitle,
-    date: blog.date,
-    image: blog.image,
-    infographic: blog.infographic,
-    description: CUSTOM_BLOG_DESCRIPTIONS[canonicalSlug] || CUSTOM_BLOG_DESCRIPTIONS[slug] || blog.description,
-    faqs: blog.faqs,
-    slug: canonicalSlug,
-    keyTakeaways: blog.keyTakeaways,
-    popularSearches: blog.popularSearches,
-  };
+  const { html, sections, faqHeading, hasH2, infographicAlt } = prepareArticle(
+    CUSTOM_BLOG_DESCRIPTIONS[canonicalSlug] || CUSTOM_BLOG_DESCRIPTIONS[slug] || blog.description,
+    effectiveH1,
+    blog.title,
+    canonicalSlug,
+    blog.infographic
+  );
+  const updatedDay = blog.updatedAt
+    ? new Date(blog.updatedAt).toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' })
+    : undefined;
 
   const formatIsoDateTime = (dateStr?: string): string => {
     if (!dateStr) return new Date().toISOString();
@@ -604,7 +613,7 @@ export default async function BlogPostPage({ params }: PageProps) {
   };
 
   const isoPublishedDate = formatIsoDateTime(blog.date);
-  const isoModifiedDate = formatIsoDateTime(blog.date);
+  const isoModifiedDate = updatedDay && updatedDay > blog.date ? new Date(blog.updatedAt!).toISOString() : isoPublishedDate;
 
   const rawDescription = OPTIMIZED_DESCRIPTIONS[canonicalSlug] || OPTIMIZED_DESCRIPTIONS[slug] || getValidDescription(blog);
   let effectiveDescription = rawDescription.replace(/[—–]/g, '-').trim();
@@ -771,16 +780,37 @@ export default async function BlogPostPage({ params }: PageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbStructuredData) }}
       />
-      <BlogPostPageClient
-        blog={clientBlog}
-        reviews={reviews}
-        relatedBlogs={relatedBlogs.map(({ title, slug: relatedSlug, date, image }) => ({
-          title,
-          slug: relatedSlug,
-          date,
-          image,
-        }))}
-        canonicalSlug={canonicalSlug}
+      <FontAwesomeStylesheet />
+      <BlogPost
+        post={{
+          slug: canonicalSlug,
+          title: effectiveH1,
+          subtitle: blog.subtitle?.replace(/[—–]/g, '-'),
+          date: blog.date,
+          updated: updatedDay,
+          image: blog.image,
+          imageAlt: blog.imageAlt,
+          infographic: blog.infographic,
+          infographicAlt: blog.infographicAlt || infographicAlt,
+          references: blog.references,
+          aiAssisted: blog.aiAssisted,
+        }}
+        html={html}
+        sections={sections}
+        author={AUTHOR}
+        faqs={validFaqItems}
+        faqHeading={faqHeading}
+        related={relatedBlogs}
+        takeaways={blog.keyTakeaways}
+        searches={blog.popularSearches?.map((text) => ({ text, href: getSolutionUrlForSearch(text) }))}
+        blogLabel="Resources"
+        headingTag={hasH2 ? 'h3' : 'h2'}
+        oneH2
+        header={<Navbar />}
+        footer={<Footer hideFunnel />}
+        leadForm={<InteractiveLeadFunnel />}
+        company={<CompanyProfile />}
+        topClass="pt-4 md:pt-6"
       />
     </>
   );

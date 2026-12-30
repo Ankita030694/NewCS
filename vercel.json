@@ -1,6 +1,12 @@
 {
   "version": 2,
   "functions": {
+    "src/app/api/generate-article/route.ts": {
+      "maxDuration": 300
+    },
+    "src/app/api/generate-image/route.ts": {
+      "maxDuration": 300
+    },
     "src/app/api/**/*": {
       "maxDuration": 60
     }

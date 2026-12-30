@@ -10,6 +10,7 @@
     "sitemap:lastmod": "node scripts/generate-sitemap-lastmod.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0",
     "@fortawesome/fontawesome-svg-core": "^7.1.0",
     "@fortawesome/free-brands-svg-icons": "^7.1.0",
     "@fortawesome/free-solid-svg-icons": "^7.1.0",
@@ -41,7 +42,6 @@
     "lowlight": "^3.3.0",
     "lucide-react": "^0.577.0",
     "next": "16.0.8",
-    "openai": "^6.16.0",
     "react": "19.2.1",
     "react-dom": "19.2.1",
     "react-google-recaptcha-v3": "^1.11.0",
