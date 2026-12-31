@@ -9,6 +9,7 @@ import { Days, QuietPhone, ScoreCurve } from '@/components/site/graphics';
 import HelpChoices from '@/components/site/HelpChoices';
 import LeadForm from '@/components/site/LeadForm';
 import ProblemLinks from '@/components/site/ProblemLinks';
+import Shorts from '@/components/site/Shorts';
 import Stories from '@/components/site/Stories';
 import { Fold, GoogleReviews, QuestionFold, Road, Section, ShieldIcon, Trust, WhatsAppButton } from '@/components/site/ui';
 import SiteShell, { faqSchema } from '@/components/site/SiteShell';
@@ -152,6 +153,14 @@ export default async function Home() {
           </div>
         </section>
         <Trust />
+
+        <Section id="videos">
+          <div className="stack">
+            <h2>Watch and Know Your Rights</h2>
+            <p className="lead">Short videos on loan settlement and recovery calls.</p>
+            <Shorts />
+          </div>
+        </Section>
 
         <Section id="help">
           <div className="stack">
